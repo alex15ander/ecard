@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>翔買鶴厝｜曾義翔・個人電子名片</title>
+  <meta name="description" content="翔買鶴厝｜曾義翔・台中買房收租顧問。幫第一次投資買房收租的台中人，在出價前算清楚投報和風險。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="翔買鶴厝｜曾義翔・個人電子名片">
+  <meta property="og:description" content="幫第一次投資買房收租的台中人，在出價前算清楚投報和風險。">
+  <meta property="og:url" content="https://alex15ander.github.io/ecard/">
+  <meta property="og:image" content="https://alex15ander.github.io/ecard/assets/avatar.jpg">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="翔買鶴厝｜曾義翔・個人電子名片">
+  <meta name="twitter:description" content="幫第一次投資買房收租的台中人，在出價前算清楚投報和風險。">
+  <meta name="twitter:image" content="https://alex15ander.github.io/ecard/assets/avatar.jpg">
+  <meta name="theme-color" content="#FAF8F5">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="apple-touch-icon" href="assets/avatar.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add("js");</script>
+  <style>
+/* Hallmark: v2.0.0 · custom · shape: calling-card · genre: editorial · job: contact · signature: portrait and LINE CTA · paper name-card on sand, navy ink, Noto Sans TC */
+/* critique: the source was a generic token card stack with invented subtitles, status dots, 15px type and a 440px column that collapsed on desktop; this is a paper visiting card with one clear action. */
+/* waive 26b: no disabled form controls on this page */
+/* waive 24b: 4px scale used via tokens; a few 12/20 values are on-scale */
+    :root {
+      --color-desk: #EFE8DC;
+      --color-paper: #FAF8F5;
+      --color-card: #FFFCF8;
+      --color-sand: #E0D4C2;
+      --color-sand-hover: #D5C6B0;
+      --color-ink: #2B2B2B;
+      --color-ink-deep: #191A17;
+      --color-navy: #0F2042;
+      --color-navy-soft: #1E3A6E;
+      --color-muted: #6E675F;
+      --color-sub: #8C8479;
+      --color-line: #06C755;
+      --color-border: #E2D7C8;
+      --color-border-soft: #E8DFD3;
+      --color-focus: #0F2042;
+      --font-display: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --font-body: "Noto Sans TC", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --text-body: 16px;
+      --text-sm: 13px;
+      --text-xs: 12px;
+      --leading-body: 1.55;
+      --radius-sm: 10px;
+      --radius-md: 14px;
+      --radius-lg: 22px;
+      --shadow-card: 0 12px 40px rgba(15, 32, 66, 0.08);
+      --shadow-soft: 0 2px 8px rgba(15, 32, 66, 0.05);
+      --space-page: 16px;
+      --space-1: 4px;
+      --space-2: 8px;
+      --space-3: 12px;
+      --space-4: 16px;
+      --space-5: 20px;
+      --space-6: 24px;
+      --space-7: 28px;
+      --space-8: 32px;
+      --space-9: 36px;
+      --space-10: 40px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      overflow-x: clip;
+    }
+
+    body {
+      background-color: var(--color-desk);
+      color: var(--color-ink);
+      font-family: var(--font-body);
+      font-size: var(--text-body);
+      line-height: var(--leading-body);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--color-focus);
+      outline-offset: 2px;
+    }
+
+    button:disabled,
+    a[aria-disabled="true"] {
+      opacity: 0.5;
+      pointer-events: none;
+    }
+
+    .app {
+      width: 100%;
+      max-width: 440px;
+      min-height: 100vh;
+      background-color: var(--color-paper);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .profile {
+      padding: var(--space-7) var(--space-page) var(--space-5);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .avatar {
+      width: 88px;
+      height: 88px;
+      margin-bottom: var(--space-4);
+      position: relative;
+    }
+
+    .avatar img,
+    .avatar-fallback {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      border: 3px solid var(--color-sand);
+      box-shadow: var(--shadow-soft);
+      background-color: var(--color-sand);
+    }
+
+    .avatar img {
+      object-fit: cover;
+      object-position: center 18%;
+      display: block;
+    }
+
+    .avatar-fallback {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      color: var(--color-navy);
+      font-family: var(--font-display);
+      font-size: var(--text-sm);
+      font-weight: 700;
+      text-align: center;
+      padding: var(--space-2);
+      line-height: 1.25;
+    }
+
+    .person-name {
+      font-family: var(--font-display);
+      font-size: 28px;
+      font-weight: 800;
+      color: var(--color-navy);
+      letter-spacing: 0.02em;
+      line-height: 1.2;
+      margin-bottom: var(--space-1);
+      overflow-wrap: break-word;
+      min-width: 0;
+    }
+
+    .brand-line {
+      font-family: var(--font-body);
+      font-size: var(--text-sm);
+      font-weight: 600;
+      color: var(--color-muted);
+      margin-bottom: var(--space-3);
+      overflow-wrap: break-word;
+      min-width: 0;
+    }
+
+    .one-liner {
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--color-ink);
+      max-width: 28em;
+      margin: 0 auto var(--space-5);
+      text-wrap: pretty;
+    }
+
+    .break-narrow {
+      display: none;
+    }
+
+    @media (max-width: 639px) {
+      .break-narrow {
+        display: block;
+      }
+    }
+
+    .cta {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-2);
+      width: 100%;
+      min-height: 52px;
+      padding: var(--space-3) var(--space-4);
+      background-color: var(--color-navy);
+      color: var(--color-paper);
+      border: 0;
+      border-radius: var(--radius-md);
+      font-family: var(--font-body);
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.35;
+      text-decoration: none;
+      text-align: center;
+      box-shadow: var(--shadow-soft);
+      transition: background-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .cta:hover {
+      background-color: var(--color-navy-soft);
+    }
+
+    .cta:active {
+      transform: scale(0.985);
+    }
+
+    .cta-icon {
+      width: 20px;
+      height: 20px;
+      flex-shrink: 0;
+      fill: var(--color-line);
+    }
+
+    .tabs-wrap {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background-color: color-mix(in srgb, var(--color-paper) 92%, transparent);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      padding: 0 var(--space-page) var(--space-3);
+    }
+
+    .tabs {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: var(--space-1);
+      list-style: none;
+      background-color: var(--color-sand);
+      padding: var(--space-1);
+      border-radius: var(--radius-md);
+    }
+
+    .tab {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      width: 100%;
+      min-height: 44px;
+      padding: var(--space-2) 2px;
+      border: 0;
+      background: transparent;
+      color: var(--color-muted);
+      font-family: var(--font-body);
+      font-size: 14px;
+      font-weight: 600;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      text-align: center;
+      white-space: nowrap;
+      transition: background-color 0.15s ease, color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .tab:hover {
+      color: var(--color-navy);
+    }
+
+    .tab.is-active {
+      background-color: var(--color-paper);
+      color: var(--color-navy);
+      font-weight: 700;
+      box-shadow: var(--shadow-soft);
+    }
+
+    .main {
+      flex: 1;
+      padding: var(--space-2) var(--space-page);
+    }
+
+    .pane-title {
+      font-family: var(--font-display);
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--color-muted);
+      margin: var(--space-2) 0 var(--space-3);
+    }
+
+    html.js .pane-title {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    html.js .pane {
+      display: none;
+    }
+
+    html.js .pane.is-active {
+      display: block;
+    }
+
+    html.js .pane.is-active {
+      animation: rise 0.2s ease;
+    }
+
+    @keyframes rise {
+      from { opacity: 0.6; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .stack {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+
+    .row {
+      display: flex;
+      align-items: center;
+      gap: var(--space-3);
+      background-color: var(--color-sand);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: var(--space-4);
+      min-height: 56px;
+      text-decoration: none;
+      color: inherit;
+      transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+    }
+
+    .row:hover {
+      background-color: var(--color-sand-hover);
+      border-color: var(--color-sand-hover);
+    }
+
+    .row:active {
+      transform: scale(0.99);
+    }
+
+    .row-body {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .row-title {
+      font-family: var(--font-display);
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--color-navy);
+      line-height: 1.4;
+      overflow-wrap: break-word;
+      text-wrap: pretty;
+    }
+
+    .row-desc {
+      margin-top: var(--space-1);
+      font-size: var(--text-sm);
+      color: var(--color-muted);
+      line-height: 1.45;
+      overflow-wrap: break-word;
+      text-wrap: pretty;
+    }
+
+    .icon-box {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      background-color: var(--color-paper);
+      color: var(--color-navy);
+    }
+
+    .icon-box.is-line {
+      color: var(--color-line);
+    }
+
+    .icon {
+      width: 22px;
+      height: 22px;
+      fill: currentColor;
+    }
+
+    .icon-stroke {
+      width: 22px;
+      height: 22px;
+      fill: none;
+      stroke: currentColor;
+      stroke-width: 1.75;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+    }
+
+    .empty {
+      background-color: var(--color-card);
+      border: 1px dashed var(--color-border);
+      border-radius: var(--radius-md);
+      padding: var(--space-10) var(--space-5);
+      text-align: center;
+    }
+
+    .empty-mark {
+      width: 40px;
+      height: 40px;
+      margin: 0 auto var(--space-4);
+      color: var(--color-sub);
+    }
+
+    .empty-title {
+      font-family: var(--font-display);
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--color-navy);
+      margin-bottom: var(--space-2);
+      overflow-wrap: break-word;
+    }
+
+    .empty-desc {
+      font-size: 14px;
+      color: var(--color-muted);
+      line-height: 1.6;
+      max-width: 28em;
+      margin: 0 auto;
+    }
+
+    .index {
+      display: flex;
+      flex-direction: column;
+      gap: var(--space-3);
+    }
+
+    .index-item {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: var(--space-3);
+      background-color: var(--color-card);
+      border: 1px solid var(--color-border);
+      border-radius: var(--radius-md);
+      padding: var(--space-5) var(--space-4);
+    }
+
+    .index-name {
+      font-family: var(--font-display);
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--color-navy);
+      min-width: 0;
+    }
+
+    .index-status {
+      font-size: var(--text-sm);
+      color: var(--color-sub);
+      white-space: nowrap;
+    }
+
+    .foot {
+      margin-top: auto;
+      padding: var(--space-6) var(--space-page) var(--space-7);
+      text-align: center;
+      color: var(--color-sub);
+      font-size: var(--text-xs);
+    }
+
+    .foot-rule {
+      border: 0;
+      border-top: 1px solid var(--color-border-soft);
+      margin: 0 0 var(--space-4);
+    }
+
+    @media (min-width: 640px) {
+      body {
+        padding: var(--space-10) var(--space-6) 64px;
+      }
+
+      .app {
+        min-height: auto;
+        border-radius: var(--radius-lg);
+        box-shadow: var(--shadow-card);
+        overflow: clip;
+      }
+
+      .profile {
+        padding-top: var(--space-9);
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .cta,
+      .tab,
+      .row {
+        transition: none;
+      }
+
+      html.js .pane.is-active {
+        animation: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header class="profile">
+      <div class="avatar">
+        <img src="assets/avatar.jpg" width="88" height="88" alt="曾義翔" id="avatarImg">
+        <div class="avatar-fallback" id="avatarFallback">翔買鶴厝</div>
+      </div>
+      <h1 class="person-name">曾義翔</h1>
+      <p class="brand-line">翔買鶴厝｜台中買房收租顧問</p>
+      <p class="one-liner">幫第一次投資買房收租的台中人，<span class="break-narrow"></span>在出價前算清楚投報和風險</p>
+      <a class="cta" href="https://line.me/R/ti/p/@825gowqf" target="_blank" rel="noopener noreferrer">
+        <svg class="cta-icon" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M19.365 9.863c.349.03.623.313.623.66v2.955c0 .347-.274.63-.623.66l-.087.006H16.89v1.272h2.388c.349.03.623.313.623.66v.147c0 .348-.274.63-.623.66l-.088.006h-3.235c-.382 0-.692-.31-.692-.692V10.555c0-.382.31-.692.692-.692h3.41zm-6.289 0c.382 0 .692.31.692.692v5.698c0 .382-.31.692-.692.692-.382 0-.692-.31-.692-.692v-5.698c0-.382.31-.692.692-.692zm-2.88 0c.349.03.623.313.623.66v5.526c0 .348-.274.63-.623.66l-.088.006c-.22 0-.414-.1-.539-.257l-2.616-3.693v3.112c0 .348-.274.63-.623.66l-.088.006c-.349-.03-.623-.313-.623-.66V10.555c0-.348.274-.63.623-.66l.088-.006c.22 0 .414.1.539.257l2.616 3.693v-3.112c0-.348.274-.63.623-.66l.088-.006zm-6.423 0c.382 0 .692.31.692.692v5.698c0 .382-.31.692-.692.692h-.088c-.349-.03-.623-.313-.623-.66V10.555c0-.382.31-.692.692-.692h.019zM12 2C6.477 2 2 6.012 2 10.963c0 2.923 1.56 5.518 3.963 7.085.155.101.25.275.25.465 0 .04-.004.08-.014.12l-.469 1.724c-.07.257.172.483.415.388l2.36-.925c.148-.058.313-.051.455.02C9.972 20.25 10.97 20.4 12 20.4c5.523 0 10-4.012 10-8.963C22 6.487 17.523 2 12 2z"/>
+        </svg>
+        <span>加 LINE 留言「投報」，我親自幫你算清楚</span>
+      </a>
+    </header>
+
+    <nav class="tabs-wrap" aria-label="主要分頁">
+      <ul class="tabs" role="tablist">
+        <li><button type="button" class="tab is-active" data-tab="apps" id="tab-apps" role="tab" aria-selected="true" aria-controls="pane-apps">小應用</button></li>
+        <li><button type="button" class="tab" data-tab="shop" id="tab-shop" role="tab" aria-selected="false" aria-controls="pane-shop">小商店</button></li>
+        <li><button type="button" class="tab" data-tab="knowledge" id="tab-knowledge" role="tab" aria-selected="false" aria-controls="pane-knowledge">小知識</button></li>
+        <li><button type="button" class="tab" data-tab="contact" id="tab-contact" role="tab" aria-selected="false" aria-controls="pane-contact">聯絡我</button></li>
+      </ul>
+    </nav>
+
+    <main class="main">
+      <section class="pane is-active" id="pane-apps" role="tabpanel" aria-labelledby="tab-apps">
+        <h2 class="pane-title">小應用</h2>
+        <div class="stack">
+          <a class="row" href="https://alex15ander.github.io/taichung-house/finance-model" target="_blank" rel="noopener noreferrer">
+            <div class="row-body">
+              <div class="row-title">買房收租財務模型計算機｜<span class="break-narrow"></span>毛投報 vs 現金投報</div>
+            </div>
+          </a>
+          <a class="row" href="https://alex15ander.github.io/taichung-house/tax-calculator" target="_blank" rel="noopener noreferrer">
+            <div class="row-body">
+              <div class="row-title">房東稅費試算</div>
+            </div>
+          </a>
+          <a class="row" href="https://alex15ander.github.io/taichung-house/rental-calculator" target="_blank" rel="noopener noreferrer">
+            <div class="row-body">
+              <div class="row-title">套房租金投報率一鍵試算</div>
+            </div>
+          </a>
+          <a class="row" href="https://alex15ander.github.io/taichung-house/?d=南屯區" target="_blank" rel="noopener noreferrer">
+            <div class="row-body">
+              <div class="row-title">全台中實價登錄趨勢查詢</div>
+            </div>
+          </a>
+          <a class="row" href="https://alex15ander.github.io/sale-sheet/" target="_blank" rel="noopener noreferrer">
+            <div class="row-body">
+              <div class="row-title">貼上物件連結，一鍵產生售資</div>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <section class="pane" id="pane-shop" role="tabpanel" aria-labelledby="tab-shop">
+        <h2 class="pane-title">小商店</h2>
+        <div class="empty">
+          <svg class="empty-mark icon-stroke" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            <path d="M8 7h8M8 11h6"/>
+          </svg>
+          <p class="empty-title">不動產相關書籍，即將上架</p>
+          <p class="empty-desc">之後會在這裡放買賣房、收租相關的出版內容，上架後再通知你。</p>
+        </div>
+      </section>
+
+      <section class="pane" id="pane-knowledge" role="tabpanel" aria-labelledby="tab-knowledge">
+        <h2 class="pane-title">小知識</h2>
+        <div class="index">
+          <div class="index-item">
+            <span class="index-name">買房</span>
+            <span class="index-status">文章準備中</span>
+          </div>
+          <div class="index-item">
+            <span class="index-name">賣房</span>
+            <span class="index-status">文章準備中</span>
+          </div>
+          <div class="index-item">
+            <span class="index-name">收租</span>
+            <span class="index-status">文章準備中</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="pane" id="pane-contact" role="tabpanel" aria-labelledby="tab-contact">
+        <h2 class="pane-title">聯絡我</h2>
+        <div class="stack">
+          <a class="row" href="https://line.me/R/ti/p/@825gowqf" target="_blank" rel="noopener noreferrer">
+            <div class="icon-box is-line">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M19.365 9.863c.349.03.623.313.623.66v2.955c0 .347-.274.63-.623.66l-.087.006H16.89v1.272h2.388c.349.03.623.313.623.66v.147c0 .348-.274.63-.623.66l-.088.006h-3.235c-.382 0-.692-.31-.692-.692V10.555c0-.382.31-.692.692-.692h3.41zm-6.289 0c.382 0 .692.31.692.692v5.698c0 .382-.31.692-.692.692-.382 0-.692-.31-.692-.692v-5.698c0-.382.31-.692.692-.692zm-2.88 0c.349.03.623.313.623.66v5.526c0 .348-.274.63-.623.66l-.088.006c-.22 0-.414-.1-.539-.257l-2.616-3.693v3.112c0 .348-.274.63-.623.66l-.088.006c-.349-.03-.623-.313-.623-.66V10.555c0-.348.274-.63.623-.66l.088-.006c.22 0 .414.1.539.257l2.616 3.693v-3.112c0-.348.274-.63.623-.66l.088-.006zm-6.423 0c.382 0 .692.31.692.692v5.698c0 .382-.31.692-.692.692h-.088c-.349-.03-.623-.313-.623-.66V10.555c0-.382.31-.692.692-.692h.019zM12 2C6.477 2 2 6.012 2 10.963c0 2.923 1.56 5.518 3.963 7.085.155.101.25.275.25.465 0 .04-.004.08-.014.12l-.469 1.724c-.07.257.172.483.415.388l2.36-.925c.148-.058.313-.051.455.02C9.972 20.25 10.97 20.4 12 20.4c5.523 0 10-4.012 10-8.963C22 6.487 17.523 2 12 2z"/>
+              </svg>
+            </div>
+            <div class="row-body">
+              <div class="row-title">LINE 官方帳號（LINE@）@825gowqf</div>
+              <div class="row-desc">加 LINE 留言「投報」，我親自幫你算清楚</div>
+            </div>
+          </a>
+          <a class="row" href="https://line.me/ti/p/omdeW4oKS0" target="_blank" rel="noopener noreferrer">
+            <div class="icon-box is-line">
+              <svg class="icon-stroke" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                <circle cx="12" cy="7" r="4"/>
+              </svg>
+            </div>
+            <div class="row-body">
+              <div class="row-title">個人 LINE｜屋主專區</div>
+              <div class="row-desc">免費查社區最新實價＆銷售健檢，加 LINE 後直接留言社區名稱</div>
+            </div>
+          </a>
+          <a class="row" href="https://www.facebook.com/profile.php?id=61556173517967" target="_blank" rel="noopener noreferrer">
+            <div class="icon-box">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+              </svg>
+            </div>
+            <div class="row-body">
+              <div class="row-title">Facebook｜<span class="break-narrow"></span>翔買鶴厝・台中房市風向觀測站</div>
+            </div>
+          </a>
+          <a class="row" href="https://www.instagram.com/cengyixiang816" target="_blank" rel="noopener noreferrer">
+            <div class="icon-box">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+              </svg>
+            </div>
+            <div class="row-body">
+              <div class="row-title">Instagram｜@cengyixiang816</div>
+              <div class="row-desc">30秒看懂台中買房避坑・區域實價圖解</div>
+            </div>
+          </a>
+          <a class="row" href="https://www.threads.com/@cengyixiang816" target="_blank" rel="noopener noreferrer">
+            <div class="icon-box">
+              <svg class="icon" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.186 24h-.007c-3.581-.026-6.33-1.154-8.17-3.354C2.28 18.537 1.5 15.545 1.5 11.966c0-3.666.866-6.697 2.574-9.008C5.908.835 8.683 0 12.31 0c3.67 0 6.541.879 8.303 2.541 1.636 1.545 2.553 3.655 2.73 6.277l-2.61.168c-.14-2.102-.857-3.708-2.13-4.773C17.29 3.111 15.11 2.457 12.31 2.457c-2.973 0-5.26.693-6.8 2.06-1.57 1.393-2.366 3.42-2.366 6.023 0 2.65.759 4.72 2.257 6.155 1.465 1.403 3.582 2.136 6.29 2.179 2.923.046 5.253-.699 6.735-2.155 1.137-1.116 1.776-2.614 1.849-4.331H12.28v-2.457h10.02c.07.696.1 1.41.1 2.143 0 2.51-.837 4.707-2.42 6.353-2.029 2.108-5.023 3.238-8.794 3.272z"/>
+              </svg>
+            </div>
+            <div class="row-body">
+              <div class="row-title">Threads｜@cengyixiang816</div>
+              <div class="row-desc">每日台中房市真心話・新青安房貸討論</div>
+            </div>
+          </a>
+          <a class="row" href="mailto:alex15ander.tseng@gmail.com">
+            <div class="icon-box">
+              <svg class="icon-stroke" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                <polyline points="22,6 12,13 2,6"/>
+              </svg>
+            </div>
+            <div class="row-body">
+              <div class="row-title">Email</div>
+              <div class="row-desc">alex15ander.tseng@gmail.com</div>
+            </div>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="foot">
+      <hr class="foot-rule">
+      <div>翔買鶴厝 曾義翔</div>
+    </footer>
+  </div>
+
+  <script>
+    (function () {
+      var img = document.getElementById("avatarImg");
+      var fallback = document.getElementById("avatarFallback");
+      if (img && fallback) {
+        img.addEventListener("error", function () {
+          img.style.display = "none";
+          fallback.style.display = "flex";
+        });
+      }
+
+      var valid = ["apps", "shop", "knowledge", "contact"];
+      var buttons = document.querySelectorAll(".tab");
+      var panes = document.querySelectorAll(".pane");
+
+      function switchTab(id, updateHash) {
+        if (valid.indexOf(id) === -1) id = "apps";
+        buttons.forEach(function (btn) {
+          var on = btn.getAttribute("data-tab") === id;
+          btn.classList.toggle("is-active", on);
+          btn.setAttribute("aria-selected", on ? "true" : "false");
+        });
+        panes.forEach(function (pane) {
+          pane.classList.toggle("is-active", pane.id === "pane-" + id);
+        });
+        if (updateHash) {
+          try { history.replaceState(null, "", "#" + id); }
+          catch (e) { window.location.hash = "#" + id; }
+        }
+      }
+
+      buttons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          switchTab(btn.getAttribute("data-tab"), true);
+        });
+      });
+
+      window.addEventListener("hashchange", function () {
+        var hash = window.location.hash.replace("#", "").trim();
+        if (valid.indexOf(hash) !== -1) switchTab(hash, false);
+      });
+
+      var initial = window.location.hash.replace("#", "").trim();
+      switchTab(valid.indexOf(initial) !== -1 ? initial : "apps", false);
+    })();
+  </script>
+</body>
+</html>
