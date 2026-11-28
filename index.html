@@ -406,6 +406,18 @@
       text-align: center;
       color: var(--color-tertiary);
       font-size: 12px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .foot-logo {
+      width: 60px;
+      height: 60px;
+      border-radius: 50%;
+      object-fit: cover;
+      display: block;
     }
 
     @media (min-width: 640px) {
@@ -548,7 +560,10 @@
       </section>
     </main>
 
-    <footer class="foot" id="pageFooter">翔買鶴厝 曾義翔</footer>
+    <footer class="foot">
+      <img class="foot-logo" src="assets/logo.png" width="60" height="60" alt="翔買鶴厝 Logo">
+      <div id="pageFooter">翔買鶴厝 曾義翔</div>
+    </footer>
   </div>
 
   <script>
