@@ -152,58 +152,12 @@
       line-height: 1.5;
       color: var(--color-ink);
       max-width: 28em;
-      margin: 0 auto 24px;
+      margin: 0 auto 8px;
       text-wrap: pretty;
     }
 
     .break-narrow {
       display: block;
-    }
-
-    .cta {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      width: 100%;
-      min-height: 50px;
-      padding: 12px 16px;
-      background-color: var(--color-accent);
-      color: var(--color-surface);
-      border: 0;
-      border-radius: var(--radius-btn);
-      font-family: var(--font-body);
-      font-size: 16px;
-      font-weight: 600;
-      line-height: 1.35;
-      text-decoration: none;
-      text-align: center;
-      transition: background-color 0.15s ease, transform 0.1s ease;
-    }
-
-    .cta:hover {
-      background-color: var(--color-accent-hover);
-    }
-
-    .cta:active {
-      transform: scale(0.985);
-    }
-
-    .cta-icon {
-      width: 20px;
-      height: 20px;
-      flex-shrink: 0;
-      fill: var(--color-line);
-    }
-
-    .cta-break {
-      display: none;
-    }
-
-    @media (max-width: 639px) {
-      .cta-break {
-        display: block;
-      }
     }
 
     .tabs-wrap {
@@ -250,6 +204,27 @@
       background-color: var(--color-surface);
       font-weight: 600;
       box-shadow: var(--shadow-seg);
+    }
+
+
+    .tab-desc-wrap {
+      padding: 0 var(--space-page) 16px;
+    }
+
+    .tab-desc {
+      margin: 0 auto;
+      max-width: 320px;
+      text-align: center;
+      font-size: 13px;
+      font-weight: 400;
+      line-height: 1.55;
+      color: var(--color-secondary);
+      text-wrap: pretty;
+      word-break: keep-all;
+    }
+
+    .tab-desc.is-empty {
+      display: none;
     }
 
     .main {
@@ -440,7 +415,7 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
-      .cta, .tab { transition: none; }
+      .tab { transition: none; }
       html.js .pane.is-active { animation: none; }
     }
   </style>
@@ -455,12 +430,6 @@
       <h1 class="person-name" id="personName">曾義翔</h1>
       <p class="brand-line" id="brandLine">翔買鶴厝｜台中買房收租顧問</p>
       <p class="one-liner" id="oneLiner">幫第一次投資買房收租的台中人，<span class="break-narrow"></span>在出價前算清楚投報和風險</p>
-      <a class="cta" id="headerCta" href="https://line.me/R/ti/p/@825gowqf" target="_blank" rel="noopener noreferrer">
-        <svg class="cta-icon" viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M19.365 9.863c.349.03.623.313.623.66v2.955c0 .347-.274.63-.623.66l-.087.006H16.89v1.272h2.388c.349.03.623.313.623.66v.147c0 .348-.274.63-.623.66l-.088.006h-3.235c-.382 0-.692-.31-.692-.692V10.555c0-.382.31-.692.692-.692h3.41zm-6.289 0c.382 0 .692.31.692.692v5.698c0 .382-.31.692-.692.692-.382 0-.692-.31-.692-.692v-5.698c0-.382.31-.692.692-.692zm-2.88 0c.349.03.623.313.623.66v5.526c0 .348-.274.63-.623.66l-.088.006c-.22 0-.414-.1-.539-.257l-2.616-3.693v3.112c0 .348-.274.63-.623.66l-.088.006c-.349-.03-.623-.313-.623-.66V10.555c0-.348.274-.63.623-.66l.088-.006c.22 0 .414.1.539.257l2.616 3.693v-3.112c0-.348.274-.63.623-.66l.088-.006zm-6.423 0c.382 0 .692.31.692.692v5.698c0 .382-.31.692-.692.692h-.088c-.349-.03-.623-.313-.623-.66V10.555c0-.382.31-.692.692-.692h.019zM12 2C6.477 2 2 6.012 2 10.963c0 2.923 1.56 5.518 3.963 7.085.155.101.25.275.25.465 0 .04-.004.08-.014.12l-.469 1.724c-.07.257.172.483.415.388l2.36-.925c.148-.058.313-.051.455.02C9.972 20.25 10.97 20.4 12 20.4c5.523 0 10-4.012 10-8.963C22 6.487 17.523 2 12 2z"/>
-        </svg>
-        <span id="headerCtaText">加 LINE 留言「投報」，<span class="cta-break"></span>我親自幫你算清楚</span>
-      </a>
     </header>
 
     <nav class="tabs-wrap" aria-label="主要分頁">
@@ -471,6 +440,10 @@
         <li><button type="button" class="tab" data-tab="contact" id="tab-contact" role="tab" aria-selected="false" aria-controls="pane-contact">聯絡我</button></li>
       </ul>
     </nav>
+
+    <div class="tab-desc-wrap">
+      <p class="tab-desc" id="tabDesc">這些是我自己做的小程式，歡迎取用；想要其他功能，歡迎留言許願。</p>
+    </div>
 
     <main class="main">
       <section class="pane is-active" id="pane-apps" role="tabpanel" aria-labelledby="tab-apps">
@@ -585,8 +558,12 @@
         brand: "翔買鶴厝｜台中買房收租顧問",
         tagline: "幫第一次投資買房收租的台中人，在出價前算清楚投報和風險",
         photo: "",
-        ctaText: "加 LINE 留言「投報」，我親自幫你算清楚",
-        ctaUrl: "https://line.me/R/ti/p/@825gowqf"
+        blurbs: {
+          apps: "這些是我自己做的小程式，歡迎取用；想要其他功能，歡迎留言許願。",
+          shop: "不動產相關書籍準備中，上架後會放在這裡。",
+          knowledge: "買房、賣房、收租的實用知識，陸續整理中。",
+          contact: "有買房、賣房或收租的問題，選一個你習慣的方式找我。"
+        }
       },
       links: [
         { tab: "小應用", sort: 10, name: "買房收租財務模型計算機｜毛投報 vs 現金投報", url: "https://alex15ander.github.io/taichung-house/finance-model", note: "" },
@@ -693,8 +670,12 @@
           brand: map["品牌"] || "",
           tagline: map["一句介紹"] || "",
           photo: map["照片網址"] || "",
-          ctaText: map["主按鈕文字"] || "",
-          ctaUrl: map["主按鈕網址"] || ""
+          blurbs: {
+            apps: map["小應用說明"] || "",
+            shop: map["小商店說明"] || "",
+            knowledge: map["小知識說明"] || "",
+            contact: map["聯絡我說明"] || ""
+          }
         };
       }
 
@@ -734,6 +715,18 @@
       function setText(el, value) {
         if (!el) return;
         el.textContent = value;
+      }
+
+      var currentBlurbs = {};
+      var currentTabId = "apps";
+
+      function updateTabDesc(tabId) {
+        if (tabId) currentTabId = tabId;
+        var el = document.getElementById("tabDesc");
+        if (!el) return;
+        var text = textOf((currentBlurbs || {})[currentTabId] || "");
+        el.textContent = text;
+        el.classList.toggle("is-empty", !text);
       }
 
       function splitTitle(name) {
@@ -821,8 +814,6 @@
         var name = textOf(profile.name) || "曾義翔";
         var brand = textOf(profile.brand);
         var tagline = textOf(profile.tagline);
-        var ctaText = textOf(profile.ctaText);
-        var ctaUrl = safeUrl(profile.ctaUrl);
         setText(document.getElementById("personName"), name);
         setText(document.getElementById("brandLine"), brand);
         var liner = document.getElementById("oneLiner");
@@ -837,32 +828,6 @@
             liner.appendChild(document.createTextNode(tagline.slice(comma + 1)));
           } else {
             liner.textContent = tagline;
-          }
-        }
-        var cta = document.getElementById("headerCta");
-        var ctaLabel = document.getElementById("headerCtaText");
-        if (ctaLabel) {
-          ctaLabel.textContent = "";
-          var mark = "，";
-          var idx = ctaText.indexOf(mark);
-          if (idx > 0) {
-            ctaLabel.appendChild(document.createTextNode(ctaText.slice(0, idx + 1)));
-            var br = document.createElement("span");
-            br.className = "cta-break";
-            ctaLabel.appendChild(br);
-            ctaLabel.appendChild(document.createTextNode(ctaText.slice(idx + 1)));
-          } else {
-            ctaLabel.textContent = ctaText;
-          }
-        }
-        if (cta && ctaUrl) {
-          cta.href = ctaUrl;
-          if (ctaUrl.indexOf("mailto:") === 0) {
-            cta.removeAttribute("target");
-            cta.removeAttribute("rel");
-          } else {
-            cta.setAttribute("target", "_blank");
-            cta.setAttribute("rel", "noopener noreferrer");
           }
         }
         var img = document.getElementById("avatarImg");
@@ -883,6 +848,8 @@
           var shortBrand = brand.split("｜")[0] || "翔買鶴厝";
           foot.textContent = textOf(shortBrand + " " + name);
         }
+        currentBlurbs = (profile && profile.blurbs) ? profile.blurbs : {};
+        updateTabDesc(currentTabId);
       }
 
       function renderLists(links) {
@@ -983,6 +950,7 @@
         document.querySelectorAll(".pane").forEach(function (pane) {
           pane.classList.toggle("is-active", pane.id === "pane-" + id);
         });
+        updateTabDesc(id);
         if (updateHash) {
           try { history.replaceState(null, "", "#" + id); }
           catch (e) { window.location.hash = "#" + id; }
