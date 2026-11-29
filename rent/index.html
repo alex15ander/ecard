@@ -1,0 +1,1222 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>收租知識｜翔買鶴厝</title>
+  <meta name="theme-color" content="#F5F5F7">
+  <meta name="description" content="給想在台中出租的屋主與準房東：房東需知、一般出租、公益出租人、社會住宅包租代管、所得稅算法。五個主題共 25 張知識圖卡。">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="收租知識｜翔買鶴厝">
+  <meta property="og:description" content="給想在台中出租的屋主與準房東：房東需知、一般出租、公益出租人、社會住宅包租代管、所得稅算法。">
+  <meta property="og:url" content="https://alex15ander.github.io/ecard/rent/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+    html {
+      scroll-behavior: smooth;
+      background-color: #F5F5F7;
+    }
+    body {
+      background-color: #F5F5F7;
+      color: #0F2042;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "PingFang TC", "Noto Sans TC", "Helvetica Neue", sans-serif;
+      line-height: 1.5;
+      font-size: 17px;
+      min-height: 100vh;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    :focus-visible {
+      outline: 2px solid #0F2042;
+      outline-offset: 2px;
+    }
+    .page-container {
+      width: 100%;
+      max-width: 720px;
+      padding: 20px 20px 72px;
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+    }
+    .page-main-content {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      width: 100%;
+    }
+    .site-header {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding-top: 8px;
+    }
+    .brand-nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 44px;
+    }
+    .brand-nav-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: #0F2042;
+      font-weight: 600;
+      font-size: 17px;
+      min-height: 44px;
+    }
+    .brand-logo-img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      object-fit: contain;
+      background: #FFFFFF;
+      display: block;
+    }
+    .nav-back-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #0F2042;
+      background-color: #E8E8ED;
+      padding: 8px 14px;
+      border-radius: 980px;
+      text-decoration: none;
+      min-height: 36px;
+    }
+    .nav-back-pill:hover {
+      background-color: #DEDEE3;
+    }
+    .header-hero {
+      text-align: left;
+      padding: 8px 0 4px;
+    }
+    .page-title {
+      font-size: 34px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: #0F2042;
+      line-height: 1.15;
+      margin-bottom: 8px;
+    }
+    .page-subtitle {
+      font-size: 17px;
+      color: #6E6E73;
+      line-height: 1.4;
+    }
+    .index-card {
+      background-color: #FFFFFF;
+      border-radius: 18px;
+      padding: 8px 0 10px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06);
+    }
+    .index-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: #6E6E73;
+      letter-spacing: 0;
+      text-transform: none;
+      margin: 0;
+      padding: 12px 20px 6px;
+    }
+    .index-list {
+      display: block;
+      list-style: none;
+    }
+    .index-list li + li .index-link {
+      border-top: 1px solid rgba(60, 60, 67, 0.12);
+    }
+    .index-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 48px;
+      margin: 0 20px;
+      padding: 12px 0;
+      background: transparent;
+      border: none;
+      border-radius: 0;
+      text-decoration: none;
+      color: #0F2042;
+      font-size: 17px;
+      font-weight: 400;
+    }
+    .index-link:hover {
+      color: #1E3A6E;
+    }
+    .index-arrow {
+      color: #C7C7CC;
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 1;
+    }
+    .instructions-box {
+      background-color: #FFFFFF;
+      border: none;
+      border-radius: 18px;
+      padding: 20px 22px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06);
+    }
+    .instructions-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: #0F2042;
+      margin-bottom: 10px;
+    }
+    .instructions-list {
+      list-style: disc;
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      color: #6E6E73;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+    .theme-section {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      scroll-margin-top: 16px;
+    }
+    .section-header {
+      padding: 4px 4px 0;
+    }
+    .section-title {
+      font-size: 24px;
+      font-weight: 700;
+      color: #0F2042;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+    .cards-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .card-unit {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .dark-card {
+      background-color: #FFFFFF;
+      border: none;
+      border-radius: 18px;
+      padding: 24px 22px 20px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+    .dark-card::before {
+      content: none;
+    }
+    .card-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .card-num-badge {
+      display: inline-block;
+      background-color: #F5F5F7;
+      color: #6E6E73;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      padding: 4px 9px;
+      border-radius: 8px;
+    }
+    .card-brand-tag {
+      font-size: 13px;
+      font-weight: 600;
+      color: #6E6E73;
+      letter-spacing: 0;
+    }
+    .card-heading {
+      font-size: 22px;
+      font-weight: 700;
+      color: #0F2042;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+    .card-body-lines {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+    .card-line {
+      font-size: 17px;
+      line-height: 1.55;
+      color: #0F2042;
+    }
+    .card-footnote-box {
+      border-top: 1px solid rgba(60, 60, 67, 0.12);
+      padding-top: 12px;
+    }
+    .card-footnote-text {
+      font-size: 13px;
+      line-height: 1.5;
+      color: #6E6E73;
+      word-break: break-word;
+    }
+    .card-supplement {
+      border: none;
+      border-radius: 18px;
+      background-color: #FFFFFF;
+      overflow: hidden;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06);
+    }
+    .supplement-summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 44px;
+      padding: 12px 18px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #6E6E73;
+      cursor: pointer;
+      user-select: none;
+      background-color: #FFFFFF;
+    }
+    .supplement-summary:hover {
+      color: #0F2042;
+    }
+    .supplement-summary:focus-visible {
+      outline: 2px solid #0F2042;
+      outline-offset: -2px;
+    }
+    .supplement-summary::after {
+      content: "›";
+      font-size: 20px;
+      color: #C7C7CC;
+      transform: rotate(90deg);
+      transition: transform 0.2s ease;
+    }
+    .card-supplement[open] .supplement-summary::after {
+      transform: rotate(270deg);
+    }
+    .card-supplement[open] .supplement-summary {
+      border-bottom: 1px solid rgba(60, 60, 67, 0.12);
+    }
+    .supplement-content {
+      padding: 14px 18px 18px;
+      font-size: 15px;
+      line-height: 1.6;
+      color: #6E6E73;
+      background-color: #FFFFFF;
+    }
+    .back-to-index-wrap {
+      display: flex;
+      justify-content: center;
+      padding: 4px 0 8px;
+    }
+    .back-to-index-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 22px;
+      background-color: #E8E8ED;
+      border: none;
+      border-radius: 980px;
+      color: #0F2042;
+      font-size: 15px;
+      font-weight: 500;
+      text-decoration: none;
+      box-shadow: none;
+    }
+    .back-to-index-btn:hover {
+      background-color: #DEDEE3;
+    }
+    .verification-footer {
+      background-color: #FFFFFF;
+      border: none;
+      border-radius: 18px;
+      padding: 24px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06);
+    }
+    .footer-block-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: #0F2042;
+      margin-bottom: 12px;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+    }
+    .footer-ordered-list {
+      padding-left: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 14px;
+      line-height: 1.55;
+      color: #6E6E73;
+    }
+    .footer-ordered-list a {
+      color: #0F2042;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      word-break: break-all;
+    }
+    .footer-ordered-list a:hover {
+      color: #1E3A6E;
+    }
+    .site-sign-off {
+      text-align: center;
+      padding-top: 4px;
+      font-size: 15px;
+      font-weight: 600;
+      color: #0F2042;
+      letter-spacing: 0;
+    }
+    @media (max-width: 399px) {
+      .page-title { font-size: 30px; }
+      .card-heading { font-size: 20px; }
+      body { font-size: 16px; }
+      .card-line { font-size: 16px; }
+    }
+    /* overflow fix: long official URLs inside 補充 must wrap at 375px */
+    .supplement-content a {
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+
+  </style>
+</head>
+<body>
+
+  <div class="page-container">
+
+    <!-- 頁首與導覽 -->
+    <header class="site-header">
+      <nav class="brand-nav-bar" aria-label="導覽">
+        <a href="../#knowledge" class="brand-nav-link" title="回電子名片小知識分頁">
+          <img src="../assets/logo.png" alt="" width="32" height="32" class="brand-logo-img" aria-hidden="true">
+          <span>翔買鶴厝</span>
+        </a>
+        <a href="../#knowledge" class="nav-back-pill">‹ 回小知識</a>
+      </nav>
+
+      <div class="header-hero">
+        <h1 class="page-title">收租知識</h1>
+        <p class="page-subtitle">給想在台中出租的屋主與準房東</p>
+      </div>
+    </header>
+
+    <main class="page-main-content">
+      <!-- 閱讀與使用說明 -->
+      <section class="instructions-box" aria-labelledby="instructions-heading">
+        <h2 class="instructions-title" id="instructions-heading">閱讀與使用說明</h2>
+        <ul class="instructions-list">
+          <li>稅額、可否適用優惠，都要依房屋使用情形、承租人身分、契約類型與所得年度個案計算，卡片只寫一般規定，不能當成你的應納稅額。</li>
+          <li>公益出租人與社會住宅包租代管的所得稅算法不同：前者超過免稅額部分，必要費用率原則 43%；後者原則 60%，不要混用。</li>
+          <li>查證時，臺中目前可加入的是社會住宅包租代管第 5 期（開發媒合至 116 年 12 月 31 日）；補助金額依方案與房客身分而異。開發費是補助業者，不是房東現金。</li>
+          <li>法律、契約與稅務判斷，卡片已註明「請洽專業人士」，不可當成個案結論。</li>
+        </ul>
+      </section>
+
+      <!-- 最上方：知識索引 -->
+      <nav class="index-card" id="index" aria-labelledby="index-heading">
+        <h2 class="index-title" id="index-heading">知識索引</h2>
+        <ul class="index-list">
+          <li>
+            <a href="#duty" class="index-link">
+              <span>房東需知</span>
+              <span class="index-arrow" aria-hidden="true">›</span>
+            </a>
+          </li>
+          <li>
+            <a href="#general" class="index-link">
+              <span>一般出租</span>
+              <span class="index-arrow" aria-hidden="true">›</span>
+            </a>
+          </li>
+          <li>
+            <a href="#public" class="index-link">
+              <span>公益出租人</span>
+              <span class="index-arrow" aria-hidden="true">›</span>
+            </a>
+          </li>
+          <li>
+            <a href="#social" class="index-link">
+              <span>社會住宅包租代管</span>
+              <span class="index-arrow" aria-hidden="true">›</span>
+            </a>
+          </li>
+          <li>
+            <a href="#income" class="index-link">
+              <span>所得稅算法</span>
+              <span class="index-arrow" aria-hidden="true">›</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- 主題一、房東需知 -->
+      <section class="theme-section" id="duty" aria-labelledby="sec-duty-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-duty-title">主題一、房東需知</h2>
+        </header>
+
+        <div class="cards-grid">
+          <!-- 卡 1-1 -->
+          <article class="card-unit" aria-labelledby="card-1-1-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 1-1</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-1-1-title">住宅出租先對過條例</h3>
+              <div class="card-body-lines">
+                <p class="card-line">出租供居住且租期達30日</p>
+                <p class="card-line">原則適用租賃住宅條例</p>
+                <p class="card-line">房東要交付並保持可住</p>
+                <p class="card-line">廣告內容也要和事實相符</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：租賃住宅市場發展及管理條例第 3、4、5、8、13 條｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：休閒旅遊、政府或合作社經營管理、租期未達 30 日者，不適用該條例。適用時，出租人與承租人間視為具消費關係，並適用消費者保護法。個案請洽專業人士。</p>
+              </div>
+            </details>
+          </article>
+          <!-- 卡 1-2 -->
+          <article class="card-unit" aria-labelledby="card-1-2-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 1-2</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-1-2-title">租約要給足審閱期</h3>
+              <div class="card-body-lines">
+                <p class="card-line">定型化契約審閱至少3日</p>
+                <p class="card-line">不得禁止設籍或報租賃費</p>
+                <p class="card-line">也不得禁止申請租金補貼</p>
+                <p class="card-line">應記載漏寫依法仍構成契約</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：內政部〈住宅租賃定型化契約應記載及不得記載事項〉（114/4/18 修正）；消費者保護法第 17 條；租賃住宅市場發展及管理條例第 5 條｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：現行版本為內政部 114 年 4 月 18 日台內地字第 1140113583 號公告修正應記載事項第 18 點，自即日生效。不得記載事項尚包括不得記載拋棄審閱期間、廣告僅供參考，以及稅賦較出租前增加時改由承租人負擔等。個案請洽專業人士。</p>
+              </div>
+            </details>
+          </article>
+          <!-- 卡 1-3 -->
+          <article class="card-unit" aria-labelledby="card-1-3-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 1-3</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-1-3-title">押金最多只能收兩個月</h3>
+              <div class="card-body-lines">
+                <p class="card-line">住宅租賃押金不得逾2個月</p>
+                <p class="card-line">租約消滅並清償債務後</p>
+                <p class="card-line">要返還或抵充後的餘額</p>
+                <p class="card-line">押金不能任意全部沒收</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：租賃住宅市場發展及管理條例第 7 條；土地法第 99 條｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：土地法第 99 條對擔保金亦規定不得超過二個月租金。得抵充的是租約所生債務，須有依據，不能只以「屋況不佳」沒收全部。個案請洽專業人士。</p>
+              </div>
+            </details>
+          </article>
+          <!-- 卡 1-4 -->
+          <article class="card-unit" aria-labelledby="card-1-4-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 1-4</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-1-4-title">修繕範圍要先說清楚</h3>
+              <div class="card-body-lines">
+                <p class="card-line">簽約前說明修繕項目範圍</p>
+                <p class="card-line">並提供修繕時的聯絡方式</p>
+                <p class="card-line">到期不修房客可自修扣租</p>
+                <p class="card-line">原則由房東負必要修繕</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：租賃住宅市場發展及管理條例第 8 條；民法第 429、430 條｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：損壞如可歸責於承租人，不在房東當然負擔之列。契約可另約定修繕分工，但應具體說明並經確認。房東為修繕所為之必要行為，承租人不得拒絕。個案請洽專業人士。</p>
+              </div>
+            </details>
+          </article>
+          <!-- 卡 1-5 -->
+          <article class="card-unit" aria-labelledby="card-1-5-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 1-5</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-1-5-title">終止、消防與稅籍要記</h3>
+              <div class="card-body-lines">
+                <p class="card-line">法定終止須書面並附事證</p>
+                <p class="card-line">一般前30日、重建前3個月</p>
+                <p class="card-line">住宅應設住警器並維護</p>
+                <p class="card-line">自住改出租應申報使用情形</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：租賃住宅市場發展及管理條例第 10、11 條；消防法第 6 條第 5 項；財政部稅務入口網〈年度中房屋使用情形有所變更，要如何申請及如何課徵房屋稅？〉；土地稅法第 41 條｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：出租人法定提前終止事由包括：承租人毀損不為修繕或相當賠償、遲付租金或費用達二個月租額經催告仍拒繳、未經書面同意轉租、為重新建築而必要收回等；重建收回應於終止前三個月書面通知，其餘法定終止原則於終止前三十日。承租人亦有長期療養、催告後仍不修繕等法定終止事由。非屬應設火警自動警報設備之住宅場所，管理權人應設置並維護住宅用火災警報器。房屋使用情形變更致稅額減少者，須於當期房屋稅開徵 40 日前（通常為 3 月 22 日）申報，始自當期適用；逾期或稅額增加者，自次期適用。原地價稅適用自用住宅用地者，出租後原因、事實消滅，應向稽徵機關申報。個案請洽地方稅稽徵機關或專業人士。</p>
+              </div>
+            </details>
+          </article>
+        </div>
+
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+
+      <!-- 主題二、一般出租 -->
+      <section class="theme-section" id="general" aria-labelledby="sec-general-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-general-title">主題二、一般出租</h2>
+        </header>
+
+        <div class="cards-grid">
+          <!-- 卡 2-1 -->
+          <article class="card-unit" aria-labelledby="card-2-1-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 2-1</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-2-1-title">先分清自行出租或代管</h3>
+              <div class="card-body-lines">
+                <p class="card-line">自行出租由房東自己管理</p>
+                <p class="card-line">代管是委託合法代管業</p>
+                <p class="card-line">包租是業者承租再轉租</p>
+                <p class="card-line">權利義務和報稅規定不同</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：租賃住宅市場發展及管理條例第 3、17 條｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：委託代管業或出租予包租業轉租，且契約約定供居住使用一年以上者，所得稅另有與一般自行出租不同的減徵規定。個案請洽專業人士。</p>
+              </div>
+            </details>
+          </article>
+          <!-- 卡 2-2 -->
+          <article class="card-unit" aria-labelledby="card-2-2-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 2-2</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-2-2-title">代管包租要查是否合法</h3>
+              <div class="card-body-lines">
+                <p class="card-line">代管業包租業須經許可</p>
+                <p class="card-line">領得登記證後才可以營業</p>
+                <p class="card-line">並應置租賃住宅管理人員</p>
+                <p class="card-line">可到內政部系統查證業者</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：租賃住宅市場發展及管理條例第 19 條；內政部不動產服務業資訊系統｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：查詢頁面為內政部「不動產服務業資訊系統」租賃住宅服務業：<a href="https://resim.moi.gov.tw/Home/RentIndex" target="_blank" rel="noopener noreferrer">https://resim.moi.gov.tw/Home/RentIndex</a> 。不要把一般不動產經紀業執照，直接當成租賃住宅服務業登記。個案請洽地方主管機關。</p>
+              </div>
+            </details>
+          </article>
+          <!-- 卡 2-3 -->
+          <article class="card-unit" aria-labelledby="card-2-3-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 2-3</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-2-3-title">出租後房屋稅可能變高</h3>
+              <div class="card-body-lines">
+                <p class="card-line">自住改出租會失去自住稅率</p>
+                <p class="card-line">臺中自住原則1.2%、特定1%</p>
+                <p class="card-line">達租金標準再按出租稅率</p>
+                <p class="card-line">空置非自住適用較高稅率</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：臺中市房屋稅徵收率自治條例（自 113/7/1 施行）；臺中市政府地方稅務局〈房屋稅稅率〉｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：臺中市自住、公益出租人出租使用為 1.2%；本人、配偶及未成年子女全國僅持有一戶、供自住且房屋現值在一定金額以下者為 1%。出租並申報租賃所得達所得稅法當地一般租金標準者，全國持有 4 戶以下每戶 1.5%、5 至 6 戶 2%、7 戶以上 2.4%。其他住家用房屋（含空置）2 戶以下 3.2%、3 至 4 戶 3.8%、5 至 6 戶 4.2%、7 戶以上 4.8%。戶數按全國總持有應稅房屋計算。此為一般規定，不是你的應納稅額。個案請洽臺中市政府地方稅務局。</p>
+              </div>
+            </details>
+          </article>
+          <!-- 卡 2-4 -->
+          <article class="card-unit" aria-labelledby="card-2-4-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 2-4</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-2-4-title">地價稅可能改按一般稅率</h3>
+              <div class="card-body-lines">
+                <p class="card-line">自用住宅用地按千分之二</p>
+                <p class="card-line">須設籍且無出租或營業</p>
+                <p class="card-line">改出租後原則不再適用</p>
+                <p class="card-line">一般用地基本稅率千分之十</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：土地稅法第 9、16、17、41 條｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：自用住宅用地另有都市土地未超過 3 公畝、非都市土地未超過 7 公畝，且土地所有權人與其配偶及未成年受扶養親屬以一處為限等條件。特別稅率應於地價稅開徵 40 日前申請；適用原因、事實消滅時應即申報。超過累進起點地價者，一般用地另按超過部分課徵千分之十五至千分之五十五。個案請洽地方稅稽徵機關。</p>
+              </div>
+            </details>
+          </article>
+          <!-- 卡 2-5 -->
+          <article class="card-unit" aria-labelledby="card-2-5-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 2-5</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-2-5-title">簽約點交後還要依法報稅</h3>
+              <div class="card-body-lines">
+                <p class="card-line">入住與退租都要會同點交</p>
+                <p class="card-line">現況照片和確認書要留存</p>
+                <p class="card-line">租金屬租賃所得應申報</p>
+                <p class="card-line">收現金租金可能要繳印花稅</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：租賃住宅市場發展及管理條例第 12 條；所得稅法第 14 條；財政部稅務入口網〈房子出租〉（更新 114/8/11）｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：一方未會同點交，經他方定相當期限催告仍不會同者，視為完成點交。在租約上逐月簽章註明租金收訖，契約具代替銀錢收據性質，應按銀錢收據稅率千分之四繳納印花稅；如以支票支付，並於合約載明票據名稱及其號碼，依該則說明得免繳該筆印花稅。此為一般規定，個案請洽稽徵機關或專業人士。</p>
+              </div>
+            </details>
+          </article>
+        </div>
+
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+
+      <!-- 主題三、公益出租人 -->
+      <section class="theme-section" id="public" aria-labelledby="sec-public-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-public-title">主題三、公益出租人</h2>
+        </header>
+
+        <div class="cards-grid">
+          <!-- 卡 3-1 -->
+          <article class="card-unit" aria-labelledby="card-3-1-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 3-1</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-3-1-title">公益出租人要先符合資格</h3>
+              <div class="card-body-lines">
+                <p class="card-line">須是住宅所有權人等資格者</p>
+                <p class="card-line">出租給符合租金補貼資格者</p>
+                <p class="card-line">並經縣市主管機關認定</p>
+                <p class="card-line">不是自認就能適用優惠</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：住宅法第 3 條（修正日期 115/3/4）｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：住宅所有權人，或未辦建物所有權第一次登記、所有人不明之房屋稅納稅義務人，將住宅出租予符合租金補貼申請資格者，或出租予社會福利團體轉租予符合資格者，經直轄市、縣（市）主管機關認定，為公益出租人。個案請洽臺中市住宅發展工程處。</p>
+              </div>
+            </details>
+          </article>
+          <!-- 卡 3-2 -->
+          <article class="card-unit" aria-labelledby="card-3-2-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 3-2</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-3-2-title">房屋稅地價稅有優惠</h3>
+              <div class="card-body-lines">
+                <p class="card-line">經認定且在有效期間內</p>
+                <p class="card-line">臺中房屋稅按1.2%課徵</p>
+                <p class="card-line">地價稅得按自用稅率2‰</p>
+                <p class="card-line">實際減免以地方核定為準</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：住宅法第 16 條；臺中市政府地方稅務局〈公益出租人適用 1.2% 房屋稅率〉；土地稅法第 17 條｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：臺中市政府地方稅務局說明，經主管機關核定為公益出租人，於核定有效期間內，出租房屋可適用 1.2% 房屋稅率，並依主管機關提供之名單主動核課，免再提出申請。地價稅部分，住宅法第 16 條規定地方得按自用住宅用地稅率課徵，並由地方自治條例定之；自用住宅用地稅率為千分之二。本輪未取得臺中市該自治條例全文逐條核對，實際減免請向臺中市政府地方稅務局確認。此為一般規定，不是你的應納稅額。</p>
+              </div>
+            </details>
+          </article>
+          <!-- 卡 3-3 -->
+          <article class="card-unit" aria-labelledby="card-3-3-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 3-3</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-3-3-title">租金所得每月有1.5萬免稅</h3>
+              <div class="card-body-lines">
+                <p class="card-line">每屋每月1.5萬以內可免稅</p>
+                <p class="card-line">超過部分再減必要費用</p>
+                <p class="card-line">未舉證時費用率原則43%</p>
+                <p class="card-line">別和社宅60%費用率混用</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：住宅法第 15 條；財政部〈住宅出租享節稅 符合法令不論信託均適用〉｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：須將住宅出租予依住宅法接受主管機關租金補貼，或其他機關辦理之各項租金補貼者。免稅實施年限為五年，屆期前半年行政院得視情況延長。必要費用可逐項舉證，或依應稅租金收入 43% 計算。租賃契約資料除作為該項租稅減免使用外，不得作為查核其租賃所得之依據。此為一般規定，不是你的應納稅額。個案請洽國稅局或專業人士。</p>
+              </div>
+            </details>
+          </article>
+          <!-- 卡 3-4 -->
+          <article class="card-unit" aria-labelledby="card-3-4-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 3-4</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-3-4-title">臺中怎麼被認定或申請</h3>
+              <div class="card-body-lines">
+                <p class="card-line">房客已領補貼多逕行認定</p>
+                <p class="card-line">房東通常不必再自行申請</p>
+                <p class="card-line">房客合格但尚未申請補貼</p>
+                <p class="card-line">可向住宅發展工程處申請</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：臺中市住宅發展工程處〈公益出租人申請文件〉；住宅法第 3、15 條｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：該處說明，只要將住宅出租給領有租金補貼資格的房客，且出租人與所有權人為同一人，就可被本府認定為公益出租人，不須自行提出申請。若承租人符合租金補貼申請資格但未申請，所有權人或房屋稅納稅義務人得檢附申請書、身分證明、租約、合法住宅證明及承租人資料等，向臺中市住宅發展工程處申請。綜合所得稅每月 1.5 萬元免稅，以出租予實際接受各項租金補貼者為要件，與房屋稅、地價稅認定路徑可能不同，應分別確認。個案請洽該處、國稅局或專業人士。</p>
+              </div>
+            </details>
+          </article>
+          <!-- 卡 3-5 -->
+          <article class="card-unit" aria-labelledby="card-3-5-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 3-5</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-3-5-title">優惠有期間，條件要核對</h3>
+              <div class="card-body-lines">
+                <p class="card-line">優惠以認定有效期間為準</p>
+                <p class="card-line">房屋稅地價稅所得稅分開看</p>
+                <p class="card-line">自住公益與一般出租不同</p>
+                <p class="card-line">條件與額度要逐項核對</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：住宅法第 15、16 條；臺中市政府地方稅務局〈公益出租人適用 1.2% 房屋稅率〉｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：住宅法第 15、16 條租稅優惠實施年限為五年，屆期前半年行政院得視情況延長。更換房客、租約中斷或不再符合租金補貼相關條件時，可能影響認定與優惠。不要自行把不同制度的免稅額或費用率加總。個案請洽臺中市住宅發展工程處、地方稅務局、國稅局或專業人士。</p>
+              </div>
+            </details>
+          </article>
+        </div>
+
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+
+      <!-- 主題四、社會住宅包租代管 -->
+      <section class="theme-section" id="social" aria-labelledby="sec-social-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-social-title">主題四、社會住宅包租代管</h2>
+        </header>
+
+        <div class="cards-grid">
+          <!-- 卡 4-1 -->
+          <article class="card-unit" aria-labelledby="card-4-1-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 4-1</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-4-1-title">先分清包租和代管</h3>
+              <div class="card-body-lines">
+                <p class="card-line">包租是業者與房東簽包租約</p>
+                <p class="card-line">業者按約付租並轉租管理</p>
+                <p class="card-line">代管是房東與房客直接簽約</p>
+                <p class="card-line">業者負責媒合與住宅管理</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：臺中市住宅發展工程處〈臺中市社會住宅包租代管第 5 期計畫〉；社會住宅包租代管第三期至第五期計畫執行要點第 2、9 點｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：第 5 期規劃為包租包管由業者與房東簽訂 3 年包租約，業者於期間內支付房租，再以二房東轉租並管理；代租代管由業者協助房東出租，房東與房客簽約，業者管理該住宅。參加條件包含合法住宅用途、一門牌一戶不得分租，並應設置住宅用火災警報器及滅火器等，詳見執行要點第 9 點。臺中市受理市場租金上限為每月 3 萬 5 千元。個案請洽主管機關或委託業者。</p>
+              </div>
+            </details>
+          </article>
+          <!-- 卡 4-2 -->
+          <article class="card-unit" aria-labelledby="card-4-2-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 4-2</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-4-2-title">第5期是目前可加入的計畫</h3>
+              <div class="card-body-lines">
+                <p class="card-line">第4期房東加入截止已過</p>
+                <p class="card-line">第5期媒合至116年12月31日</p>
+                <p class="card-line">額度依方案和房客身分而異</p>
+                <p class="card-line">不要用第4期數字直接套用</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：臺中市住宅發展工程處〈臺中市社會住宅包租代管第 4 期計畫〉、〈第 5 期計畫〉；社會住宅包租代管第三期至第五期計畫執行要點（內政部 114/8/27 發布）第 14 點｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：臺中市第 4 期媒合期至 114 年 9 月 30 日（房東加入截止日）；第 5 期開發媒合期至 116 年 12 月 31 日。執行要點第 14 點規定，包租案之包租契約及轉租契約，與代租案之租賃契約，簽約租金均不得逾市場租金價格，應無條件捨去至百位數，且不得計入停車、水電瓦斯及管理費。本輪查無要點中「包租八折、代管九折」之統一文字，故不寫死折數。</p>
+              </div>
+            </details>
+          </article>
+          <!-- 卡 4-3 -->
+          <article class="card-unit" aria-labelledby="card-4-3-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 4-3</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-4-3-title">修繕保險公證可申請補助</h3>
+              <div class="card-body-lines">
+                <p class="card-line">修繕按實際支出核、最長3年</p>
+                <p class="card-line">第5期一般戶包租年最高1萬</p>
+                <p class="card-line">代租一般戶每年最高8千元</p>
+                <p class="card-line">弱勢戶額度較高以要點為準</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：社會住宅包租代管第三期至第五期計畫執行要點第 6、36、37、38 點及附表三、附表四（內政部 114/8/27 發布）｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：第五期修繕獎勵按門牌、實際修繕金額逐年核計，最長三年：包租案一般戶每年最高 1 萬元、三年最高 3 萬元，弱勢戶每年最高 1 萬 5 千元、三年最高 4 萬 5 千元；代租案一般戶每年最高 8 千元、三年最高 2 萬 4 千元，弱勢戶每年最高 1 萬元、三年最高 3 萬元。居家安全相關保險費每屋每年最高 3,500 元。公證費在臺中等非雙北縣市，每一租賃住宅三年最高不得超過 9,000 元；包租契約本身不補助公證費，轉租契約及代租案租賃契約得申請。開發費、媒合費、包管費、代管費是補助租屋服務事業的服務費用，不是房東現金獎勵。補助須符合申請期間、文件與核定，不是保證入袋金額。</p>
+              </div>
+            </details>
+          </article>
+          <!-- 卡 4-4 -->
+          <article class="card-unit" aria-labelledby="card-4-4-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 4-4</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-4-4-title">社宅出租的稅賦優惠不同</h3>
+              <div class="card-body-lines">
+                <p class="card-line">每屋每月1.5萬以內可免稅</p>
+                <p class="card-line">超過部分費用率原則60%</p>
+                <p class="card-line">房屋稅地價稅得比照自住</p>
+                <p class="card-line">不要和公益出租43%混用</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：住宅法第 22、23 條；財政部〈住宅出租享節稅 符合法令不論信託均適用〉；臺中市住宅發展工程處包租代管計畫問與答｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：所得稅：每屋每月租金收入 1 萬 5 千元以下免納綜合所得稅，超過部分未能提具確實證據者，必要費用按應課稅租金收入 60% 計算。房屋稅、地價稅由地方自治條例減免；該處問與答說明，加入包租代管之房東，房屋稅與地價稅等同適用自住住家用稅率。實施年限為五年，屆期前半年行政院得視情況延長。此為一般規定，不是你的應納稅額。個案請洽稅捐稽徵機關。</p>
+              </div>
+            </details>
+          </article>
+          <!-- 卡 4-5 -->
+          <article class="card-unit" aria-labelledby="card-4-5-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 4-5</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-4-5-title">臺中向市府或委託業者申請</h3>
+              <div class="card-body-lines">
+                <p class="card-line">向臺中市住宅發展工程處查詢</p>
+                <p class="card-line">或洽其公告的委託租屋服務事業</p>
+                <p class="card-line">物件須符合資格與安全設備</p>
+                <p class="card-line">申請入口以市府最新公告為準</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：臺中市住宅發展工程處〈臺中市社會住宅包租代管第 5 期計畫〉；社會住宅包租代管第三期至第五期計畫執行要點第 8、9、10 點｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：請至該處「包租代管」專頁查詢最新委託業者與申請方式，網址：<a href="https://thd.taichung.gov.tw/981499/981508/981529/3891515" target="_blank" rel="noopener noreferrer">https://thd.taichung.gov.tw/981499/981508/981529/3891515</a> 。本頁不列出業者電話。物件及出租人資格、應備文件以執行要點及市府最新公告為準。個案請洽該處或專業人士。</p>
+              </div>
+            </details>
+          </article>
+        </div>
+
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+
+      <!-- 主題五、所得稅算法 -->
+      <section class="theme-section" id="income" aria-labelledby="sec-income-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-income-title">主題五、所得稅算法</h2>
+        </header>
+
+        <div class="cards-grid">
+          <!-- 卡 5-1 -->
+          <article class="card-unit" aria-labelledby="card-5-1-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 5-1</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-5-1-title">租賃所得不是整筆租金</h3>
+              <div class="card-body-lines">
+                <p class="card-line">租賃所得是收入減必要費用</p>
+                <p class="card-line">收入含租金，也可能含設算息</p>
+                <p class="card-line">土地出租不能直接扣43%</p>
+                <p class="card-line">先分清收入和所得再申報</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：所得稅法第 14 條第 1 項第 5 類；財政部稅務入口網〈1130 個人出租土地及房屋之所得，是否要課徵綜合所得稅？〉（更新 115/4/10）｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：房屋出租之必要損耗及費用，包括折舊、修理費、地價稅、房屋稅及其附加捐、以出租財產為保險標的物之保險費，以及向金融機構借款購屋而出租所支付之利息等。僅出租土地，只能扣除該地當年度繳納之地價稅，不得扣除 43%。申報租金顯較當地一般租金為低者，稽徵機關得參照當地一般租金調整。應於所得所屬年度之次年度辦理綜合所得稅結算申報。個案請洽國稅局或專業人士。</p>
+              </div>
+            </details>
+          </article>
+          <!-- 卡 5-2 -->
+          <article class="card-unit" aria-labelledby="card-5-2-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 5-2</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-5-2-title">必要費用可採43%或列舉</h3>
+              <div class="card-body-lines">
+                <p class="card-line">一般房屋未舉證時可扣43%</p>
+                <p class="card-line">也可逐項舉證必要損耗費用</p>
+                <p class="card-line">可先試算擇優，但不能重複扣</p>
+                <p class="card-line">43%是費用率不是稅率</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：所得稅法第 14 條；財政部稅務入口網〈房子出租〉（更新 114/8/11）、〈1130〉（更新 115/4/10）｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：可先核算逐項舉證與 43% 標準何者較有利後擇優適用，但同一批費用不能重複扣除。列舉項目須與出租有關，並保存憑證；部分出租或未滿一年者，費用可能須合理分攤。此為一般規定，不是你的應納稅額。個案請洽國稅局或專業人士。</p>
+              </div>
+            </details>
+          </article>
+          <!-- 卡 5-3 -->
+          <article class="card-unit" aria-labelledby="card-5-3-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 5-3</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-5-3-title">押金要按郵政利率設算收入</h3>
+              <div class="card-body-lines">
+                <p class="card-line">收到押金不是全部當成租金</p>
+                <p class="card-line">要按一年期郵政定期利率設算</p>
+                <p class="card-line">114年度利率為年息1.725%</p>
+                <p class="card-line">設算收入同樣可減必要費用</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：所得稅法第 14 條第 1 項第 5 類第 3 款；財政部稅務入口網〈1131 典價及押租金計算租賃收入的標準如何？〉（更新 115/4/10）｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：115 年度適用利率，本輪查無財政部已公告之申報適用數字；以後年度以財政部按中華郵政股份有限公司一年期定期儲金固定利率公告為準。持有期間不足一年者，應按實際期間計算。個案請洽國稅局。</p>
+              </div>
+            </details>
+          </article>
+          <!-- 卡 5-4 -->
+          <article class="card-unit" aria-labelledby="card-5-4-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 5-4</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-5-4-title">出租類型不同，算法就不同</h3>
+              <div class="card-body-lines">
+                <p class="card-line">一般自行出租原則扣43%</p>
+                <p class="card-line">公益出租：1.5萬免稅再扣43%</p>
+                <p class="card-line">社宅包租代管：1.5萬免稅再扣60%</p>
+                <p class="card-line">代管包租滿1年另有6千免稅</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：所得稅法第 14 條；住宅法第 15、23 條；租賃住宅市場發展及管理條例第 17 條；財政部〈住宅出租享節稅 符合法令不論信託均適用〉｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：一般住宅依所得稅法，必要費用率 43%。公益出租人：每屋每月 1 萬 5 千元免稅，應稅部分 43%。社會住宅（住宅法第 23 條）：每屋每月 1 萬 5 千元免稅，應稅部分 60%。依租賃條例第 17 條委託代管或出租予包租業、且契約約定供居住使用一年以上：每月不超過 6 千元部分免稅；超過 6 千元至 2 萬元部分，必要費用率 53%；超過 2 萬元部分，依所得稅法相關法令減除標準（未能舉證時為 43%）。不得把不同制度的免稅額或費用率自行加總。此為一般規定，不是你的應納稅額。個案請洽國稅局或專業人士。</p>
+              </div>
+            </details>
+          </article>
+          <!-- 卡 5-5 -->
+          <article class="card-unit" aria-labelledby="card-5-5-title">
+            <div class="dark-card">
+              <div class="card-topbar">
+                <span class="card-num-badge">卡 5-5</span>
+                <span class="card-brand-tag">翔買鶴厝</span>
+              </div>
+              <h3 class="card-heading" id="card-5-5-title">用法定比率做一筆試算</h3>
+              <div class="card-body-lines">
+                <p class="card-line">【試算】月租2萬、押金4萬</p>
+                <p class="card-line">全年租金24萬，43%為103,200</p>
+                <p class="card-line">租金部分所得先得136,800</p>
+                <p class="card-line">押金再按年息1.725%設算</p>
+              </div>
+              <div class="card-footnote-box">
+                <p class="card-footnote-text">資料來源：所得稅法第 14 條；財政部稅務入口網〈1130〉、〈1131〉（更新 115/4/10）；〈房子出租〉（更新 114/8/11）｜查證日期：2026/11/29</p>
+              </div>
+            </div>
+            <details class="card-supplement">
+              <summary class="supplement-summary">說明</summary>
+              <div class="supplement-content">
+                <p>補充：本例假設一般住宅、自行出租、整年出租，並採法定必要費用率 43%。計算：全年租金 240,000×43%=103,200，租金部分租賃所得 136,800。另以 114 年度年息 1.725% 示範押金設算：40,000×1.725%=690（設算租賃收入），該筆收入同樣可依法減除必要費用。本試算不是你的應納稅額，也不包含綜合所得稅級距與其他所得。115 年度利率以財政部公告為準。個案請洽專業人士。</p>
+              </div>
+            </details>
+          </article>
+        </div>
+
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+    </main>
+
+    <!-- 頁尾：資料來源一覽與待查項目 -->
+    <footer class="verification-footer" aria-label="資料來源與查證說明">
+      <div>
+        <h2 class="footer-block-title">資料來源一覽（查證日期：2026/11/29）</h2>
+        <ol class="footer-ordered-list">
+          <li>租賃住宅市場發展及管理條例（修正日期 112/2/8）<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0060125" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0060125</a></li>
+          <li>住宅法（修正日期 115/3/4）<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0070195" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0070195</a></li>
+          <li>土地稅法（修正日期 114/1/24）<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=G0340096" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=G0340096</a></li>
+          <li>消防法（第 6 條第 5 項）<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=D0120001" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=D0120001</a></li>
+          <li>內政部〈住宅租賃定型化契約應記載及不得記載事項〉（114/4/18 台內地字第 1140113583 號公告修正應記載事項第 18 點，自即日生效）</li>
+          <li>所得稅法第 14 條第 1 項第 5 類</li>
+          <li>財政部稅務入口網〈房子出租〉（更新 114/8/11）<a href="https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-knowledge/6BWQrRM" target="_blank" rel="noopener noreferrer">https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-knowledge/6BWQrRM</a></li>
+          <li>財政部稅務入口網〈1130 個人出租土地及房屋之所得，是否要課徵綜合所得稅？〉（更新 115/4/10）<a href="https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/taxation-scope/which-income/B9Z0L2W" target="_blank" rel="noopener noreferrer">https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/taxation-scope/which-income/B9Z0L2W</a></li>
+          <li>財政部稅務入口網〈1131 典價及押租金計算租賃收入的標準如何？〉（更新 115/4/10）<a href="https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/taxation-scope/which-income/Gg1B2WP" target="_blank" rel="noopener noreferrer">https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/taxation-scope/which-income/Gg1B2WP</a></li>
+          <li>財政部稅務入口網〈年度中房屋使用情形有所變更，要如何申請及如何課徵房屋稅？〉（更新 113/7/1）<a href="https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/local/house-tax/WpYKLRW" target="_blank" rel="noopener noreferrer">https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/local/house-tax/WpYKLRW</a></li>
+          <li>財政部〈住宅出租享節稅 符合法令不論信託均適用〉<a href="https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=1a2759d765cd4816a66bd1ead732ed5a" target="_blank" rel="noopener noreferrer">https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=1a2759d765cd4816a66bd1ead732ed5a</a></li>
+          <li>臺中市房屋稅徵收率自治條例（自 113/7/1 施行）<a href="https://www.tax.taichung.gov.tw/media/rv3n0qpl/%E8%87%BA%E4%B8%AD%E5%B8%82%E6%88%BF%E5%B1%8B%E7%A8%85%E5%BE%B5%E6%94%B6%E7%8E%87%E8%87%AA%E6%B2%BB%E6%A2%9D%E4%BE%8B-1140113.pdf?mediaDL=true" target="_blank" rel="noopener noreferrer">https://www.tax.taichung.gov.tw/media/rv3n0qpl/%E8%87%BA%E4%B8%AD%E5%B8%82%E6%88%BF%E5%B1%8B%E7%A8%85%E5%BE%B5%E6%94%B6%E7%8E%87%E8%87%AA%E6%B2%BB%E6%A2%9D%E4%BE%8B-1140113.pdf?mediaDL=true</a></li>
+          <li>臺中市政府地方稅務局〈房屋稅稅率〉<a href="https://www.tax.taichung.gov.tw/4499/4592/4626/4634/4635/6094/" target="_blank" rel="noopener noreferrer">https://www.tax.taichung.gov.tw/4499/4592/4626/4634/4635/6094/</a></li>
+          <li>臺中市政府地方稅務局〈公益出租人適用 1.2% 房屋稅率〉<a href="https://www.tax.taichung.gov.tw/1099387/post" target="_blank" rel="noopener noreferrer">https://www.tax.taichung.gov.tw/1099387/post</a></li>
+          <li>社會住宅包租代管第三期至第五期計畫執行要點（內政部 114/8/27 台內國字第 1140809740 號令發布）<a href="https://www.nlma.gov.tw/uploads/files/ef9ad3624c0da679f59fb6f16276844d.pdf" target="_blank" rel="noopener noreferrer">https://www.nlma.gov.tw/uploads/files/ef9ad3624c0da679f59fb6f16276844d.pdf</a></li>
+          <li>內政部國土管理署〈社會住宅包租代管第三期至第五期計畫執行要點〉法規頁 <a href="https://www.nlma.gov.tw/ch/legislation/law&amp;regunu/7239" target="_blank" rel="noopener noreferrer">https://www.nlma.gov.tw/ch/legislation/law&amp;regunu/7239</a></li>
+          <li>臺中市住宅發展工程處〈臺中市社會住宅包租代管第 5 期計畫〉<a href="https://thd.taichung.gov.tw/981499/981508/981529/3891515" target="_blank" rel="noopener noreferrer">https://thd.taichung.gov.tw/981499/981508/981529/3891515</a></li>
+          <li>臺中市住宅發展工程處〈臺中市社會住宅包租代管第 4 期計畫〉<a href="https://thd.taichung.gov.tw/981499/981508/981529/3658827" target="_blank" rel="noopener noreferrer">https://thd.taichung.gov.tw/981499/981508/981529/3658827</a></li>
+          <li>臺中市住宅發展工程處〈公益出租人申請文件〉<a href="https://thd.taichung.gov.tw/981499/981543/1377608/1377613/1378484" target="_blank" rel="noopener noreferrer">https://thd.taichung.gov.tw/981499/981543/1377608/1377613/1378484</a></li>
+          <li>臺中市住宅發展工程處〈臺中市社會住宅包租代管計畫問與答〉<a href="https://thd.taichung.gov.tw/981499/981543/981546/1377635/3760637" target="_blank" rel="noopener noreferrer">https://thd.taichung.gov.tw/981499/981543/981546/1377635/3760637</a></li>
+          <li>內政部不動產服務業資訊系統（租賃住宅服務業）<a href="https://resim.moi.gov.tw/Home/RentIndex" target="_blank" rel="noopener noreferrer">https://resim.moi.gov.tw/Home/RentIndex</a></li>
+          <li>民法第 429、430 條；土地法第 99 條；消費者保護法第 17 條</li>
+        </ol>
+      </div>
+
+      <div>
+        <h2 class="footer-block-title">【待查／未寫死】項目</h2>
+        <ol class="footer-ordered-list">
+          <li>115 年度押金設算租賃收入適用之中華郵政一年期定期儲金固定利率：本輪僅查得 114 年度為年息 1.725%；115 年度以財政部後續公告為準，試算卡只用 114 年度利率並標明年度。</li>
+          <li>社會住宅包租代管第 5 期簽約租金是否仍為「包租市場租金八折、代管九折」：現行執行要點第 14 點僅規定簽約租金不得逾市場租金，故卡片不寫死折數。</li>
+          <li>臺中市公益出租人地價稅減免自治條例全文：房屋稅 1.2% 已有臺中市政府地方稅務局說明；地價稅依住宅法第 16 條得按自用住宅用地稅率（千分之二）課徵，實際減免以地方自治條例及稅務局核定為準，不寫死「一定減免」。</li>
+          <li>一般住宅出租是否強制設置滅火器：消防法對一般住宅場所規定的是住宅用火災警報器；滅火器為參加包租代管計畫之條件，一般出租卡片不寫成全國義務。</li>
+          <li>臺中市第 5 期委託業者名單可能異動：卡片只寫向住宅發展工程處或其公告之委託業者申請，不寫死業者名稱或電話。</li>
+        </ol>
+      </div>
+
+      <div class="site-sign-off">翔買鶴厝</div>
+    </footer>
+
+  </div>
+
+</body>
+</html>
