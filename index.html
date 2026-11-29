@@ -501,10 +501,10 @@
       <section class="pane" id="pane-knowledge" role="tabpanel" aria-labelledby="tab-knowledge">
         <h2 class="pane-title">小知識</h2>
         <div class="group" id="list-knowledge">
-          <div class="cell">
+          <a class="cell is-link" href="https://alex15ander.github.io/ecard/buy/">
             <div class="cell-body"><div class="cell-title">買房</div></div>
-            <span class="cell-meta">文章準備中</span>
-          </div>
+            <span class="cell-meta">閱讀 ›</span>
+          </a>
           <div class="cell">
             <div class="cell-body"><div class="cell-title">賣房</div></div>
             <span class="cell-meta">文章準備中</span>
@@ -591,7 +591,7 @@
         { tab: "小應用", sort: 40, name: "全台中實價登錄趨勢查詢", url: "https://alex15ander.github.io/taichung-house/?d=南屯區", note: "" },
         { tab: "小應用", sort: 50, name: "貼上物件連結，一鍵產生售資", url: "https://alex15ander.github.io/sale-sheet/", note: "" },
         { tab: "小應用", sort: 60, name: "全台／台中人口統計查詢", url: "https://alex15ander.github.io/taichung-house/population/", note: "" },
-        { tab: "小知識", sort: 10, name: "買房", url: "", note: "文章準備中" },
+        { tab: "小知識", sort: 10, name: "買房", url: "https://alex15ander.github.io/ecard/buy/", note: "閱讀 ›" },
         { tab: "小知識", sort: 20, name: "賣房", url: "", note: "文章準備中" },
         { tab: "小知識", sort: 30, name: "收租", url: "", note: "文章準備中" },
         { tab: "聯絡我", sort: 10, name: "LINE 官方帳號（LINE@）@825gowqf", url: "https://line.me/R/ti/p/@825gowqf", note: "加 LINE 留言「投報」，我親自幫你算清楚" },
@@ -895,7 +895,7 @@
             el.className = url ? "cell is-link" : "cell";
             if (url) {
               el.href = url;
-              if (url.indexOf("mailto:") !== 0) {
+              if (url.indexOf("mailto:") !== 0 && key !== "knowledge") {
                 el.target = "_blank";
                 el.rel = "noopener noreferrer";
               }
@@ -919,10 +919,10 @@
               body.appendChild(desc);
             }
             el.appendChild(body);
-            if (key === "knowledge" && !url) {
+            if (key === "knowledge") {
               var meta = document.createElement("span");
               meta.className = "cell-meta";
-              meta.textContent = item.note || "文章準備中";
+              meta.textContent = item.note || (url ? "閱讀 ›" : "文章準備中");
               el.appendChild(meta);
             } else if (url) {
               var chev = document.createElement("span");

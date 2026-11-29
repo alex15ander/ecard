@@ -1,0 +1,1102 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>買房知識｜翔買鶴厝</title>
+  <meta name="description" content="給第一次在台中買房的人：需求確認、預算與新青安、政府優惠、看屋與簽約交屋避坑。四個主題共 20 張知識圖卡。">
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="買房知識｜翔買鶴厝">
+  <meta property="og:description" content="給第一次在台中買房的人：需求確認、預算與新青安、政府優惠、看屋與簽約交屋避坑。">
+  <meta property="og:url" content="https://alex15ander.github.io/ecard/buy/">
+  <meta name="theme-color" content="#F5F5F7">
+  
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: #F5F5F7;
+    }
+
+    body {
+      background-color: #F5F5F7;
+      color: #0F2042;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "PingFang TC", "Noto Sans TC", "Helvetica Neue", sans-serif;
+      line-height: 1.5;
+      font-size: 17px;
+      min-height: 100vh;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    :focus-visible {
+      outline: 2px solid #0F2042;
+      outline-offset: 2px;
+    }
+
+    .page-container {
+      width: 100%;
+      max-width: 720px;
+      padding: 20px 20px 72px;
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+    }
+
+    .page-main-content {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      width: 100%;
+    }
+
+    .site-header {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding-top: 8px;
+    }
+
+    .brand-nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 44px;
+    }
+
+    .brand-nav-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: #0F2042;
+      font-weight: 600;
+      font-size: 17px;
+      min-height: 44px;
+    }
+
+    .brand-logo-img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      object-fit: contain;
+      background: #FFFFFF;
+      display: block;
+    }
+
+    .nav-back-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #0F2042;
+      background-color: #E8E8ED;
+      padding: 8px 14px;
+      border-radius: 980px;
+      text-decoration: none;
+      min-height: 36px;
+    }
+
+    .nav-back-pill:hover {
+      background-color: #DEDEE3;
+    }
+
+    .header-hero {
+      text-align: left;
+      padding: 8px 0 4px;
+    }
+
+    .page-title {
+      font-size: 34px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: #0F2042;
+      line-height: 1.15;
+      margin-bottom: 8px;
+    }
+
+    .page-subtitle {
+      font-size: 17px;
+      color: #6E6E73;
+      line-height: 1.4;
+    }
+
+    .index-card {
+      background-color: #FFFFFF;
+      border-radius: 18px;
+      padding: 8px 0 10px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06);
+    }
+
+    .index-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: #6E6E73;
+      letter-spacing: 0;
+      text-transform: none;
+      margin: 0;
+      padding: 12px 20px 6px;
+    }
+
+    .index-list {
+      display: block;
+      list-style: none;
+    }
+
+    .index-list li + li .index-link {
+      border-top: 1px solid rgba(60, 60, 67, 0.12);
+    }
+
+    .index-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 48px;
+      margin: 0 20px;
+      padding: 12px 0;
+      background: transparent;
+      border: none;
+      border-radius: 0;
+      text-decoration: none;
+      color: #0F2042;
+      font-size: 17px;
+      font-weight: 400;
+    }
+
+    .index-link:hover {
+      color: #1E3A6E;
+    }
+
+    .index-arrow {
+      color: #C7C7CC;
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 1;
+    }
+
+    .instructions-box {
+      background-color: #FFFFFF;
+      border: none;
+      border-radius: 18px;
+      padding: 20px 22px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06);
+    }
+
+    .instructions-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: #0F2042;
+      margin-bottom: 10px;
+    }
+
+    .instructions-list {
+      list-style: disc;
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      color: #6E6E73;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+
+    .theme-section {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      scroll-margin-top: 16px;
+    }
+
+    .section-header {
+      padding: 4px 4px 0;
+    }
+
+    .section-title {
+      font-size: 24px;
+      font-weight: 700;
+      color: #0F2042;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+
+    .cards-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .card-unit {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .dark-card {
+      background-color: #FFFFFF;
+      border: none;
+      border-radius: 18px;
+      padding: 24px 22px 20px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .dark-card::before {
+      content: none;
+    }
+
+    .card-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+
+    .card-num-badge {
+      display: inline-block;
+      background-color: #F5F5F7;
+      color: #6E6E73;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      padding: 4px 9px;
+      border-radius: 8px;
+    }
+
+    .card-brand-tag {
+      font-size: 13px;
+      font-weight: 600;
+      color: #6E6E73;
+      letter-spacing: 0;
+    }
+
+    .card-heading {
+      font-size: 22px;
+      font-weight: 700;
+      color: #0F2042;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+
+    .card-body-lines {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+
+    .card-line {
+      font-size: 17px;
+      line-height: 1.55;
+      color: #0F2042;
+    }
+
+    .card-footnote-box {
+      border-top: 1px solid rgba(60, 60, 67, 0.12);
+      padding-top: 12px;
+    }
+
+    .card-footnote-text {
+      font-size: 13px;
+      line-height: 1.5;
+      color: #6E6E73;
+      word-break: break-word;
+    }
+
+    .card-supplement {
+      border: none;
+      border-radius: 18px;
+      background-color: #FFFFFF;
+      overflow: hidden;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06);
+    }
+
+    .supplement-summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 44px;
+      padding: 12px 18px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #6E6E73;
+      cursor: pointer;
+      user-select: none;
+      background-color: #FFFFFF;
+    }
+
+    .supplement-summary:hover {
+      color: #0F2042;
+    }
+
+    .supplement-summary:focus-visible {
+      outline: 2px solid #0F2042;
+      outline-offset: -2px;
+    }
+
+    .supplement-summary::after {
+      content: "›";
+      font-size: 20px;
+      color: #C7C7CC;
+      transform: rotate(90deg);
+      transition: transform 0.2s ease;
+    }
+
+    .card-supplement[open] .supplement-summary::after {
+      transform: rotate(270deg);
+    }
+
+    .card-supplement[open] .supplement-summary {
+      border-bottom: 1px solid rgba(60, 60, 67, 0.12);
+    }
+
+    .supplement-content {
+      padding: 14px 18px 18px;
+      font-size: 15px;
+      line-height: 1.6;
+      color: #6E6E73;
+      background-color: #FFFFFF;
+    }
+
+    .back-to-index-wrap {
+      display: flex;
+      justify-content: center;
+      padding: 4px 0 8px;
+    }
+
+    .back-to-index-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 22px;
+      background-color: #E8E8ED;
+      border: none;
+      border-radius: 980px;
+      color: #0F2042;
+      font-size: 15px;
+      font-weight: 500;
+      text-decoration: none;
+      box-shadow: none;
+    }
+
+    .back-to-index-btn:hover {
+      background-color: #DEDEE3;
+    }
+
+    .verification-footer {
+      background-color: #FFFFFF;
+      border: none;
+      border-radius: 18px;
+      padding: 24px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06);
+    }
+
+    .footer-block-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: #0F2042;
+      margin-bottom: 12px;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+    }
+
+    .footer-ordered-list {
+      padding-left: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 14px;
+      line-height: 1.55;
+      color: #6E6E73;
+    }
+
+    .footer-ordered-list a {
+      color: #0F2042;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      word-break: break-all;
+    }
+
+    .footer-ordered-list a:hover {
+      color: #1E3A6E;
+    }
+
+    .site-sign-off {
+      text-align: center;
+      padding-top: 4px;
+      font-size: 15px;
+      font-weight: 600;
+      color: #0F2042;
+      letter-spacing: 0;
+    }
+
+    @media (max-width: 399px) {
+      .page-title { font-size: 30px; }
+      .card-heading { font-size: 20px; }
+      body { font-size: 16px; }
+      .card-line { font-size: 16px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page-container">
+
+    <!-- 頁首與導覽 -->
+    <header class="site-header">
+      <nav class="brand-nav-bar" aria-label="導覽">
+        <a href="../#knowledge" class="brand-nav-link" title="回電子名片小知識分頁">
+          <img src="../assets/logo.png" alt="" width="32" height="32" class="brand-logo-img" aria-hidden="true">
+          <span>翔買鶴厝</span>
+        </a>
+        <a href="../#knowledge" class="nav-back-pill">‹ 回小知識</a>
+      </nav>
+
+      <div class="header-hero">
+        <h1 class="page-title">買房知識</h1>
+        <p class="page-subtitle">給第一次在台中買房的人</p>
+      </div>
+    </header>
+
+    <main class="page-main-content">
+      <!-- 閱讀與使用說明 -->
+    <section class="instructions-box" aria-labelledby="instructions-heading">
+      <h2 class="instructions-title" id="instructions-heading">閱讀與使用說明</h2>
+      <ul class="instructions-list">
+        <li>貸款數字都是「一般規定的上限」，不是核貸承諾，實際成數、額度、年限與利率以承辦銀行審核為準。</li>
+        <li>法律、結構、海砂、違建與契約判斷，卡片已註明「請洽專業人士」，不可當成個案結論。</li>
+        <li>新青安利率會隨郵局牌告機動調整。財政部國庫署《貸款原則》於 115/7/28 更新時，仍載明基準利率自 113/3/27 起為 1.72%；本輪未取得 2026/11/29 當日郵局官方牌告表，故正文寫「現為」，並請以郵局最新牌告為準。</li>
+        <li>政府補貼多為年度計畫。115 年購屋利息補貼與台中青年加碼已截止；116 年尚未公告，故不寫死 116 年條件。</li>
+      </ul>
+    </section>
+
+    <!-- 最上方：知識索引 -->
+    <nav class="index-card" id="index" aria-labelledby="index-heading">
+      <h2 class="index-title" id="index-heading">知識索引</h2>
+      <ul class="index-list">
+        <li>
+          <a href="#need" class="index-link">
+            <span>需求確認</span>
+            <span class="index-arrow" aria-hidden="true">›</span>
+          </a>
+        </li>
+        <li>
+          <a href="#budget" class="index-link">
+            <span>預算與新青安</span>
+            <span class="index-arrow" aria-hidden="true">›</span>
+          </a>
+        </li>
+        <li>
+          <a href="#subsidy" class="index-link">
+            <span>政府優惠</span>
+            <span class="index-arrow" aria-hidden="true">›</span>
+          </a>
+        </li>
+        <li>
+          <a href="#pitfalls" class="index-link">
+            <span>看屋與簽約交屋避坑</span>
+            <span class="index-arrow" aria-hidden="true">›</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+    <!-- 主題一、需求確認 -->
+    <section class="theme-section" id="need" aria-labelledby="sec-need-title">
+      <header class="section-header">
+        <h2 class="section-title" id="sec-need-title">主題一、需求確認</h2>
+      </header>
+
+      <div class="cards-grid">
+        <!-- 卡 1-1 -->
+        <article class="card-unit" aria-labelledby="card-1-1-title">
+          <div class="dark-card">
+            <div class="card-topbar">
+              <span class="card-num-badge">卡 1-1</span>
+              <span class="card-brand-tag">翔買鶴厝</span>
+            </div>
+            <h3 class="card-heading" id="card-1-1-title">先分自住或收租</h3>
+            <div class="card-body-lines">
+              <p class="card-line">先想清楚房子給誰住</p>
+              <p class="card-line">自住看生活與通勤方便</p>
+              <p class="card-line">收租看租金與管理能力</p>
+              <p class="card-line">用途不同，貸款條件也不同</p>
+            </div>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：實務整理（本頁無引用法定數字）｜查證日期：2026/11/29</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 卡 1-2 -->
+        <article class="card-unit" aria-labelledby="card-1-2-title">
+          <div class="dark-card">
+            <div class="card-topbar">
+              <span class="card-num-badge">卡 1-2</span>
+              <span class="card-brand-tag">翔買鶴厝</span>
+            </div>
+            <h3 class="card-heading" id="card-1-2-title">區域不要倒過來選</h3>
+            <div class="card-body-lines">
+              <p class="card-line">先圈出常跑的生活範圍</p>
+              <p class="card-line">台中各區機能差很多</p>
+              <p class="card-line">先看工作、家人與日常</p>
+              <p class="card-line">再比較價格，不要倒過來</p>
+            </div>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：實務整理（本頁無引用法定數字）｜查證日期：2026/11/29</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 卡 1-3 -->
+        <article class="card-unit" aria-labelledby="card-1-3-title">
+          <div class="dark-card">
+            <div class="card-topbar">
+              <span class="card-num-badge">卡 1-3</span>
+              <span class="card-brand-tag">翔買鶴厝</span>
+            </div>
+            <h3 class="card-heading" id="card-1-3-title">坪數要夠也別過頭</h3>
+            <div class="card-body-lines">
+              <p class="card-line">先算現在幾人、將來幾人</p>
+              <p class="card-line">公共空間也會算進權狀</p>
+              <p class="card-line">實際室內坪常比權狀小</p>
+              <p class="card-line">先看格局，不要只看總坪</p>
+            </div>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：實務整理（本頁無引用法定數字）｜查證日期：2026/11/29</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 卡 1-4 -->
+        <article class="card-unit" aria-labelledby="card-1-4-title">
+          <div class="dark-card">
+            <div class="card-topbar">
+              <span class="card-num-badge">卡 1-4</span>
+              <span class="card-brand-tag">翔買鶴厝</span>
+            </div>
+            <h3 class="card-heading" id="card-1-4-title">預算上限先寫下來</h3>
+            <div class="card-body-lines">
+              <p class="card-line">先定能拿出的自備款</p>
+              <p class="card-line">再看每月能負擔的貸款</p>
+              <p class="card-line">總價不要剛好用到極限</p>
+              <p class="card-line">留一筆修繕與生活預備金</p>
+            </div>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：實務整理（本頁無引用法定數字）｜查證日期：2026/11/29</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 卡 1-5 -->
+        <article class="card-unit" aria-labelledby="card-1-5-title">
+          <div class="dark-card">
+            <div class="card-topbar">
+              <span class="card-num-badge">卡 1-5</span>
+              <span class="card-brand-tag">翔買鶴厝</span>
+            </div>
+            <h3 class="card-heading" id="card-1-5-title">出發前先對這張表</h3>
+            <div class="card-body-lines">
+              <p class="card-line">用途：自住還是收租</p>
+              <p class="card-line">區域、通勤可接受時間</p>
+              <p class="card-line">需要的房間與坪數</p>
+              <p class="card-line">自備款與每月支出上限</p>
+            </div>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：實務整理（本頁無引用法定數字）｜查證日期：2026/11/29</p>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="back-to-index-wrap">
+        <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+      </div>
+    </section>
+
+    <!-- 主題二、預算與新青安 -->
+    <section class="theme-section" id="budget" aria-labelledby="sec-budget-title">
+      <header class="section-header">
+        <h2 class="section-title" id="sec-budget-title">主題二、預算與新青安</h2>
+      </header>
+
+      <div class="cards-grid">
+        <!-- 卡 2-1 -->
+        <article class="card-unit" aria-labelledby="card-2-1-title">
+          <div class="dark-card">
+            <div class="card-topbar">
+              <span class="card-num-badge">卡 2-1</span>
+              <span class="card-brand-tag">翔買鶴厝</span>
+            </div>
+            <h3 class="card-heading" id="card-2-1-title">自備款要比頭期多</h3>
+            <div class="card-body-lines">
+              <p class="card-line">青安貸款最高可貸八成</p>
+              <p class="card-line">至少先準備兩成價款</p>
+              <p class="card-line">還要另留稅費與雜支</p>
+              <p class="card-line">成數以銀行核貸為準</p>
+            </div>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：財政部國庫署〈貸款原則（青安3.0）〉（最高成數 8 成）｜查證日期：2026/11/29</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 卡 2-2 -->
+        <article class="card-unit" aria-labelledby="card-2-2-title">
+          <div class="dark-card">
+            <div class="card-topbar">
+              <span class="card-num-badge">卡 2-2</span>
+              <span class="card-brand-tag">翔買鶴厝</span>
+            </div>
+            <h3 class="card-heading" id="card-2-2-title">月付先留生活餘裕</h3>
+            <div class="card-body-lines">
+              <p class="card-line">寬限期最長五年，只繳息</p>
+              <p class="card-line">期滿後本金利息一起還</p>
+              <p class="card-line">月付要留生活緩衝</p>
+              <p class="card-line">年齡加貸款年數不逾 80</p>
+            </div>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：財政部國庫署〈貸款原則（青安3.0）〉、〈問答集（青安3.0）〉｜查證日期：2026/11/29</p>
+            </div>
+          </div>
+          <details class="card-supplement">
+            <summary class="supplement-summary">說明</summary>
+            <div class="supplement-content">
+              <p>補充：以上為一般規定，不是核貸承諾。</p>
+            </div>
+          </details>
+        </article>
+
+        <!-- 卡 2-3 -->
+        <article class="card-unit" aria-labelledby="card-2-3-title">
+          <div class="dark-card">
+            <div class="card-topbar">
+              <span class="card-num-badge">卡 2-3</span>
+              <span class="card-brand-tag">翔買鶴厝</span>
+            </div>
+            <h3 class="card-heading" id="card-2-3-title">青安能貸多少、多久</h3>
+            <div class="card-body-lines">
+              <p class="card-line">一般最高 1000 萬、八成</p>
+              <p class="card-line">新婚兩年內最高 1200 萬</p>
+              <p class="card-line">有未成年子女最高 1500 萬</p>
+              <p class="card-line">最長 40 年；辦至 118/7/31</p>
+            </div>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：財政部國庫署〈貸款原則（青安3.0）〉；財政部 2026/7/16 新聞稿〈青安貸款3.0〉｜查證日期：2026/11/29</p>
+            </div>
+          </div>
+          <details class="card-supplement">
+            <summary class="supplement-summary">說明</summary>
+            <div class="supplement-content">
+              <p>補充：新婚指申請日前 2 年內完成結婚登記；額度以新貸戶為準。撥款最晚至 118/10/31。最高額度與最長年期不是每案都能取得。</p>
+            </div>
+          </details>
+        </article>
+
+        <!-- 卡 2-4 -->
+        <article class="card-unit" aria-labelledby="card-2-4-title">
+          <div class="dark-card">
+            <div class="card-topbar">
+              <span class="card-num-badge">卡 2-4</span>
+              <span class="card-brand-tag">翔買鶴厝</span>
+            </div>
+            <h3 class="card-heading" id="card-2-4-title">利率現在怎麼算</h3>
+            <div class="card-body-lines">
+              <p class="card-line">新案只採一段式機動利率</p>
+              <p class="card-line">原利率現為 2.275%</p>
+              <p class="card-line">前三年補貼後為 1.775%</p>
+              <p class="card-line">之後逐年回升，會變動</p>
+            </div>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：財政部國庫署〈貸款原則（青安3.0）〉（更新 115/7/28）、〈問答集（青安3.0）〉；財政部 2026/7/16 新聞稿｜查證日期：2026/11/29</p>
+            </div>
+          </div>
+          <details class="card-supplement">
+            <summary class="supplement-summary">說明</summary>
+            <div class="supplement-content">
+              <p>補充：原利率＝郵局 2 年期定期儲金（未達 500 萬元）機動利率 1.72%＋0.555%。1.72% 為財政部截至 115/7/28 所載、自 113/3/27 起之基準利率；實際以郵局最新牌告及承辦銀行為準。112/8/1 以後撥貸案件（含青安 3.0）：撥貸起 3 年內，內政部住宅基金補貼 0.375% 及基準利率減少調升 0.125%；其後逐年減少，期滿後第 4 年回復原利率。</p>
+            </div>
+          </details>
+        </article>
+
+        <!-- 卡 2-5 -->
+        <article class="card-unit" aria-labelledby="card-2-5-title">
+          <div class="dark-card">
+            <div class="card-topbar">
+              <span class="card-num-badge">卡 2-5</span>
+              <span class="card-brand-tag">翔買鶴厝</span>
+            </div>
+            <h3 class="card-heading" id="card-2-5-title">台中申請要注意</h3>
+            <div class="card-body-lines">
+              <p class="card-line">申貸未滿 50 歲，限自住</p>
+              <p class="card-line">年所得不逾 200 萬、限一次</p>
+              <p class="card-line">配偶與未成年子女無房</p>
+              <p class="card-line">台中總價最高 2000 萬</p>
+            </div>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：財政部國庫署〈貸款原則（青安3.0）〉、〈問答集（青安3.0）〉｜查證日期：2026/11/29</p>
+            </div>
+          </div>
+          <details class="card-supplement">
+            <summary class="supplement-summary">說明</summary>
+            <div class="supplement-content">
+              <p>補充：「無房」指借款人本人、配偶及未成年子女均無自有住宅。台中總價以鑑價或買賣總價二者較高者計，不得逾 2000 萬元。限貸一次；112/8/1 以後已核貸本貸款或農安貸款者不得再申請。申請日前 6 個月內因買賣取得所有權之住宅。非核貸承諾。</p>
+            </div>
+          </details>
+        </article>
+      </div>
+
+      <div class="back-to-index-wrap">
+        <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+      </div>
+    </section>
+
+    <!-- 主題三、政府優惠 -->
+    <section class="theme-section" id="subsidy" aria-labelledby="sec-subsidy-title">
+      <header class="section-header">
+        <h2 class="section-title" id="sec-subsidy-title">主題三、政府優惠</h2>
+      </header>
+
+      <div class="cards-grid">
+        <!-- 卡 3-1 -->
+        <article class="card-unit" aria-labelledby="card-3-1-title">
+          <div class="dark-card">
+            <div class="card-topbar">
+              <span class="card-num-badge">卡 3-1</span>
+              <span class="card-brand-tag">翔買鶴厝</span>
+            </div>
+            <h3 class="card-heading" id="card-3-1-title">自住房屋稅比較低</h3>
+            <div class="card-body-lines">
+              <p class="card-line">自住並設籍，稅率 1.2%</p>
+              <p class="card-line">全國最多 3 戶可適用</p>
+              <p class="card-line">單一自住現值低於上限</p>
+              <p class="card-line">台中116年為152萬6400元</p>
+            </div>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：我的 E 政府〈自住房地：購買、持有、出售的稅務總整理〉（更新 115/5/8）；臺中市政府 115/9/2 府授稅房字第 1150298181 號公告｜查證日期：2026/11/29</p>
+            </div>
+          </div>
+          <details class="card-supplement">
+            <summary class="supplement-summary">說明</summary>
+            <div class="supplement-content">
+              <p>補充：自住須無出租或營業、供本人／配偶／直系親屬實際居住並設籍。全國單一自住（僅持有 1 戶且現值在一定金額以下）稅率 1%。現值上限每年公告，115 年期台中為 153 萬 5,400 元，116 年期為 152 萬 6,400 元。</p>
+            </div>
+          </details>
+        </article>
+
+        <!-- 卡 3-2 -->
+        <article class="card-unit" aria-labelledby="card-3-2-title">
+          <div class="dark-card">
+            <div class="card-topbar">
+              <span class="card-num-badge">卡 3-2</span>
+              <span class="card-brand-tag">翔買鶴厝</span>
+            </div>
+            <h3 class="card-heading" id="card-3-2-title">地價稅自用差很多</h3>
+            <div class="card-body-lines">
+              <p class="card-line">一般稅率從千分之十起</p>
+              <p class="card-line">自用住宅只要千分之二</p>
+              <p class="card-line">本人配偶未成年限一處</p>
+              <p class="card-line">都市土地不逾 300 平方公尺</p>
+            </div>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：土地稅法第 17 條；我的 E 政府〈自住房地稅務總整理〉（更新 115/5/8）；財政部稅務入口網｜查證日期：2026/11/29</p>
+            </div>
+          </div>
+          <details class="card-supplement">
+            <summary class="supplement-summary">說明</summary>
+            <div class="supplement-content">
+              <p>補充：另須地上房屋為本人、配偶或直系親屬所有，且房地無出租或營業。非都市土地面積不逾 700 平方公尺。供已成年直系親屬設籍者，符合條件時可不受「一處」限制。</p>
+            </div>
+          </details>
+        </article>
+
+        <!-- 卡 3-3 -->
+        <article class="card-unit" aria-labelledby="card-3-3-title">
+          <div class="dark-card">
+            <div class="card-topbar">
+              <span class="card-num-badge">卡 3-3</span>
+              <span class="card-brand-tag">翔買鶴厝</span>
+            </div>
+            <h3 class="card-heading" id="card-3-3-title">優惠稅率要自己申請</h3>
+            <div class="card-body-lines">
+              <p class="card-line">設籍、不出租、實際居住</p>
+              <p class="card-line">房屋稅約 3 月 22 日前申請</p>
+              <p class="card-line">地價稅約 9 月 22 日前申請</p>
+              <p class="card-line">過期通常改從下一期算</p>
+            </div>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：財政部稅務入口網；臺中市政府地方稅務局相關公告｜查證日期：2026/11/29</p>
+            </div>
+          </div>
+          <details class="card-supplement">
+            <summary class="supplement-summary">說明</summary>
+            <div class="supplement-content">
+              <p>補充：房屋稅須於開徵 40 日前（即 3 月 22 日，遇假日順延）申請，當期適用；地價稅為 9 月 22 日前，當年適用。經核定且使用情形未變更，以後免再申請。116 年 3 月 22 日是否順延，【待查】行事曆。</p>
+            </div>
+          </details>
+        </article>
+
+        <!-- 卡 3-4 -->
+        <article class="card-unit" aria-labelledby="card-3-4-title">
+          <div class="dark-card">
+            <div class="card-topbar">
+              <span class="card-num-badge">卡 3-4</span>
+              <span class="card-brand-tag">翔買鶴厝</span>
+            </div>
+            <h3 class="card-heading" id="card-3-4-title">購屋利息補貼先記著</h3>
+            <div class="card-body-lines">
+              <p class="card-line">可搭青安，台中額度 210 萬</p>
+              <p class="card-line">市府青年加碼最高再 6 萬</p>
+              <p class="card-line">都要符合所得等資格</p>
+              <p class="card-line">115 已截止，116 尚未公告</p>
+            </div>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：〈自建自購住宅貸款利息及租金補貼辦法〉第 14 條；財政部國庫署〈貸款原則（青安3.0）〉第 4 點；臺中市住宅發展工程處 115 年度公告；〈臺中市青年首次購屋優惠利息補貼作業要點〉；臺中市政府 115/8/27 新聞稿｜查證日期：2026/11/29</p>
+            </div>
+          </div>
+          <details class="card-supplement">
+            <summary class="supplement-summary">說明</summary>
+            <div class="supplement-content">
+              <p>補充：此 210 萬是可適用優惠利率的貸款額度上限（台中，其餘縣市規定不同），不是現金一次發給。補貼年限最長 20 年。青年加碼須先取得當年度自購利息補貼證明，申請人已成年且未滿 46 歲，於台中市購屋；貸款餘額 300 萬元以上補貼 6 萬元，不足則按比例。115 年受理為 9/1–9/30，已截止。116 年受理日、所得財產標準與是否續辦青年加碼，均【待公告】。</p>
+            </div>
+          </details>
+        </article>
+
+        <!-- 卡 3-5 -->
+        <article class="card-unit" aria-labelledby="card-3-5-title">
+          <div class="dark-card">
+            <div class="card-topbar">
+              <span class="card-num-badge">卡 3-5</span>
+              <span class="card-brand-tag">翔買鶴厝</span>
+            </div>
+            <h3 class="card-heading" id="card-3-5-title">租金補貼現在怎麼走</h3>
+            <div class="card-body-lines">
+              <p class="card-line">115 年租金補貼辦到 12/31</p>
+              <p class="card-line">116 年已公告，1/1 接續辦</p>
+              <p class="card-line">台中 116 年一般戶最高 4000</p>
+              <p class="card-line">須無自有房屋並符合所得</p>
+            </div>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：行政院公報第 032 卷第 189 期，內政部國土管理署 115/10/13 國署住字第 1151195952 號公告（116 年 300 億元中央擴大租金補貼）；臺中市住宅發展工程處 115 年租金補貼頁｜查證日期：2026/11/29</p>
+            </div>
+          </div>
+          <details class="card-supplement">
+            <summary class="supplement-summary">說明</summary>
+            <div class="supplement-content">
+              <p>補充：116 年受理期間為 116/1/1 上午 9 時至 116/12/31 下午 5 時。台中市區（中、北、北屯、西、西屯、東、南、南屯、大里、大雅、潭子、龍井、豐原、大甲、太平、沙鹿、烏日）第二級（一般戶）每月最高 4,000 元，第一級最高 5,000 元，第三級（單身未滿 40 歲且非弱勢）最高 2,400 元；其餘行政區較低（一般戶最高 3,200 元）。新婚、育兒、弱勢等另有加碼倍數。台中每人每月所得應低於 49,293 元，新婚或育有未成年子女家庭為 57,509 元；每月租金上限 45,000 元。115 年各區金額未在本稿展開，【待查／以核定為準】。</p>
+            </div>
+          </details>
+        </article>
+      </div>
+
+      <div class="back-to-index-wrap">
+        <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+      </div>
+    </section>
+
+    <!-- 主題四、看屋與簽約交屋避坑 -->
+    <section class="theme-section" id="pitfalls" aria-labelledby="sec-pitfalls-title">
+      <header class="section-header">
+        <h2 class="section-title" id="sec-pitfalls-title">主題四、看屋與簽約交屋避坑</h2>
+      </header>
+
+      <div class="cards-grid">
+        <!-- 卡 4-1 -->
+        <article class="card-unit" aria-labelledby="card-4-1-title">
+          <div class="dark-card">
+            <div class="card-topbar">
+              <span class="card-num-badge">卡 4-1</span>
+              <span class="card-brand-tag">翔買鶴厝</span>
+            </div>
+            <h3 class="card-heading" id="card-4-1-title">看屋先查這幾件事</h3>
+            <div class="card-body-lines">
+              <p class="card-line">看漏水、壁癌與外牆狀況</p>
+              <p class="card-line">問管線、頂樓與社區管理</p>
+              <p class="card-line">核對權狀坪數和實際空間</p>
+              <p class="card-line">屋況疑慮請洽專業人士</p>
+            </div>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：內政部〈成屋買賣契約書範本〉（115/4/1 生效）點交及瑕疵相關約定；實務整理｜查證日期：2026/11/29</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- 卡 4-2 -->
+        <article class="card-unit" aria-labelledby="card-4-2-title">
+          <div class="dark-card">
+            <div class="card-topbar">
+              <span class="card-num-badge">卡 4-2</span>
+              <span class="card-brand-tag">翔買鶴厝</span>
+            </div>
+            <h3 class="card-heading" id="card-4-2-title">非自然死亡要問清楚</h3>
+            <div class="card-body-lines">
+              <p class="card-line">請賣方提供不動產說明書</p>
+              <p class="card-line">裡面要載明非自然死亡</p>
+              <p class="card-line">說明書視為契約的一部分</p>
+              <p class="card-line">沒有官方一次查完的名單</p>
+            </div>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：內政部〈不動產說明書應記載及不得記載事項〉（115/4/1 生效）｜查證日期：2026/11/29</p>
+            </div>
+          </div>
+          <details class="card-supplement">
+            <summary class="supplement-summary">說明</summary>
+            <div class="supplement-content">
+              <p>補充：應記載專有部分是否曾發生兇殺、自殺、一氧化碳中毒或其他非自然死亡。無法以單一官方名單查完，仍應要求說明書並可向鄰居、管委會了解。</p>
+            </div>
+          </details>
+        </article>
+
+        <!-- 卡 4-3 -->
+        <article class="card-unit" aria-labelledby="card-4-3-title">
+          <div class="dark-card">
+            <div class="card-topbar">
+              <span class="card-num-badge">卡 4-3</span>
+              <span class="card-brand-tag">翔買鶴厝</span>
+            </div>
+            <h3 class="card-heading" id="card-4-3-title">漏水海砂違建怎麼查</h3>
+            <div class="card-body-lines">
+              <p class="card-line">漏水要現場看，必要時檢測</p>
+              <p class="card-line">海砂屋台中無統一公開名單</p>
+              <p class="card-line">違建可查市府建管系統</p>
+              <p class="card-line">查無紀錄仍建議專業鑑定</p>
+            </div>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：臺中市建築管理系統便民服務網（違章查詢）；〈臺中市高氯離子混凝土建築物善後處理辦法〉；臺中市政府財政局〈海砂屋之認定標準及檢測〉｜查證日期：2026/11/29</p>
+            </div>
+          </div>
+          <details class="card-supplement">
+            <summary class="supplement-summary">說明</summary>
+            <div class="supplement-content">
+              <p>補充：個案請洽專業人士。查無列管或違建紀錄，不代表房屋一定沒有問題。海砂（高氯離子混凝土）必要時應做氯離子檢測。輻射屋可至核能安全委員會查詢系統查詢。</p>
+            </div>
+          </details>
+        </article>
+
+        <!-- 卡 4-4 -->
+        <article class="card-unit" aria-labelledby="card-4-4-title">
+          <div class="dark-card">
+            <div class="card-topbar">
+              <span class="card-num-badge">卡 4-4</span>
+              <span class="card-brand-tag">翔買鶴厝</span>
+            </div>
+            <h3 class="card-heading" id="card-4-4-title">謄本與價金要守住</h3>
+            <div class="card-body-lines">
+              <p class="card-line">調土地、建物登記謄本</p>
+              <p class="card-line">看所有權、抵押與查封</p>
+              <p class="card-line">價款建議走履約保證或信託</p>
+              <p class="card-line">保障範圍要問清楚再付款</p>
+            </div>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：內政部地政司地籍資料／謄本申請管道；臺北市地政局〈成屋買賣簽約及過戶應注意事項〉（履約保證、價金信託之購屋安全提醒，全國通用概念）｜查證日期：2026/11/29</p>
+            </div>
+          </div>
+          <details class="card-supplement">
+            <summary class="supplement-summary">說明</summary>
+            <div class="supplement-content">
+              <p>補充：謄本應核對所有權人、面積、用途、抵押權、查封、預告登記等。履約保證或價金信託的保障範圍因商品而異，付款前要確認。</p>
+            </div>
+          </details>
+        </article>
+
+        <!-- 卡 4-5 -->
+        <article class="card-unit" aria-labelledby="card-4-5-title">
+          <div class="dark-card">
+            <div class="card-topbar">
+              <span class="card-num-badge">卡 4-5</span>
+              <span class="card-brand-tag">翔買鶴厝</span>
+            </div>
+            <h3 class="card-heading" id="card-4-5-title">定金、斡旋與交屋</h3>
+            <div class="card-body-lines">
+              <p class="card-line">仲介須告知可改用要約書</p>
+              <p class="card-line">選要約書就不要付斡旋金</p>
+              <p class="card-line">付定金前先看懂契約</p>
+              <p class="card-line">點交與契約請洽專業人士</p>
+            </div>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：公平交易委員會〈對於不動產經紀業之規範說明〉；內政部「要約書」制度及〈成屋買賣契約書範本〉（115/4/1 生效）｜查證日期：2026/11/29</p>
+            </div>
+          </div>
+          <details class="card-supplement">
+            <summary class="supplement-summary">說明</summary>
+            <div class="supplement-content">
+              <p>補充：個案請洽專業人士。仲介在收受斡旋金前，應以書面告知消費者可選擇使用內政部版要約書；消費者選擇要約書時，不得收取斡旋金。交屋時應現場點交設備、鑰匙、證件，並核對欠費與稅費。</p>
+            </div>
+          </details>
+        </article>
+      </div>
+
+      <div class="back-to-index-wrap">
+        <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+      </div>
+    </section>
+    </main>
+
+    <!-- 頁尾：資料來源一覽與待查項目 -->
+    <footer class="verification-footer" aria-label="資料來源與查證說明">
+      <div>
+        <h2 class="footer-block-title">資料來源一覽（查證日期：2026/11/29）</h2>
+        <ol class="footer-ordered-list">
+          <li>財政部國庫署〈貸款原則（青安3.0）〉<a href="https://www.nta.gov.tw/singlehtml/108" target="_blank" rel="noopener noreferrer">https://www.nta.gov.tw/singlehtml/108</a> （頁面更新 115/7/28）</li>
+          <li>財政部國庫署〈問答集（青安3.0）〉<a href="https://www.nta.gov.tw/singlehtml/109" target="_blank" rel="noopener noreferrer">https://www.nta.gov.tw/singlehtml/109</a></li>
+          <li>財政部 2026/7/16 新聞稿〈財政部青安貸款3.0，加碼支持婚育家庭，持續協助民眾購屋安居〉<a href="https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=482aa9c142b34abc83750cb64c15cb11" target="_blank" rel="noopener noreferrer">https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=482aa9c142b34abc83750cb64c15cb11</a></li>
+          <li>我的 E 政府〈自住房地：購買、持有、出售的稅務總整理〉（更新 115/5/8）<a href="https://www.gov.tw/News_Content_26_597183" target="_blank" rel="noopener noreferrer">https://www.gov.tw/News_Content_26_597183</a></li>
+          <li>土地稅法第 17 條 <a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=17&amp;pcode=G0340096" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawSingle.aspx?flno=17&amp;pcode=G0340096</a></li>
+          <li>財政部稅務入口網（自住房屋稅／地價稅申請期限與要件）<a href="https://www.etax.nat.gov.tw/etwmain/announcement/news/AqazMrw" target="_blank" rel="noopener noreferrer">https://www.etax.nat.gov.tw/etwmain/announcement/news/AqazMrw</a></li>
+          <li>臺中市政府 115/9/2 府授稅房字第 1150298181 號公告（116 年期全國單一自住房屋現值一定金額：152 萬 6,400 元）<a href="https://www.tax.taichung.gov.tw/4499/5084/5085/5116/58899/normalPost" target="_blank" rel="noopener noreferrer">https://www.tax.taichung.gov.tw/4499/5084/5085/5116/58899/normalPost</a></li>
+          <li>臺中市政府地方稅務局（115 年期單一自住現值 153 萬 5,400 元）<a href="https://www.tax.taichung.gov.tw/4499/5084/5176/39772/" target="_blank" rel="noopener noreferrer">https://www.tax.taichung.gov.tw/4499/5084/5176/39772/</a></li>
+          <li>〈自建自購住宅貸款利息及租金補貼辦法〉<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=D0070205" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?PCODE=D0070205</a></li>
+          <li>臺中市住宅發展工程處〈公告受理 115 年度住宅補貼（購屋及修繕住宅貸款利息補貼）〉<a href="https://thd.taichung.gov.tw/981499/981500/981503/4041897" target="_blank" rel="noopener noreferrer">https://thd.taichung.gov.tw/981499/981500/981503/4041897</a></li>
+          <li>臺中市政府新聞稿〈台中市住宅貸款利息補貼 9 月開跑 青年購屋再享最高 6 萬補助〉<a href="https://www.taichung.gov.tw/8868/8872/9962/3356789" target="_blank" rel="noopener noreferrer">https://www.taichung.gov.tw/8868/8872/9962/3356789</a></li>
+          <li>〈臺中市青年首次購屋優惠利息補貼作業要點〉<a href="https://law.taichung.gov.tw/LawContent.aspx?id=GL001891" target="_blank" rel="noopener noreferrer">https://law.taichung.gov.tw/LawContent.aspx?id=GL001891</a></li>
+          <li>行政院公報第 032 卷第 189 期（115/10/13）國署住字第 1151195952 號公告：116 年 300 億元中央擴大租金補貼 <a href="https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032189/ch02/type3/gov10/num5/Eg.pdf" target="_blank" rel="noopener noreferrer">https://gazette.nat.gov.tw/EG_FileManager/eguploadpub/eg032189/ch02/type3/gov10/num5/Eg.pdf</a></li>
+          <li>臺中市住宅發展工程處〈115 年「300 億元中央擴大租金補貼」〉<a href="https://thd.taichung.gov.tw/981499/981508/981524/981525/3861640" target="_blank" rel="noopener noreferrer">https://thd.taichung.gov.tw/981499/981508/981524/981525/3861640</a></li>
+          <li>內政部〈不動產說明書應記載及不得記載事項〉修正，115/4/1 生效</li>
+          <li>內政部〈成屋買賣契約書範本〉（115/4/1 生效）</li>
+          <li>公平交易委員會〈對於不動產經紀業之規範說明〉<a href="https://law.ftc.gov.tw/law/LawContent.aspx?id=FL011931" target="_blank" rel="noopener noreferrer">https://law.ftc.gov.tw/law/LawContent.aspx?id=FL011931</a></li>
+          <li>臺中市建築管理系統便民服務網 <a href="https://mcgbm.taichung.gov.tw/" target="_blank" rel="noopener noreferrer">https://mcgbm.taichung.gov.tw/</a></li>
+          <li>〈臺中市高氯離子混凝土建築物善後處理辦法〉<a href="https://law.taichung.gov.tw/LawContent.aspx?id=GL000600" target="_blank" rel="noopener noreferrer">https://law.taichung.gov.tw/LawContent.aspx?id=GL000600</a></li>
+          <li>臺中市政府財政局〈海砂屋之認定標準及檢測〉<a href="https://www.finance.taichung.gov.tw/29537/30002/30005/30023/408343" target="_blank" rel="noopener noreferrer">https://www.finance.taichung.gov.tw/29537/30002/30005/30023/408343</a></li>
+          <li>核能安全委員會輻射屋查詢 <a href="https://www.nusc.gov.tw/輻射防護/查詢服務/輻射屋查詢--4_32_2620.html" target="_blank" rel="noopener noreferrer">https://www.nusc.gov.tw/輻射防護/查詢服務/輻射屋查詢--4_32_2620.html</a></li>
+        </ol>
+      </div>
+
+      <div>
+        <h2 class="footer-block-title">【待查／待公告】項目</h2>
+        <ol class="footer-ordered-list">
+          <li>116 年度「自購住宅貸款利息補貼」受理期間、所得及財產標準、計畫戶數：尚未公告。</li>
+          <li>116 年度「臺中市青年首次購屋優惠利息補貼」是否續辦及受理期間：尚未公告。</li>
+          <li>中華郵政 2 年期定期儲金（未達 500 萬元）機動利率之 2026/11/29 當日官方牌告表：本輪未取得（財政部 115/7/28 仍載自 113/3/27 起為 1.72%）。卡片以財政部所載數字撰寫，並註明以最新牌告為準。</li>
+          <li>115 年租金補貼各區每月金額：未完整核對官方附表；卡片僅寫 115 年受理至 12/31，金額只寫已公告的 116 年標準。</li>
+          <li>116 年房屋稅自住申請截止日（原則 3/22）是否因假日順延：未查行事曆，卡片寫「約 3 月 22 日前」。</li>
+          <li>臺中市是否提供公開可查的海砂屋列管清冊入口：本輪未找到，卡片已改寫為「無統一公開名單」。</li>
+        </ol>
+      </div>
+
+      <div class="site-sign-off">翔買鶴厝</div>
+    </footer>
+
+  </div>
+
+</body>
+</html>
