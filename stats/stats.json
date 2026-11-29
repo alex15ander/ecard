@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-11-30T00:45:04+08:00",
+  "updated_at": "2026-11-30T07:45:06+08:00",
   "views": {
-    "days_7": 2,
-    "days_30": 2
+    "days_7": 3,
+    "days_30": 3
   },
   "daily": [
     {
@@ -123,14 +123,14 @@
     },
     {
       "date": "2026-11-30",
-      "views": 2
+      "views": 3
     }
   ],
   "top_pages": [
     {
       "path": "/ecard",
       "title": "翔買鶴厝｜曾義翔・個人電子名片",
-      "views": 2
+      "views": 3
     }
   ],
   "top_clicks": [],
