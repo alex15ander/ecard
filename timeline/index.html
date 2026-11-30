@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>房市大事記｜翔買鶴厝</title>
+  <meta name="description" content="1999 年 921 至今，全台與台中影響房市的政策、建設、交通、信用管制、實價登錄、稅制與天災大事，由新到舊。">
+  
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="房市大事記｜翔買鶴厝">
+  <meta property="og:description" content="1999 年 921 至今，全台與台中影響房市的政策、建設、交通、信用管制、實價登錄、稅制與天災大事，由新到舊。">
+  <meta property="og:url" content="https://alex15ander.github.io/ecard/timeline/">
+  
+  <meta name="theme-color" content="#F5F5F7">
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+
+  <style>
+    /* CSS 一：買房頁原文 CSS */
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+    html {
+      scroll-behavior: smooth;
+      background-color: #F5F5F7;
+    }
+    body {
+      background-color: #F5F5F7;
+      color: #0F2042;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "PingFang TC", "Noto Sans TC", "Helvetica Neue", sans-serif;
+      line-height: 1.5;
+      font-size: 17px;
+      min-height: 100vh;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    :focus-visible {
+      outline: 2px solid #0F2042;
+      outline-offset: 2px;
+    }
+    .page-container {
+      width: 100%;
+      max-width: 720px;
+      padding: 20px 20px 72px;
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+    }
+    .page-main-content {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      width: 100%;
+    }
+    .site-header {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding-top: 8px;
+    }
+    .brand-nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 44px;
+    }
+    .brand-nav-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: #0F2042;
+      font-weight: 600;
+      font-size: 17px;
+      min-height: 44px;
+    }
+    .brand-logo-img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      object-fit: contain;
+      background: #FFFFFF;
+      display: block;
+    }
+    .nav-back-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #0F2042;
+      background-color: #E8E8ED;
+      padding: 8px 14px;
+      border-radius: 980px;
+      text-decoration: none;
+      min-height: 36px;
+    }
+    .nav-back-pill:hover {
+      background-color: #DEDEE3;
+    }
+    .header-hero {
+      text-align: left;
+      padding: 8px 0 4px;
+    }
+    .page-title {
+      font-size: 34px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: #0F2042;
+      line-height: 1.15;
+      margin-bottom: 8px;
+    }
+    .page-subtitle {
+      font-size: 17px;
+      color: #6E6E73;
+      line-height: 1.4;
+    }
+    .index-card {
+      background-color: #FFFFFF;
+      border-radius: 18px;
+      padding: 8px 0 10px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06);
+    }
+    .index-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: #6E6E73;
+      letter-spacing: 0;
+      text-transform: none;
+      margin: 0;
+      padding: 12px 20px 6px;
+    }
+    .index-list {
+      display: block;
+      list-style: none;
+    }
+    .index-list li + li .index-link {
+      border-top: 1px solid rgba(60, 60, 67, 0.12);
+    }
+    .index-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 48px;
+      margin: 0 20px;
+      padding: 12px 0;
+      background: transparent;
+      border: none;
+      border-radius: 0;
+      text-decoration: none;
+      color: #0F2042;
+      font-size: 17px;
+      font-weight: 400;
+    }
+    .index-link:hover {
+      color: #1E3A6E;
+    }
+    .index-arrow {
+      color: #C7C7CC;
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 1;
+    }
+    .instructions-box {
+      background-color: #FFFFFF;
+      border: none;
+      border-radius: 18px;
+      padding: 20px 22px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06);
+    }
+    .instructions-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: #0F2042;
+      margin-bottom: 10px;
+    }
+    .instructions-list {
+      list-style: disc;
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      color: #6E6E73;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+    .theme-section {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      scroll-margin-top: 16px;
+    }
+    .section-header {
+      padding: 4px 4px 0;
+    }
+    .section-title {
+      font-size: 24px;
+      font-weight: 700;
+      color: #0F2042;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+    .cards-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .card-unit {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .dark-card {
+      background-color: #FFFFFF;
+      border: none;
+      border-radius: 18px;
+      padding: 24px 22px 20px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+    .dark-card::before {
+      content: none;
+    }
+    .card-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .card-num-badge {
+      display: inline-block;
+      background-color: #F5F5F7;
+      color: #6E6E73;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      padding: 4px 9px;
+      border-radius: 8px;
+    }
+    .card-brand-tag {
+      font-size: 13px;
+      font-weight: 600;
+      color: #6E6E73;
+      letter-spacing: 0;
+    }
+    .card-heading {
+      font-size: 22px;
+      font-weight: 700;
+      color: #0F2042;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+    .card-body-lines {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+    .card-line {
+      font-size: 17px;
+      line-height: 1.55;
+      color: #0F2042;
+    }
+    .card-footnote-box {
+      border-top: 1px solid rgba(60, 60, 67, 0.12);
+      padding-top: 12px;
+    }
+    .card-footnote-text {
+      font-size: 13px;
+      line-height: 1.5;
+      color: #6E6E73;
+      word-break: break-word;
+    }
+    .card-supplement {
+      border: none;
+      border-radius: 18px;
+      background-color: #FFFFFF;
+      overflow: hidden;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06);
+    }
+    .supplement-summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 44px;
+      padding: 12px 18px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #6E6E73;
+      cursor: pointer;
+      user-select: none;
+      background-color: #FFFFFF;
+    }
+    .supplement-summary:hover {
+      color: #0F2042;
+    }
+    .supplement-summary:focus-visible {
+      outline: 2px solid #0F2042;
+      outline-offset: -2px;
+    }
+    .supplement-summary::after {
+      content: "›";
+      font-size: 20px;
+      color: #C7C7CC;
+      transform: rotate(90deg);
+      transition: transform 0.2s ease;
+    }
+    .card-supplement[open] .supplement-summary::after {
+      transform: rotate(270deg);
+    }
+    .card-supplement[open] .supplement-summary {
+      border-bottom: 1px solid rgba(60, 60, 67, 0.12);
+    }
+    .supplement-content {
+      padding: 14px 18px 18px;
+      font-size: 15px;
+      line-height: 1.6;
+      color: #6E6E73;
+      background-color: #FFFFFF;
+    }
+    .back-to-index-wrap {
+      display: flex;
+      justify-content: center;
+      padding: 4px 0 8px;
+    }
+    .back-to-index-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 22px;
+      background-color: #E8E8ED;
+      border: none;
+      border-radius: 980px;
+      color: #0F2042;
+      font-size: 15px;
+      font-weight: 500;
+      text-decoration: none;
+      box-shadow: none;
+    }
+    .back-to-index-btn:hover {
+      background-color: #DEDEE3;
+    }
+    .verification-footer {
+      background-color: #FFFFFF;
+      border: none;
+      border-radius: 18px;
+      padding: 24px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06);
+    }
+    .footer-block-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: #0F2042;
+      margin-bottom: 12px;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+    }
+    .footer-ordered-list {
+      padding-left: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 14px;
+      line-height: 1.55;
+      color: #6E6E73;
+    }
+    .footer-ordered-list a {
+      color: #0F2042;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      word-break: break-all;
+    }
+    .footer-ordered-list a:hover {
+      color: #1E3A6E;
+    }
+    .site-sign-off {
+      text-align: center;
+      padding-top: 4px;
+      font-size: 15px;
+      font-weight: 600;
+      color: #0F2042;
+      letter-spacing: 0;
+    }
+    @media (max-width: 399px) {
+      .page-title { font-size: 30px; }
+      .card-heading { font-size: 20px; }
+      body { font-size: 16px; }
+      .card-line { font-size: 16px; }
+    }
+  </style>
+
+  <style>
+    /* CSS 二：時間軸專用 CSS */
+    /* ===== 房市大事記專用（只新增，不覆蓋上面任何既有規則的顏色、圓角、字體） ===== */
+    .page-container.timeline-page { max-width: 1040px; }
+    .page-intro-line { font-size: 15px; color: #6E6E73; margin-top: 6px; }
+    /* 控制列：分類 chips、全台／台中切換、年份跳轉 */
+    .tl-controls {
+      background: #FFFFFF; border-radius: 18px; padding: 16px 18px;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.04), 0 8px 24px rgba(15,32,66,0.06);
+      display: flex; flex-direction: column; gap: 14px;
+      min-width: 0;
+    }
+    .tl-controls > * { min-width: 0; }
+    .tl-control-label { font-size: 13px; font-weight: 600; color: #6E6E73; margin-bottom: 8px; }
+    .tl-chip-row { display: flex; flex-wrap: wrap; gap: 8px; }
+    .tl-chip {
+      appearance: none; border: none; cursor: pointer; font: inherit;
+      font-size: 15px; font-weight: 500; color: #0F2042; background: #E8E8ED;
+      border-radius: 980px; padding: 0 14px; min-height: 36px;
+    }
+    .tl-chip:hover { background: #DEDEE3; }
+    .tl-chip[aria-pressed="true"] { background: #0F2042; color: #FFFFFF; }
+    .tl-segment { display: inline-flex; background: #E8E8ED; border-radius: 980px; padding: 3px; gap: 2px; }
+    .tl-segment button {
+      appearance: none; border: none; cursor: pointer; font: inherit; font-size: 15px; font-weight: 500;
+      color: #0F2042; background: transparent; border-radius: 980px; padding: 0 16px; min-height: 34px;
+    }
+    .tl-segment button[aria-pressed="true"] { background: #FFFFFF; box-shadow: 0 1px 3px rgba(0,0,0,0.12); }
+    .tl-year-nav { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; -webkit-overflow-scrolling: touch; scrollbar-width: thin; min-width: 0; max-width: 100%; width: 100%; }
+    .tl-year-nav a {
+      flex: 0 0 auto; text-decoration: none; color: #0F2042; font-size: 14px; font-weight: 500;
+      background: #F5F5F7; border-radius: 980px; padding: 0 12px; min-height: 36px; display: inline-flex; align-items: center;
+    }
+    .tl-year-nav a:hover { background: #E8E8ED; }
+    .tl-legend { display: flex; gap: 14px; font-size: 13px; color: #6E6E73; align-items: center; flex-wrap: wrap; }
+    .tl-legend-dot { display: inline-block; width: 10px; height: 10px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
+    /* 時間軸（桌機：中間主軸，左全台、右台中） */
+    .tl-timeline { position: relative; display: flex; flex-direction: column; gap: 8px; }
+    .tl-timeline::before {
+      content: ""; position: absolute; top: 0; bottom: 0; left: 50%; width: 2px;
+      transform: translateX(-1px); background: rgba(60,60,67,0.18);
+    }
+    .tl-year {
+      position: relative; z-index: 1; align-self: center; scroll-margin-top: 16px;
+      background: #0F2042; color: #FFFFFF; font-size: 15px; font-weight: 700;
+      border-radius: 980px; padding: 4px 16px; margin: 20px 0 8px;
+    }
+    .tl-item { position: relative; display: flex; width: 100%; }
+    .tl-item.side-nation { justify-content: flex-start; padding-right: calc(50% + 24px); }
+    .tl-item.side-taichung { justify-content: flex-end; padding-left: calc(50% + 24px); }
+    .tl-item::before {
+      content: ""; position: absolute; top: 26px; left: 50%; width: 12px; height: 12px; border-radius: 50%;
+      transform: translateX(-6px); border: 2px solid #FFFFFF; box-shadow: 0 0 0 1px rgba(60,60,67,0.18);
+    }
+    .tl-item.side-nation::before { background: #0F2042; }
+    .tl-item.side-taichung::before { background: #1F6B57; }
+    .tl-card {
+      width: 100%; background: #FFFFFF; border-radius: 18px; padding: 18px 20px 16px;
+      box-shadow: 0 1px 2px rgba(0,0,0,0.04), 0 8px 24px rgba(15,32,66,0.06);
+      border-top: 4px solid transparent;
+    }
+    .side-nation .tl-card { border-top-color: #0F2042; }
+    .side-taichung .tl-card { border-top-color: #1F6B57; }
+    .tl-card-top { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 8px; margin-bottom: 10px; }
+    .tl-date { font-size: 13px; font-weight: 600; color: #6E6E73; margin-right: auto; }
+    .tl-side-label, .tl-cat-tag { font-size: 12px; font-weight: 600; border-radius: 8px; padding: 3px 8px; }
+    .side-nation .tl-side-label { background: #E8ECF4; color: #0F2042; }
+    .side-taichung .tl-side-label { background: #E3F1EC; color: #1F6B57; }
+    .tl-cat-tag { background: #F5F5F7; color: #6E6E73; }
+    .tl-title { font-size: 19px; font-weight: 700; line-height: 1.35; letter-spacing: -0.01em; color: #0F2042; margin-bottom: 10px; }
+    .tl-field { font-size: 15px; line-height: 1.6; color: #0F2042; margin-bottom: 8px; }
+    .tl-field-label { display: block; font-size: 13px; font-weight: 600; color: #6E6E73; margin-bottom: 2px; }
+    .tl-source { border-top: 1px solid rgba(60,60,67,0.12); padding-top: 10px; margin-top: 4px; font-size: 13px; line-height: 1.5; color: #6E6E73; overflow-wrap: anywhere; word-break: break-word; }
+    .tl-source a { color: #0F2042; text-decoration: underline; text-underline-offset: 2px; overflow-wrap: anywhere; word-break: break-word; }
+    .tl-back-to-years { display: flex; justify-content: center; padding: 8px 0 4px; position: relative; z-index: 1; }
+    .tl-empty { text-align: center; color: #6E6E73; font-size: 15px; padding: 32px 0; }
+    .tl-timeline:has(.tl-empty)::before { display: none; }
+    .tl-hidden { display: none !important; }
+    /* ≤640px：單一主軸在左，全台／台中依日期交錯 */
+    @media (max-width: 640px) {
+      .tl-timeline::before { left: 11px; transform: none; }
+      .tl-year { align-self: flex-start; margin-left: 0; }
+      .tl-item.side-nation, .tl-item.side-taichung { justify-content: flex-start; padding: 0 0 0 32px; }
+      .tl-item::before { left: 6px; transform: none; top: 24px; }
+      .tl-back-to-years { justify-content: flex-start; padding-left: 32px; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page-container timeline-page">
+
+    <header class="site-header">
+      <nav class="brand-nav-bar" aria-label="導覽">
+        <a href="https://alex15ander.github.io/ecard/#knowledge" class="brand-nav-link" title="回電子名片小知識分頁">
+          <img src="../assets/logo.png" alt="" width="32" height="32" class="brand-logo-img" aria-hidden="true">
+          <span>翔買鶴厝</span>
+        </a>
+        <a href="https://alex15ander.github.io/ecard/#knowledge" class="nav-back-pill">‹ 回小知識</a>
+      </nav>
+      <div class="header-hero">
+        <h1 class="page-title">房市大事記</h1>
+        <p class="page-subtitle">1999 年 921 至今，全台與台中影響房市的大事，由新到舊。</p>
+      </div>
+    </header>
+
+    <section class="tl-controls" id="controls" aria-label="篩選">
+      <div>
+        <div class="tl-control-label">分類</div>
+        <div class="tl-chip-row" role="group" aria-label="分類篩選">
+          <button type="button" class="tl-chip" data-cat="全部" aria-pressed="true">全部</button>
+          <button type="button" class="tl-chip" data-cat="政策" aria-pressed="false">政策</button>
+          <button type="button" class="tl-chip" data-cat="建設" aria-pressed="false">建設</button>
+          <button type="button" class="tl-chip" data-cat="交通" aria-pressed="false">交通</button>
+          <button type="button" class="tl-chip" data-cat="管制" aria-pressed="false">管制</button>
+          <button type="button" class="tl-chip" data-cat="實登" aria-pressed="false">實登</button>
+          <button type="button" class="tl-chip" data-cat="稅收" aria-pressed="false">稅收</button>
+          <button type="button" class="tl-chip" data-cat="天災" aria-pressed="false">天災</button>
+        </div>
+      </div>
+
+      <div>
+        <div class="tl-control-label">地區</div>
+        <div class="tl-segment" role="group" aria-label="地區篩選">
+          <button type="button" data-side="全部" aria-pressed="true">全部</button>
+          <button type="button" data-side="全台" aria-pressed="false">全台</button>
+          <button type="button" data-side="台中" aria-pressed="false">台中</button>
+        </div>
+      </div>
+
+      <div class="tl-legend">
+        <span><span class="tl-legend-dot" style="background: #0F2042;"></span>全台</span>
+        <span><span class="tl-legend-dot" style="background: #1F6B57;"></span>台中</span>
+        <span>（桌機 左：全台 右：台中）</span>
+      </div>
+
+      <div id="years">
+        <div class="tl-control-label">跳到年份</div>
+        <nav class="tl-year-nav" aria-label="年份導覽" id="yearNav">
+          <!-- 動態載入年份 -->
+        </nav>
+      </div>
+    </section>
+
+    <main class="page-main-content">
+      <section class="tl-timeline" id="timeline" aria-label="房市大事時間軸">
+        <!-- 動態載入時間軸事件 -->
+      </section>
+    </main>
+
+    <footer class="verification-footer">
+      <div>
+        <h2 class="footer-block-title">關於這份大事記</h2>
+        <div class="footer-ordered-list" style="padding-left: 0; list-style: none;">
+          <p>事件清單查證日期：2026/11/30。來源以政府機關公開資料為主；查無官方頁面者採主流媒體報導，並以來源名稱標示。</p>
+          <p>數字與日期以各則資料來源為準；本頁僅整理歷史事件，不構成投資建議。</p>
+        </div>
+      </div>
+      <div class="site-sign-off">翔買鶴厝</div>
+    </footer>
+
+  </div>
+
+  <script>
+    const EVENTS = [
+{"date": "2026-10-23", "side": "台中", "cat": "天災", "title": "薔琵颱風重創台中", "what": "薔琵颱風使台中10月23、24日連兩天停班停課，市府統計1,603件災情、164人受傷，其中建物毀損104件。", "impact": "建物、招牌與路樹災情集中，一度逾2萬戶停電，市長稱影響「近年罕見」。", "srcName": "自由時報", "srcUrl": "https://news.ltn.com.tw/news/society/breakingnews/5617512"},
+{"date": "2026-09-18", "side": "全台", "cat": "管制", "title": "央行再放寬第2戶至7成", "what": "央行9月17日理監事會決議，自然人第2戶購屋貸款成數上限由6成調升為7成，並刪除購地貸款須切結限期動工的規定，9月18日起實施。", "impact": "第2戶購屋者可貸成數再增1成；公司法人、高價住宅、第3戶以上房貸仍維持最高3成。", "srcName": "中央銀行新聞稿", "srcUrl": "https://www.cbc.gov.tw/tw/cp-357-192864-4319f-1.html"},
+{"date": "2026-08", "side": "台中", "cat": "交通", "title": "台63銜接國3獲核定", "what": "行政院核定台63線銜接國道3號中投交流道改善工程可行性評估，經費49.98億元。", "impact": "大里、太平、霧峰往返市區與國道的交通改善計畫進入下一階段。", "srcName": "Newtalk新聞；自由時報", "srcUrl": "https://newtalk.tw/news/view/2026-08-26/1055856"},
+{"date": "2026-08-18", "side": "台中", "cat": "交通", "title": "機捷橘線獲原則同意", "what": "行政院原則同意台中機場捷運橘線可行性研究，全長29.23公里、設26站，從台中國際機場到霧峰。", "impact": "沿線地區有了捷運規劃路線，但市府估計綜合規劃加興建需16年以上。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/aloc/202608240255.aspx"},
+{"date": "2026-08-01", "side": "全台", "cat": "政策", "title": "青安貸款3.0上路", "what": "行政院同意財政部青安貸款3.0，8月1日起受理，新婚家庭額度最高1,200萬元、育有未成年子女家庭最高1,500萬元，並新增年齡、所得與房屋總價條件。", "impact": "婚育首購家庭可貸額度提高，但申貸資格比青安2.0多了年齡、所得與總價門檻。", "srcName": "財政部", "srcUrl": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=2bc35b71dbd04bfaba2d2c88640042c4"},
+{"date": "2026-07-01", "side": "全台", "cat": "稅收", "title": "違規改住家最高課4.8%", "what": "財政部修正規定，授權地方政府對停車場或防空避難室未經核准改作住家者訂定房屋稅差別稅率，最高4.8%，7月1日施行。", "impact": "這類違規作住家或出租的房屋，持有稅最高可適用囤房稅2.0最高稅率，2027年房屋稅開徵時適用。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/afe/202605220295.aspx"},
+{"date": "2026-04-21", "side": "全台", "cat": "稅收", "title": "繼承合建屋持有期放寬", "what": "財政部修正房地合一申報作業要點，繼承或受遺贈取得的自地自建、合建分屋、都更及危老重建房屋，持有期間可併計被繼承人的土地持有期間。", "impact": "這類房屋出售時持有期間拉長，可能適用較低的房地合一稅率（財政部例示由45%降為20%）。", "srcName": "財政部", "srcUrl": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=cfe7f503b3e74faeac5382452990f734"},
+{"date": "2026-03-23", "side": "台中", "cat": "建設", "title": "台中國際會展中心開幕", "what": "位於水湳經貿園區的台中國際會展中心正式開幕（2025年10月21日起試營運）。", "impact": "水湳經貿園區再添大型展覽設施。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/afe/202603230170.aspx"},
+{"date": "2026-03-20", "side": "全台", "cat": "管制", "title": "第2戶房貸放寬至6成", "what": "央行3月19日理監事會決議，全國自然人第2戶購屋貸款成數上限由5成調升為6成，3月20日起實施，其餘管制不變。", "impact": "為第七波管制後首次放寬貸款成數；央行說明不動產貸款集中度已由37.6%降至36.0%。", "srcName": "中央銀行新聞稿", "srcUrl": "https://www.cbc.gov.tw/tw/cp-971-190952-05430-1.html"},
+{"date": "2025-12-18", "side": "全台", "cat": "管制", "title": "房貸總量回歸銀行控管", "what": "央行年底總檢討維持第七波管制條件，並宣布2026年起銀行不動產貸款總量回歸各銀行內部控管，但仍須按月報送資料。", "impact": "2024年8月起的銀行自主管理房貸總量方案告一段落，選擇性信用管制的貸款成數未放寬。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/afe/202512180230.aspx"},
+{"date": "2025-12-13", "side": "台中", "cat": "建設", "title": "台中綠美圖開館", "what": "結合市立美術館與市立圖書館的台中綠美圖，在水湳中央公園正式開館。", "impact": "水湳經貿園區的大型文化設施到位。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/aloc/202512130143.aspx"},
+{"date": "2025-11-05", "side": "台中", "cat": "建設", "title": "台積電中科A14廠動工", "what": "台積電中科1.4奈米新廠啟動基樁工程，總投資規模預估約1.5兆元。", "impact": "中科台中園區再添大型先進製程廠投資。", "srcName": "經濟日報", "srcUrl": "https://money.udn.com/money/story/11162/9120545"},
+{"date": "2025-09-23", "side": "全台", "cat": "天災", "title": "馬太鞍溪堰塞湖溢流", "what": "花蓮馬太鞍溪堰塞湖溢流，洪水越堤沖入光復鄉，水深一度近一層樓。", "impact": "光復鄉許多民宅一樓遭淹、公所與商家受災，造成人員死亡及失聯。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/asoc/202509230272.aspx"},
+{"date": "2025-09-08", "side": "全台", "cat": "管制", "title": "換屋售屋期延至18個月", "what": "央行調整實質換屋協處措施，換屋者出售原有房屋的期限由1年延長為18個月，2024年9月20日以後錄案的貸款可適用。", "impact": "先買後賣的換屋族多6個月可出售舊屋，較不易因逾期而被視為第2戶貸款。", "srcName": "中央銀行新聞稿", "srcUrl": "https://www.cbc.gov.tw/tw/cp-302-184033-43ff2-1.html"},
+{"date": "2025-09-04", "side": "全台", "cat": "政策", "title": "新青安排除72-2限額", "what": "金管會發布解釋令，2025年9月1日後撥款的新青安貸款，不計入銀行法第72條之2不動產放款限額。", "impact": "公股銀行承作新青安的額度空間增加，用來緩解房貸排隊撥款。", "srcName": "金融監督管理委員會", "srcUrl": "https://www.fsc.gov.tw/ch/home.jsp?dataserno=202509040001&dtable=News&id=96&mcustomize=news_view.jsp&parentpath=0%2C2"},
+{"date": "2025-06-26", "side": "台中", "cat": "交通", "title": "捷運藍線開工", "what": "台中捷運藍線舉行開工典禮，造價1,615億元，預計2034年完工。", "impact": "沿台灣大道的東西向捷運進入施工期。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/ahel/202506260174.aspx"},
+{"date": "2025-05-01", "side": "全台", "cat": "稅收", "title": "囤房稅2.0首度開徵", "what": "房屋稅差別稅率2.0自2024年7月1日施行後，2025年5月1日起首次依新制繳納房屋稅。", "impact": "多屋族非自住住家房屋依全國歸戶戶數累進課稅，首張新制稅單反映新稅負。", "srcName": "財政部", "srcUrl": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=931f25bda6e244b9ab8de1732c84f405"},
+{"date": "2025-01-21", "side": "全台", "cat": "天災", "title": "嘉義大埔規模6.4地震", "what": "嘉義大埔發生規模6.4地震，台南楠西10多戶平房倒塌，玉井一棟大廈梁柱爆裂、26戶撤離。", "impact": "台南市府啟動毀損建物鑑定，依紅黃單決定修繕、補強或拆除重建。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/ahel/202501215004.aspx"},
+{"date": "2025-01-13", "side": "台中", "cat": "稅收", "title": "台中囤房稅條例修正", "what": "台中市配合囤房稅2.0修正公布房屋稅徵收率自治條例，溯自2024年7月1日施行。", "impact": "台中多屋族自2025年5月房屋稅起依新制差別稅率繳稅。", "srcName": "臺中市政府地方稅務局", "srcUrl": "https://www.tax.taichung.gov.tw/4499/4592/4626/4640/4658/4659/6114/normalPost"},
+{"date": "2024-09-20", "side": "全台", "cat": "管制", "title": "央行第七波信用管制", "what": "央行9月19日決議：第2戶房貸上限降至5成並擴及全國、名下有房者購屋不得有寬限期、高價住宅與第3戶以上降至3成，並調升存款準備率，9月20日起實施。", "impact": "被稱為史上最重的房市管制，首度納入名下有房但無房貸的自然人。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/afe/202409190410.aspx"},
+{"date": "2024-08-21", "side": "全台", "cat": "管制", "title": "央行籲銀行自主控管房貸", "what": "央行8月12日至21日邀34家本國銀行座談，籲請未來1年自主管理不動產貸款總量，8月21日對外說明。", "impact": "銀行房貸審核拉長、排隊撥款，市場稱為「限貸令」；首購、都更危老、社宅等5類用途排除在外。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/afe/202408220316.aspx"},
+{"date": "2024-07-01", "side": "全台", "cat": "稅收", "title": "囤房稅2.0施行", "what": "房屋稅條例修正案2023年12月19日三讀，2024年7月1日起非自住住家房屋改採全國歸戶、全數累進，稅率2%至4.8%。", "impact": "多屋族持有成本提高；單一自住且現值在一定金額以下的房屋稅率降為1%。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/afe/202312190107.aspx"},
+{"date": "2024-06-14", "side": "全台", "cat": "管制", "title": "六都新竹第2戶降至6成", "what": "央行6月13日決議，六都及新竹縣市自然人第2戶購屋貸款上限由7成降至6成，並調升存款準備率1碼。", "impact": "第2戶買方須準備更多自備款；換屋族簽切結書於期限內出售舊屋可不受限。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/afe/202406135004.aspx"},
+{"date": "2024-06-14", "side": "台中", "cat": "管制", "title": "台中第2戶降至6成", "what": "央行第六波管制，台中等六都及新竹縣市自然人第2戶房貸上限由7成降至6成。", "impact": "台中第2戶買方須準備更多自備款。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/afe/202406135004.aspx"},
+{"date": "2024-04-03", "side": "全台", "cat": "天災", "title": "0403花蓮規模7.2地震", "what": "花蓮規模7.2強震造成9人死亡、逾千人受傷，天王星大樓等建物傾倒。", "impact": "天王星大樓被土木技師指為典型軟腳建築，檢方於2025年12月起訴建商負責人。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/ahel/202404035009.aspx"},
+{"date": "2024-03-21", "side": "全台", "cat": "政策", "title": "央行意外升息半碼", "what": "央行將重貼現率由1.875%調升至2%，3月22日起實施。", "impact": "政策利率上調，房貸族利息負擔隨之增加。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/afe/202403215003.aspx"},
+{"date": "2024-01-31", "side": "台中", "cat": "交通", "title": "綠線延伸可研核定", "what": "行政院核定台中捷運綠線延伸大坑、彰化可行性研究，總經費355.91億元。", "impact": "北屯大坑與彰化市的捷運延伸進入綜合規劃階段。", "srcName": "交通部", "srcUrl": "https://www.motc.gov.tw/ch/app/news_list/view?id=14&module=news&serno=f3ffa84d-b66c-429c-a59b-6011f548ec12"},
+{"date": "2024-01-29", "side": "台中", "cat": "交通", "title": "藍線與海線雙軌獲核定", "what": "行政院同日核定台中捷運藍線綜合規劃，以及台鐵海線雙軌化（談文至追分）可行性研究。", "impact": "台灣大道沿線與海線地區的軌道建設進入下一階段。", "srcName": "交通部", "srcUrl": "https://www.motc.gov.tw/ch/app/data/view?id=14&module=news&serno=232ac66f-e16e-41b9-a24a-b78f6e9d1b51"},
+{"date": "2023-08-01", "side": "全台", "cat": "政策", "title": "新青安貸款上路", "what": "財政部青安貸款精進方案上路，額度提高到1,000萬元、年限40年、寬限期5年，利息補貼合計1.5碼。", "impact": "首購族可貸額度、年限與寬限期放寬，前期月付金降低。", "srcName": "財政部", "srcUrl": "https://www.mof.gov.tw/singlehtml/384fb3077bb349ea973e7fc6f13b6974?cntId=53d6694072ee4bb6991738a1c35dced2"},
+{"date": "2023-07-01", "side": "全台", "cat": "管制", "title": "平均地權條例新制上路", "what": "2023年2月8日修正公布的平均地權條例，限制預售屋換約轉售、私法人購屋改採許可制、增訂檢舉獎金與解約申報，7月1日施行。", "impact": "預售屋紅單炒作與換約轉售受限，私法人買住宅須經許可且5年內不得移轉。", "srcName": "內政部", "srcUrl": "https://www.moi.gov.tw/News_Content.aspx?n=4&s=281267"},
+{"date": "2023-06-16", "side": "全台", "cat": "管制", "title": "特定地區第2戶限貸7成", "what": "央行6月15日決議，六都及新竹縣市自然人第2戶購屋貸款成數上限為7成，6月16日起實施。", "impact": "第2戶買方可貸成數受限，須準備較多自備款。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/afe/202306150222.aspx"},
+{"date": "2023-06-16", "side": "台中", "cat": "管制", "title": "台中第2戶限貸7成", "what": "央行將台中等六都及新竹縣市自然人第2戶購屋貸款上限訂為7成，6月16日起實施。", "impact": "台中第2戶買方的可貸成數受限。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/afe/202306150222.aspx"},
+{"date": "2023-01-16", "side": "台中", "cat": "交通", "title": "國4豐潭段通車", "what": "國道4號台中環線豐原潭子段全線通車，台中環狀高快速道路連結完成。", "impact": "豐原、潭子一帶聯外路網補齊。", "srcName": "交通部高速公路局", "srcUrl": "https://www.freeway.gov.tw/Publish.aspx?cnid=193&p=31240"},
+{"date": "2022-07-01", "side": "全台", "cat": "政策", "title": "300億租金補貼開辦", "what": "內政部111年度300億元中央擴大租金補貼7月1日開始受理，首週申請突破18萬戶。", "impact": "符合資格的租屋家庭可按月領取租金補貼，減輕租屋負擔。", "srcName": "內政部國土管理署", "srcUrl": "https://www.nlma.gov.tw/ch/legislation/regsearch/6671"},
+{"date": "2022-03-17", "side": "全台", "cat": "政策", "title": "央行睽違11年升息", "what": "央行升息1碼，重貼現率升至1.375%，為近11年首度升息，3月18日起實施。", "impact": "超低利率環境轉向，房貸利率開始走升。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/afe/202203175005.aspx"},
+{"date": "2021-12-17", "side": "全台", "cat": "管制", "title": "央行第四波信用管制", "what": "央行12月16日決議，高價住宅及自然人第3戶以上房貸限4成，購地貸款限5成，餘屋及工業區閒置土地限4成。", "impact": "多屋族與建商融資成數再降，被稱為當時最嚴的房市信用管制。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/firstnews/202112165007.aspx"},
+{"date": "2021-09-24", "side": "全台", "cat": "管制", "title": "特定地區第2戶無寬限期", "what": "央行9月23日決議，六都及新竹縣市自然人第2戶購屋貸款不得有寬限期，購地貸款降至6成。", "impact": "第2戶買方須從第一期起本息攤還，持有成本提高。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/firstnews/202109230288.aspx"},
+{"date": "2021-09-24", "side": "台中", "cat": "管制", "title": "台中第2戶無寬限期", "what": "央行將台中列入特定地區，自然人在台中買第2戶的房貸不得有寬限期。", "impact": "台中第2戶買方須從第一期起本息攤還。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/firstnews/202109230288.aspx"},
+{"date": "2021-07-01", "side": "全台", "cat": "稅收", "title": "房地合一稅2.0上路", "what": "房地合一稅2.0施行，個人持有2年內出售課45%、2至5年課35%（1.0為1年內45%、1至2年35%）。", "impact": "5年內轉手的稅負加重，短期交易成本明顯提高。", "srcName": "財政部", "srcUrl": "https://www.mof.gov.tw/singlehtml/979b54e408fb499eae3c1d9efe978868?cntId=e8e486a87e6a4489adfb8bdbcb6f33cd"},
+{"date": "2021-07-01", "side": "全台", "cat": "實登", "title": "實價登錄2.0上路", "what": "實價登錄2.0施行，成交門牌與地號完整揭露，預售屋銷售前須備查、簽約後30日內申報。", "impact": "交易資訊更透明，預售屋成交價改為即時揭露。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/aipl/202106250058.aspx"},
+{"date": "2021-05-19", "side": "全台", "cat": "天災", "title": "COVID全國三級警戒", "what": "中央流行疫情指揮中心宣布全國疫情警戒提升至第三級，各地加嚴防疫限制。", "impact": "看屋與簽約受限，2021年7月六都建物買賣移轉1萬7,593棟，創近4年同期新低。", "srcName": "衛生福利部；中央社", "srcUrl": "https://www.mohw.gov.tw/cp-16-60820-1.html"},
+{"date": "2021-04-25", "side": "台中", "cat": "交通", "title": "中捷綠線正式通車", "what": "台中捷運綠線北屯總站至高鐵台中站，全線18站正式營運。", "impact": "台中進入捷運時代，沿線車站周邊交通條件改變。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/firstnews/202104250076.aspx"},
+{"date": "2021-04-06", "side": "台中", "cat": "天災", "title": "台中供五停二限水", "what": "旱災水情轉紅燈，台中與苗栗、北彰化實施供五停二分區限水，至6月6日解除。", "impact": "台中民生與產業用水受限約兩個月。", "srcName": "臺中市政府", "srcUrl": "https://www.taichung.gov.tw/8868/8872/9962/1758872"},
+{"date": "2021-03-19", "side": "全台", "cat": "管制", "title": "央行第二波信用管制", "what": "央行3月18日決議，公司法人購屋貸款降至4成，自然人第3戶5.5成、第4戶以上5成，高價住宅5.5成。", "impact": "法人與多屋族的房貸槓桿再受限。", "srcName": "中央銀行（英文新聞稿）", "srcUrl": "https://www.cbc.gov.tw/en/cp-448-132488-2a916-2.html"},
+{"date": "2020-12-08", "side": "全台", "cat": "管制", "title": "央行睽違10年打炒房", "what": "央行對公司法人購屋、自然人第3戶、高價住宅、餘屋及工業區閒置土地貸款設成數上限，12月8日起實施。", "impact": "2016年解除後首度恢復不動產選擇性信用管制，並首次納入餘屋貸款。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/firstnews/202012075006.aspx"},
+{"date": "2020-12-06", "side": "台中", "cat": "建設", "title": "水湳中央公園全區啟用", "what": "位於水湳經貿園區、原水湳機場用地的中央公園舉行全區啟用典禮。", "impact": "水湳經貿園區的大型公園綠地到位。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/firstnews/202012060202.aspx"},
+{"date": "2020-11-22", "side": "台中", "cat": "交通", "title": "綠線斷軸暫停試營運", "what": "綠線11月16日起試營運，第6天發現列車聯結器軸心斷裂，11月22日起暫停試營運。", "impact": "綠線正式通車延至2021年4月。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/firstnews/202011215014.aspx"},
+{"date": "2020-03-19", "side": "全台", "cat": "政策", "title": "疫情降息至1.125%", "what": "央行因應COVID-19疫情降息1碼，重貼現率降至1.125%，低於金融海嘯時期低點。", "impact": "房貸利率降至歷史低檔，購屋資金成本下降。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/firstnews/202003195011.aspx"},
+{"date": "2019-01-30", "side": "全台", "cat": "政策", "title": "都市更新條例全文修正", "what": "都市更新條例全文修正公布施行，配合大法官解釋調整程序並增訂加速推動機制。", "impact": "老舊市區都更的程序、審議與爭議處理規則全面更新。", "srcName": "內政部國土管理署", "srcUrl": "https://www.nlma.gov.tw/ch/specialreport/reportha/585"},
+{"date": "2018-11-03", "side": "台中", "cat": "建設", "title": "台中世界花博開幕", "what": "2018臺中世界花卉博覽會后里、外埔、豐原三園區開幕，展期至2019年4月24日。", "impact": "后里、外埔、豐原三區成為國際展會場地。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/firstnews/201811030016.aspx"},
+{"date": "2018-06-27", "side": "全台", "cat": "政策", "title": "租賃住宅專法施行", "what": "租賃住宅市場發展及管理條例施行，包租業、代管業納入許可管理。", "impact": "房東可依法委託包租代管業者，租賃關係有專法規範。", "srcName": "全國法規資料庫", "srcUrl": "https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0060125"},
+{"date": "2018-04-19", "side": "台中", "cat": "政策", "title": "台中首座社宅入住", "what": "台中首座社會住宅豐原安康段一期開始點交、簽約入住。", "impact": "台中開始提供只租不售的社會住宅。", "srcName": "臺中市政府", "srcUrl": "https://www.taichung.gov.tw/8868/8872/9962/1016250"},
+{"date": "2018-02-06", "side": "全台", "cat": "天災", "title": "0206花蓮地震", "what": "花蓮規模6.0地震，統帥飯店、雲門翠堤大樓倒塌，另有大樓傾斜，共17人死亡。", "impact": "受損大樓須拆除，住戶面臨安置與重建。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/firstnews/201802110113.aspx"},
+{"date": "2017-05-10", "side": "全台", "cat": "政策", "title": "危老條例公布施行", "what": "都市危險及老舊建築物加速重建條例制定公布並施行。", "impact": "符合條件的危險或老舊建築可申請容積獎勵與稅捐減免，單獨重建。", "srcName": "內政部國土管理署", "srcUrl": "https://www.nlma.gov.tw/ch/legislation/regsearch/3965"},
+{"date": "2017-03-06", "side": "全台", "cat": "政策", "title": "社宅8年20萬戶核定", "what": "行政院核定社會住宅興辦計畫，目標8年興辦20萬戶只租不售社宅（直接興建12萬戶、包租代管8萬戶）。", "impact": "只租不售的社宅供給大幅擴充，並帶動包租代管制度。", "srcName": "行政院", "srcUrl": "https://www.ey.gov.tw/Page/5A8A0CB5B41DA11E/7345b2c6-1314-4fda-8e21-18b012466827"},
+{"date": "2016-10-16", "side": "台中", "cat": "交通", "title": "鐵路高架化與新台中站", "what": "台中鐵路高架化第一階段通車，豐原、潭子、太原、台中、大慶五座高架車站與新台中車站啟用。", "impact": "鐵路兩側不再被平面軌道分隔，總統府稱可為舊城區帶來新生機會。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/firstnews/201610160013.aspx"},
+{"date": "2016-09-30", "side": "台中", "cat": "建設", "title": "台中國家歌劇院開幕", "what": "位於七期的台中國家歌劇院正式開幕。", "impact": "七期新市政中心再添國家級文化地標。", "srcName": "臺中市政府", "srcUrl": "https://www.taichung.gov.tw/8868/8872/9962/984971"},
+{"date": "2016-03-25", "side": "全台", "cat": "管制", "title": "央行解除房貸管制", "what": "央行3月24日決議解除特定地區、第3戶及法人購屋貸款管制，只保留高價住宅最高6成。", "impact": "2010年起的不動產選擇性信用管制大致結束。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/firstnews/201603245018.aspx"},
+{"date": "2016-02-06", "side": "全台", "cat": "天災", "title": "0206美濃地震", "what": "高雄美濃規模6.4地震，台南維冠金龍大樓倒塌，115人罹難。", "impact": "監察院調查發現建管法規缺漏，糾正內政部及台南市政府。", "srcName": "監察院", "srcUrl": "https://www.cy.gov.tw/News_Content.aspx?n=124&s=8255&sms=8912"},
+{"date": "2016-01-01", "side": "全台", "cat": "稅收", "title": "房地合一稅1.0上路", "what": "2016年起取得並出售的房地，改按實際獲利課徵所得稅。", "impact": "房地交易所得按實價課稅；同日奢侈稅不動產部分停徵。", "srcName": "財政部財政史料陳列室", "srcUrl": "https://museum.mof.gov.tw/singlehtml/2646203fe1924614b3df4c43bbde02a2?cntId=b7e0a498b02e498c93abd809f6c5a981"},
+{"date": "2015-12-18", "side": "台中", "cat": "稅收", "title": "公告地價漲38%全台最高", "what": "台中市105年公告地價評定平均調漲38.25%，西屯區漲幅達101.29%。", "impact": "地價稅稅基提高，重劃區土地的持有成本增加。", "srcName": "公視新聞", "srcUrl": "https://news.pts.org.tw/article/312873"},
+{"date": "2015-08-14", "side": "全台", "cat": "管制", "title": "央行首度鬆綁房貸", "what": "央行將高價住宅、法人與第3戶房貸成數由5成升至6成，並將新北、桃園6區移出特定地區。", "impact": "2010年以來的房市信用管制首次放寬。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/afe/201508130347.aspx"},
+{"date": "2015-07-08", "side": "台中", "cat": "交通", "title": "BRT停駛改優化公車道", "what": "台中BRT藍線（2014年7月27日通車）7月7日末班車後停駛，專用道改為優化公車專用道。", "impact": "台灣大道的大眾運輸由BRT改回公車系統。", "srcName": "臺中市政府", "srcUrl": "https://www.taichung.gov.tw/8868/8872/9962/960214"},
+{"date": "2014-07-01", "side": "全台", "cat": "稅收", "title": "非自住房屋稅率調高", "what": "房屋稅條例修正施行，非自住住家用稅率由1.2%至2%提高為1.5%至3.6%，並授權地方依戶數訂差別稅率。", "impact": "多屋族房屋稅負擔增加，俗稱囤房稅1.0。", "srcName": "臺北市稅捐稽徵處", "srcUrl": "https://tpctax.gov.taipei/cp.aspx?n=ea160f3241eb5e90&s=416D43DAD337474F"},
+{"date": "2014-06-27", "side": "全台", "cat": "管制", "title": "擴大管制、第3戶限5成", "what": "央行6月26日決議，新北、桃園8區納入特定地區，全國第3戶以上購屋貸款上限5成，並調降高價住宅成數。", "impact": "多屋族貸款成數全國性受限，不再只限特定地區。", "srcName": "中央社", "srcUrl": "https://www.cna.com.tw/news/firstnews/201406260292.aspx"},
+{"date": "2013-12-31", "side": "台中", "cat": "交通", "title": "台74線全線通車", "what": "台74線快速道路（台中環線）全線通車，市府稱為台灣第一個內環道。", "impact": "台中市區外圍的環狀快速道路成形。", "srcName": "臺中市政府", "srcUrl": "https://www.taichung.gov.tw/8868/8872/9962/948477"},
+{"date": "2013-04-10", "side": "台中", "cat": "交通", "title": "台中機場國際航廈啟用", "what": "台中國際機場新建國際航廈落成啟用。", "impact": "中部地區國際航線有了新航廈。", "srcName": "總統府", "srcUrl": "https://www.president.gov.tw/NEWS/17579"},
+{"date": "2012-08-01", "side": "全台", "cat": "實登", "title": "實價登錄1.0上路", "what": "不動產成交案件實際資訊申報登錄制度經行政院核定施行。", "impact": "不動產成交價須依法申報並公開，交易資訊開始透明化。", "srcName": "臺北市政府地政局", "srcUrl": "https://ca.gov.taipei/ct.asp?ctNode=82781&mp=111001&xItem=27098756"},
+{"date": "2012-06-22", "side": "全台", "cat": "管制", "title": "豪宅房貸限6成", "what": "央行規定雙北8,000萬元、其他地區5,000萬元以上住宅，房貸最高6成且無寬限期。", "impact": "高價住宅買方的房貸槓桿受限。", "srcName": "中央銀行新聞稿", "srcUrl": "https://www.cbc.gov.tw/tw/cp-302-40738-56BF5-1.html"},
+{"date": "2011-06-01", "side": "全台", "cat": "稅收", "title": "奢侈稅上路", "what": "特種貨物及勞務稅施行，持有2年內移轉的非自住房地課10%或15%。", "impact": "短期轉手房地的稅負大增，用以抑制短期投機。", "srcName": "財政部財政史料陳列室", "srcUrl": "https://museum.mof.gov.tw/singlehtml/a652fe35a0204c2280aadb3da137eac6?cntId=a072894332b646aab5976cfe3c73d241"},
+{"date": "2010-12-31", "side": "全台", "cat": "管制", "title": "擴大特定地區及購地貸款", "what": "央行將新北三峽、林口、淡水納入特定地區，第2戶貸款降至6成，土地抵押貸款限6.5成。", "impact": "管制範圍擴大並延伸到建商購地融資。", "srcName": "中央銀行新聞稿", "srcUrl": "https://www.cbc.gov.tw/tw/cp-302-37946-A070A-1.html"},
+{"date": "2010-12-25", "side": "台中", "cat": "政策", "title": "台中縣市合併升格", "what": "台中縣與台中市合併改制為直轄市，下轄29區。", "impact": "原台中縣鄉鎮市改制為區，納入直轄市統一治理。", "srcName": "臺中市政府", "srcUrl": "https://www.taichung.gov.tw/8868/8872/9962/925862"},
+{"date": "2010-10-10", "side": "台中", "cat": "建設", "title": "七期新市政大樓落成", "what": "位於七期重劃區的台中市政府新市政大樓落成。", "impact": "市府行政中心移到七期，工商時報報導新市政中心帶動七期行情。", "srcName": "臺中市政府", "srcUrl": "https://www.taichung.gov.tw/8868/8872/9962/925133"},
+{"date": "2010-07-16", "side": "台中", "cat": "建設", "title": "台積電中科十五廠動土", "what": "台積電在中科台中園區舉行晶圓十五廠（Fab 15）動土典禮。", "impact": "中科台中園區進駐大型12吋晶圓廠。", "srcName": "台積電新聞稿", "srcUrl": "https://pr.tsmc.com/english/news/1629"},
+{"date": "2010-06-25", "side": "全台", "cat": "管制", "title": "央行首波房市信用管制", "what": "央行6月24日升息並對台北市及台北縣10市第2戶房貸限7成、無寬限期，6月25日起實施。", "impact": "金融海嘯後首度升息，並啟動不動產選擇性信用管制。", "srcName": "中央銀行新聞稿", "srcUrl": "https://www.cbc.gov.tw/tw/cp-302-36851-3D370-1.html"},
+{"date": "2009-08-08", "side": "全台", "cat": "天災", "title": "莫拉克颱風八八水災", "what": "莫拉克颱風豪雨造成高雄小林村遭土石掩埋，407人罹難。", "impact": "行政院成立重建會，以興建永久屋為原則推動遷村重建。", "srcName": "行政院莫拉克重建會（典藏網站）", "srcUrl": "https://exhibition.nstm.gov.tw/morakot/webhistory/88flood/committee_news_detailafe1afe1.html?cn_id=1100"},
+{"date": "2009-03-21", "side": "台中", "cat": "交通", "title": "國道6號全線通車", "what": "國道6號霧峰系統至埔里段全線通車。", "impact": "台中往埔里的國道直達，霧峰成為國6起點。", "srcName": "交通部高速公路局", "srcUrl": "https://www.freeway.gov.tw/Publish.aspx?cnid=3011"},
+{"date": "2009-02-18", "side": "全台", "cat": "政策", "title": "央行降息至1.25%", "what": "央行再降息1碼，重貼現率降至1.25%，為2008年9月以來第7次降息。", "impact": "房貸利率降至低檔，購屋資金成本下降。", "srcName": "中央銀行新聞稿", "srcUrl": "https://www.cbc.gov.tw/tw/cp-357-33986-7469D-1.html"},
+{"date": "2009-01-23", "side": "全台", "cat": "稅收", "title": "遺贈稅降為10%", "what": "遺產稅與贈與稅由最高50%累進稅率改為單一10%，1月23日起施行。", "impact": "以繼承或贈與移轉不動產的稅負大幅降低。", "srcName": "財政部財政史料陳列室", "srcUrl": "https://museum.mof.gov.tw/singlehtml/e3dbf4947e034fb3a10eaa3b58ce5542"},
+{"date": "2008-12-15", "side": "全台", "cat": "交通", "title": "兩岸三通直航", "what": "兩岸海運直航、空運直航與直接通郵同時啟動。", "impact": "兩岸人員與貨物往來不必再繞經第三地。", "srcName": "大陸委員會", "srcUrl": "https://www.mac.gov.tw/cp.aspx?n=882AC6F2C0F2D795&s=A0C431D4718F4A83"},
+{"date": "2007-12-22", "side": "台中", "cat": "建設", "title": "水湳機場移交市府", "what": "國防部將水湳機場移交台中市政府代管，市府推動水湳經貿園區開發。", "impact": "市區大面積機場用地轉為都市開發用地。", "srcName": "臺中市政府", "srcUrl": "https://www.taichung.gov.tw/8868/8872/9962/892619"},
+{"date": "2007-01-05", "side": "全台", "cat": "交通", "title": "台灣高鐵通車營運", "what": "台灣高鐵板橋至左營段開始營運，3月2日台北站加入營運後全線通車。", "impact": "南北陸上旅行時間縮短至約90分鐘，逐步形成台灣西部走廊一日生活圈。", "srcName": "行政院國情簡介（資料來源：交通部）", "srcUrl": "https://www.ey.gov.tw/state/A44E5E33CDA7E738/5930b373-fd7d-4d8f-87e8-7f6ff15c67a7"},
+{"date": "2007-01-05", "side": "台中", "cat": "交通", "title": "高鐵台中站營運", "what": "台灣高鐵板橋至左營段開始營運，台中站是首批營運的7座車站之一。", "impact": "台中與南北主要城市以高鐵相連。", "srcName": "交通部運輸研究所《回顧高鐵通車十年之城際運輸發展》", "srcUrl": "https://www.iot.gov.tw/uploads/asset/data/66196ede367376304acd4da5/%E5%9B%9E%E9%A1%A7%E9%AB%98%E9%90%B5%E9%80%9A%E8%BB%8A%E5%8D%81%E5%B9%B4%E4%B9%8B%E5%9F%8E%E9%9A%9B%E9%81%8B%E8%BC%B8%E7%99%BC%E5%B1%95.pdf"},
+{"date": "2006-06-16", "side": "全台", "cat": "交通", "title": "國道5號雪隧通車", "what": "國道5號北宜高速公路全線通車，雪山隧道長12.9公里。", "impact": "台北到宜蘭車程由約2小時縮短至30多分鐘；媒體報導宜蘭地價與房價隨後明顯上漲。", "srcName": "交通部高速公路局", "srcUrl": "https://www.freeway.gov.tw/Publish.aspx?cnid=3814&p=120"},
+{"date": "2005-11-17", "side": "台中", "cat": "建設", "title": "台中港自貿港區啟用", "what": "台中港自由貿易港區正式營運啟用，總統出席典禮並頒發許可證給首批4家進駐業者。", "impact": "港區事業享有境內關外的租稅與通關優惠，台中港區物流與加值功能擴大。", "srcName": "財政部關務署臺中關", "srcUrl": "https://web.customs.gov.tw/taichung/singlehtml/286"},
+{"date": "2005-01-30", "side": "全台", "cat": "稅收", "title": "土增稅率永久調降", "what": "減半徵收措施到期前修正土地稅法，土地增值稅稅率永久降為20%、30%、40%。", "impact": "土地移轉稅負維持在減半時期的水準。", "srcName": "財政部財政史料陳列室", "srcUrl": "https://museum.mof.gov.tw/singlehtml/ab00b08f6470444b9cab34242f40821b?cntId=ec9932502e394b7883c1f7811ea7f553"},
+{"date": "2004-07-02", "side": "台中", "cat": "天災", "title": "七二水災重創和平", "what": "敏督利颱風引進西南氣流，台中縣和平鄉谷關、松鶴遭土石流侵襲，中橫坍方。", "impact": "松鶴部落近60戶受損，谷關對外交通中斷。", "srcName": "農業部農村發展及水土保持署", "srcUrl": "https://photo.ardswc.gov.tw/PhotoStory/Home/Story?StoryID=4e3da8be-468a-49c7-8f19-4bc0d925b39d"},
+{"date": "2004-03-06", "side": "台中", "cat": "交通", "title": "水湳民航遷清泉崗", "what": "台中航空站國內線民航業務遷到清泉崗機場，水湳機場停止民航作業。", "impact": "水湳機場用地後續轉為經貿園區開發。", "srcName": "交通部民用航空局", "srcUrl": "https://www.caa.gov.tw/YearEvents.aspx?a=180&lang=1&p=272"},
+{"date": "2004-01-11", "side": "台中", "cat": "交通", "title": "國道3號全線通車", "what": "國道3號龍井至快官段開放，二高基隆至屏東林邊全線貫通。", "impact": "台中多了第二條南北向高速公路。", "srcName": "交通部高速公路局", "srcUrl": "https://www.freeway.gov.tw/Publish.aspx?cnid=3007"},
+{"date": "2003-04-24", "side": "全台", "cat": "天災", "title": "SARS和平醫院封院", "what": "SARS疫情中台北市立和平醫院全面封院，台灣當波疫情共346例確診、73人死亡。", "impact": "封院時1,300多名醫護人員、病患及家屬緊急隔離；疫情至6月中旬受控，世界衛生組織6月17日解除台灣旅遊警示。", "srcName": "衛生福利部疾病管制署", "srcUrl": "https://www.cdc.gov.tw/Category/Page/Kou_i6ATU8jUnmKlAORhUA"},
+{"date": "2002-10-16", "side": "台中", "cat": "建設", "title": "中科籌備處成立", "what": "中部科學工業園區開發籌備處在台中都會公園揭牌，台中縣市基地規劃304公頃。", "impact": "大肚山一帶開始科學園區開發。", "srcName": "總統府", "srcUrl": "https://www.president.gov.tw/NEWS/933"},
+{"date": "2002-01", "side": "全台", "cat": "稅收", "title": "土增稅減半徵收", "what": "因景氣低迷，修正土地稅法，依累進稅率課徵的土地增值稅減徵50%，為期2年，後延長1年。", "impact": "土地移轉稅負減半，政策目的為活絡不動產市場。", "srcName": "財政部財政史料陳列室", "srcUrl": "https://museum.mof.gov.tw/singlehtml/ab00b08f6470444b9cab34242f40821b?cntId=ec9932502e394b7883c1f7811ea7f553"},
+{"date": "2001-09-17", "side": "全台", "cat": "天災", "title": "納莉颱風重創台北", "what": "納莉颱風豪雨使台北捷運16座地下車站淹水，台北車站一帶嚴重積水。", "impact": "台北都會區大範圍淹水，地下空間與低窪地區淹水風險受到關注。", "srcName": "臺北市政府捷運工程局", "srcUrl": "https://ebook.dorts.gov.taipei/ebook/no4/files/basic-html/page182.html"},
+{"date": "2000-02-03", "side": "全台", "cat": "政策", "title": "921重建暫行條例施行", "what": "九二一震災重建暫行條例公布施行，施行至2006年2月4日。", "impact": "災區住宅重建、都更與土地處理有了特別法依據。", "srcName": "總統府公報", "srcUrl": "https://www.president.gov.tw/Page/294/35318"},
+{"date": "1999-09-21", "side": "全台", "cat": "天災", "title": "921集集大地震", "what": "南投集集發生規模7.3地震，2,415人死亡，房屋全倒51,711戶、半倒53,768戶。", "impact": "中部大量住宅毀損，災區展開大規模重建。", "srcName": "中央氣象署", "srcUrl": "https://scweb.cwa.gov.tw/zh-tw/guidance/faqdetail/71"},
+{"date": "1999-09-21", "side": "台中", "cat": "天災", "title": "921重創台中縣", "what": "921地震中台中縣東勢、大里、霧峰災情慘重，三地房屋全倒合計逾1萬戶。", "impact": "東勢、大里、霧峰大量住宅毀損，進入災後重建。", "srcName": "營建署舊台中縣區域計畫（網頁封存）", "srcUrl": "https://web.archive.org/web/20090628091852/http:/gisapsrv01.cpami.gov.tw/cpis/cprpts/taichung_county_1/reoprts/01/105.htm"}
+];
+
+    const state = {
+      cat: "全部",
+      side: "全部"
+    };
+
+    function formatDate(dateStr) {
+      const parts = dateStr.split('-');
+      if (parts.length === 3) {
+        const y = parts[0];
+        const m = parseInt(parts[1], 10);
+        const d = parseInt(parts[2], 10);
+        return `${y} 年 ${m} 月 ${d} 日`;
+      } else if (parts.length === 2) {
+        const y = parts[0];
+        const m = parseInt(parts[1], 10);
+        return `${y} 年 ${m} 月`;
+      }
+      return dateStr;
+    }
+
+    function render() {
+      const container = document.getElementById('timeline');
+      const yearNav = document.getElementById('yearNav');
+      container.innerHTML = '';
+      yearNav.innerHTML = '';
+
+      const filtered = EVENTS.filter(ev => {
+        const matchCat = state.cat === '全部' || ev.cat === state.cat;
+        const matchSide = state.side === '全部' || ev.side === state.side;
+        return matchCat && matchSide;
+      });
+
+      if (filtered.length === 0) {
+        const emptyP = document.createElement('p');
+        emptyP.className = 'tl-empty';
+        emptyP.textContent = '這個條件目前沒有事件。';
+        container.appendChild(emptyP);
+        return;
+      }
+
+      let currentYear = null;
+      const yearsPresent = [];
+
+      filtered.forEach((ev) => {
+        const year = ev.date.slice(0, 4);
+
+        if (year !== currentYear) {
+          if (currentYear !== null) {
+            const backDiv = document.createElement('div');
+            backDiv.className = 'tl-back-to-years';
+            const backLink = document.createElement('a');
+            backLink.href = '#years';
+            backLink.className = 'back-to-index-btn';
+            backLink.textContent = '回到年份 ↑';
+            backDiv.appendChild(backLink);
+            container.appendChild(backDiv);
+          }
+
+          currentYear = year;
+          yearsPresent.push(year);
+
+          const yearH2 = document.createElement('h2');
+          yearH2.className = 'tl-year';
+          yearH2.id = 'y' + year;
+          yearH2.textContent = year;
+          container.appendChild(yearH2);
+        }
+
+        const item = document.createElement('article');
+        item.className = 'tl-item ' + (ev.side === '全台' ? 'side-nation' : 'side-taichung');
+
+        const card = document.createElement('div');
+        card.className = 'tl-card';
+
+        const cardTop = document.createElement('div');
+        cardTop.className = 'tl-card-top';
+
+        const dateSpan = document.createElement('span');
+        dateSpan.className = 'tl-date';
+        dateSpan.textContent = formatDate(ev.date);
+
+        const sideSpan = document.createElement('span');
+        sideSpan.className = 'tl-side-label';
+        sideSpan.textContent = ev.side;
+
+        const catSpan = document.createElement('span');
+        catSpan.className = 'tl-cat-tag';
+        catSpan.textContent = ev.cat;
+
+        cardTop.appendChild(dateSpan);
+        cardTop.appendChild(sideSpan);
+        cardTop.appendChild(catSpan);
+        card.appendChild(cardTop);
+
+        const titleH3 = document.createElement('h3');
+        titleH3.className = 'tl-title';
+        titleH3.textContent = ev.title;
+        card.appendChild(titleH3);
+
+        const whatP = document.createElement('p');
+        whatP.className = 'tl-field';
+        const whatLabel = document.createElement('span');
+        whatLabel.className = 'tl-field-label';
+        whatLabel.textContent = '發生什麼';
+        whatP.appendChild(whatLabel);
+        whatP.appendChild(document.createTextNode(ev.what));
+        card.appendChild(whatP);
+
+        const impactP = document.createElement('p');
+        impactP.className = 'tl-field';
+        const impactLabel = document.createElement('span');
+        impactLabel.className = 'tl-field-label';
+        impactLabel.textContent = '對房市影響';
+        impactP.appendChild(impactLabel);
+        impactP.appendChild(document.createTextNode(ev.impact));
+        card.appendChild(impactP);
+
+        const srcP = document.createElement('p');
+        srcP.className = 'tl-source';
+        srcP.appendChild(document.createTextNode('資料來源：'));
+        const srcA = document.createElement('a');
+        srcA.href = ev.srcUrl;
+        srcA.target = '_blank';
+        srcA.rel = 'noopener noreferrer';
+        srcA.textContent = ev.srcName;
+        srcP.appendChild(srcA);
+        card.appendChild(srcP);
+
+        item.appendChild(card);
+        container.appendChild(item);
+      });
+
+      if (currentYear !== null) {
+        const backDiv = document.createElement('div');
+        backDiv.className = 'tl-back-to-years';
+        const backLink = document.createElement('a');
+        backLink.href = '#years';
+        backLink.className = 'back-to-index-btn';
+        backLink.textContent = '回到年份 ↑';
+        backDiv.appendChild(backLink);
+        container.appendChild(backDiv);
+      }
+
+      yearsPresent.forEach(y => {
+        const a = document.createElement('a');
+        a.href = '#y' + y;
+        a.textContent = y;
+        yearNav.appendChild(a);
+      });
+    }
+
+    // Controls event binding
+    document.querySelectorAll('.tl-chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const cat = btn.getAttribute('data-cat');
+        state.cat = cat;
+        document.querySelectorAll('.tl-chip').forEach(b => {
+          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+        });
+        render();
+      });
+    });
+
+    document.querySelectorAll('.tl-segment button').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const side = btn.getAttribute('data-side');
+        state.side = side;
+        document.querySelectorAll('.tl-segment button').forEach(b => {
+          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+        });
+        render();
+      });
+    });
+
+    // Initial render
+    render();
+  </script>
+  <script data-goatcounter="https://alex15ander-ecard.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
