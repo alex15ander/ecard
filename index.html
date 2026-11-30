@@ -15,11 +15,29 @@
   <meta name="twitter:description" content="幫第一次投資買房收租的台中人，在出價前算清楚投報和風險。">
   <meta name="twitter:image" content="https://alex15ander.github.io/ecard/assets/avatar.jpg">
   <meta name="theme-color" content="#F5F5F7">
+  <script>
+    (function () {
+      var key = "ecard-theme";
+      var theme;
+      try {
+        var stored = localStorage.getItem(key);
+        if (stored === "light" || stored === "dark") theme = stored;
+      } catch (e) {}
+      if (!theme) {
+        theme = (window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches)
+          ? "dark" : "light";
+      }
+      document.documentElement.setAttribute("data-theme", theme);
+      var meta = document.querySelector('meta[name="theme-color"]');
+      if (meta) meta.setAttribute("content", theme === "dark" ? "#000000" : "#F5F5F7");
+    })();
+  </script>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="apple-touch-icon" href="assets/avatar.jpg">
   <script>document.documentElement.classList.add("js");</script>
   <style>
-    :root {
+    :root,
+    html[data-theme="light"] {
       --color-bg: #F5F5F7;
       --color-surface: #FFFFFF;
       --color-ink: #1D1D1F;
@@ -32,6 +50,7 @@
       --color-chevron: #C7C7CC;
       --color-line: #06C755;
       --color-focus: #0F2042;
+      --color-press: #EDEDED;
       --font-body: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Helvetica Neue", sans-serif;
       --font-display: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Helvetica Neue", sans-serif;
       --text-body: 17px;
@@ -40,6 +59,45 @@
       --radius-btn: 12px;
       --space-page: 20px;
       --shadow-seg: 0 0.5px 1px rgba(0, 0, 0, 0.12);
+      color-scheme: light;
+    }
+
+    html[data-theme="dark"] {
+      --color-bg: #000000;
+      --color-surface: #2C2C2E;
+      --color-ink: #F5F5F7;
+      --color-secondary: #A1A1A6;
+      --color-tertiary: #AEAEB2;
+      --color-separator: rgba(235, 235, 245, 0.18);
+      --color-accent: #7EB6FF;
+      --color-accent-hover: #A8CFFF;
+      --color-track: #3A3A3C;
+      --color-chevron: #8E8E93;
+      --color-line: #06C755;
+      --color-focus: #7EB6FF;
+      --color-press: #3A3A3C;
+      --shadow-seg: 0 0.5px 1px rgba(0, 0, 0, 0.55);
+      color-scheme: dark;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme]) {
+        --color-bg: #000000;
+        --color-surface: #2C2C2E;
+        --color-ink: #F5F5F7;
+        --color-secondary: #A1A1A6;
+        --color-tertiary: #AEAEB2;
+        --color-separator: rgba(235, 235, 245, 0.18);
+        --color-accent: #7EB6FF;
+        --color-accent-hover: #A8CFFF;
+        --color-track: #3A3A3C;
+        --color-chevron: #8E8E93;
+        --color-line: #06C755;
+        --color-focus: #7EB6FF;
+        --color-press: #3A3A3C;
+        --shadow-seg: 0 0.5px 1px rgba(0, 0, 0, 0.55);
+        color-scheme: dark;
+      }
     }
 
     *, *::before, *::after {
@@ -85,11 +143,54 @@
     }
 
     .profile {
+      position: relative;
       padding: 36px var(--space-page) 20px;
       display: flex;
       flex-direction: column;
       align-items: center;
       text-align: center;
+    }
+
+    .theme-toggle {
+      position: absolute;
+      top: 8px;
+      right: 8px;
+      width: 40px;
+      height: 40px;
+      border: 0;
+      border-radius: 50%;
+      background: transparent;
+      color: var(--color-ink);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      line-height: 1;
+      z-index: 6;
+    }
+
+    .theme-toggle:hover {
+      background-color: var(--color-track);
+    }
+
+    .theme-icon {
+      display: none;
+      pointer-events: none;
+    }
+
+    html[data-theme="light"] .theme-icon-moon,
+    html:not([data-theme]) .theme-icon-moon {
+      display: block;
+    }
+
+    html[data-theme="dark"] .theme-icon-sun {
+      display: block;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      html:not([data-theme]) .theme-icon-moon { display: none; }
+      html:not([data-theme]) .theme-icon-sun { display: block; }
     }
 
     .avatar {
@@ -340,7 +441,7 @@
     }
 
     .cell.is-link:active {
-      background-color: #EDEDED;
+      background-color: var(--color-press);
     }
 
     .cell-body {
@@ -468,7 +569,7 @@
     @media (min-width: 640px) {
       body { padding: 48px 24px 64px; }
       .app { min-height: auto; }
-      .profile { padding-top: 8px; }
+      .profile { padding-top: 44px; }
     }
 
     @media (prefers-reduced-motion: reduce) {
@@ -480,6 +581,10 @@
 <body>
   <div class="app">
     <header class="profile">
+      <button type="button" class="theme-toggle" id="themeToggle" aria-label="切換深色模式" title="切換深色">
+        <span class="theme-icon theme-icon-moon" aria-hidden="true">🌙</span>
+        <span class="theme-icon theme-icon-sun" aria-hidden="true">☀️</span>
+      </button>
       <div class="avatar">
         <img src="assets/avatar.jpg" width="88" height="88" alt="曾義翔" id="avatarImg">
         <div class="avatar-fallback" id="avatarFallback">翔買鶴厝</div>
@@ -1438,6 +1543,50 @@
         });
       })();
 
+    })();
+  </script>
+  <script>
+    (function () {
+      var key = "ecard-theme";
+      var btn = document.getElementById("themeToggle");
+      if (!btn) return;
+
+      function currentTheme() {
+        return document.documentElement.getAttribute("data-theme") === "dark" ? "dark" : "light";
+      }
+
+      function applyTheme(theme, persist) {
+        document.documentElement.setAttribute("data-theme", theme);
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.setAttribute("content", theme === "dark" ? "#000000" : "#F5F5F7");
+        btn.setAttribute("aria-label", theme === "dark" ? "切換淺色模式" : "切換深色模式");
+        btn.setAttribute("title", theme === "dark" ? "切換淺色" : "切換深色");
+        if (persist) {
+          try { localStorage.setItem(key, theme); } catch (e) {}
+        }
+      }
+
+      applyTheme(currentTheme(), false);
+
+      btn.addEventListener("click", function () {
+        var next = currentTheme() === "dark" ? "light" : "dark";
+        applyTheme(next, true);
+        var ev = next === "dark" ? "點擊-切換深色" : "點擊-切換淺色";
+        if (window.goatcounter && typeof window.goatcounter.count === "function") {
+          window.goatcounter.count({ path: ev, title: ev, event: true });
+        }
+      });
+
+      try {
+        if (!localStorage.getItem(key) && window.matchMedia) {
+          var mq = window.matchMedia("(prefers-color-scheme: dark)");
+          var onChange = function (e) {
+            if (!localStorage.getItem(key)) applyTheme(e.matches ? "dark" : "light", false);
+          };
+          if (typeof mq.addEventListener === "function") mq.addEventListener("change", onChange);
+          else if (typeof mq.addListener === "function") mq.addListener(onChange);
+        }
+      } catch (e) {}
     })();
   </script>
 <script data-goatcounter="https://alex15ander-ecard.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
