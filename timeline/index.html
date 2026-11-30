@@ -515,12 +515,12 @@
 
     <header class="site-header">
       <nav class="brand-nav-bar" aria-label="導覽">
-        <a href="https://alex15ander.github.io/ecard/#knowledge" class="brand-nav-link" title="回電子名片小知識分頁">
+        <a href="https://alex15ander.github.io/ecard/#buy" class="brand-nav-link" id="brand-nav-link" title="回電子名片買房分頁">
           <img src="../assets/logo.png" alt="" width="32" height="32" class="brand-logo-img" aria-hidden="true">
           <span>翔買鶴厝</span>
         </a>
         <div class="brand-nav-actions">
-          <a href="https://alex15ander.github.io/ecard/#knowledge" class="nav-back-pill">‹ 回小知識</a>
+          <a href="https://alex15ander.github.io/ecard/#buy" class="nav-back-pill" id="nav-back-pill">‹ 回買房</a>
           <button type="button" class="theme-toggle" id="themeToggle" aria-label="切換深色模式" title="切換深色">
             <span class="theme-icon theme-icon-moon" aria-hidden="true">🌙</span>
             <span class="theme-icon theme-icon-sun" aria-hidden="true">☀️</span>
@@ -866,6 +866,29 @@
 
     // Initial render
     render();
+  </script>
+  <script>
+
+      (function () {
+        var brand = document.getElementById("brand-nav-link");
+        var pill = document.getElementById("nav-back-pill");
+        if (!pill) return;
+        var from = "";
+        try { from = new URLSearchParams(window.location.search).get("from") || ""; } catch (e) {}
+        var map = {
+          sell: { href: "https://alex15ander.github.io/ecard/#sell", label: "‹ 回賣房", title: "回電子名片賣房分頁" },
+          rent: { href: "https://alex15ander.github.io/ecard/#rent", label: "‹ 回收租", title: "回電子名片收租分頁" },
+          tenant: { href: "https://alex15ander.github.io/ecard/#tenant", label: "‹ 回房客", title: "回電子名片房客分頁" },
+          invest: { href: "https://alex15ander.github.io/ecard/#investor", label: "‹ 回投資客", title: "回電子名片投資客分頁" },
+          investor: { href: "https://alex15ander.github.io/ecard/#investor", label: "‹ 回投資客", title: "回電子名片投資客分頁" },
+          knowledge: { href: "https://alex15ander.github.io/ecard/#knowledge", label: "‹ 回小知識", title: "回電子名片小知識分頁" }
+        };
+        var dest = map[from];
+        if (!dest) return;
+        pill.href = dest.href;
+        pill.textContent = dest.label;
+        if (brand) { brand.href = dest.href; brand.title = dest.title; }
+      })();
   </script>
   <script src="../assets/theme.js"></script>
   <script data-goatcounter="https://alex15ander-ecard.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
