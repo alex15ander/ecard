@@ -172,12 +172,13 @@
 
     .tabs {
       display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
+      grid-template-columns: repeat(5, minmax(0, 1fr));
       gap: 0;
       list-style: none;
       background-color: var(--color-track);
       padding: 2px;
       border-radius: 9px;
+      min-width: 0;
     }
 
     .tab {
@@ -186,7 +187,8 @@
       justify-content: center;
       width: 100%;
       min-height: 36px;
-      padding: 8px 2px;
+      padding: 8px 1px;
+      min-width: 0;
       border: 0;
       background: transparent;
       color: var(--color-ink);
@@ -204,6 +206,36 @@
       background-color: var(--color-surface);
       font-weight: 600;
       box-shadow: var(--shadow-seg);
+    }
+
+    .tabs-secondary {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+      margin-top: 10px;
+    }
+
+    .tab-secondary {
+      appearance: none;
+      border: 0;
+      background: transparent;
+      color: var(--color-secondary);
+      font-family: var(--font-body);
+      font-size: 13px;
+      font-weight: 500;
+      min-height: 32px;
+      padding: 4px 14px;
+      border-radius: 980px;
+      cursor: pointer;
+      text-align: center;
+      white-space: nowrap;
+    }
+
+    .tab-secondary.is-active {
+      background-color: var(--color-track);
+      color: var(--color-ink);
+      font-weight: 600;
     }
 
 
@@ -249,6 +281,19 @@
       clip: rect(0, 0, 0, 0);
       white-space: nowrap;
       border: 0;
+    }
+
+    .section-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--color-secondary);
+      margin: 0 0 12px;
+    }
+
+    .group + .section-label,
+    .empty + .section-label,
+    [id^="list-"] + .section-label {
+      margin-top: 28px;
     }
 
     html.js .pane { display: none; }
@@ -446,21 +491,162 @@
 
     <nav class="tabs-wrap" aria-label="主要分頁">
       <ul class="tabs" role="tablist">
-        <li><button type="button" class="tab is-active" data-tab="apps" id="tab-apps" role="tab" aria-selected="true" aria-controls="pane-apps">小應用</button></li>
-        <li><button type="button" class="tab" data-tab="shop" id="tab-shop" role="tab" aria-selected="false" aria-controls="pane-shop">小商店</button></li>
-        <li><button type="button" class="tab" data-tab="knowledge" id="tab-knowledge" role="tab" aria-selected="false" aria-controls="pane-knowledge">小知識</button></li>
-        <li><button type="button" class="tab" data-tab="contact" id="tab-contact" role="tab" aria-selected="false" aria-controls="pane-contact">聯絡我</button></li>
+        <li><button type="button" class="tab is-active" data-tab="buy" id="tab-buy" role="tab" aria-selected="true" aria-controls="pane-buy">買房</button></li>
+        <li><button type="button" class="tab" data-tab="sell" id="tab-sell" role="tab" aria-selected="false" aria-controls="pane-sell">賣房</button></li>
+        <li><button type="button" class="tab" data-tab="rent" id="tab-rent" role="tab" aria-selected="false" aria-controls="pane-rent">收租</button></li>
+        <li><button type="button" class="tab" data-tab="tenant" id="tab-tenant" role="tab" aria-selected="false" aria-controls="pane-tenant">租客</button></li>
+        <li><button type="button" class="tab" data-tab="investor" id="tab-investor" role="tab" aria-selected="false" aria-controls="pane-investor">投資客</button></li>
       </ul>
+      <div class="tabs-secondary" role="tablist" aria-label="其他分頁">
+        <button type="button" class="tab-secondary" data-tab="shop" id="tab-shop" role="tab" aria-selected="false" aria-controls="pane-shop">小商店</button>
+        <button type="button" class="tab-secondary" data-tab="contact" id="tab-contact" role="tab" aria-selected="false" aria-controls="pane-contact">聯絡我</button>
+      </div>
     </nav>
 
     <div class="tab-desc-wrap">
-      <p class="tab-desc" id="tabDesc">這些是我自己做的小程式，歡迎取用；想要其他功能，歡迎留言許願。</p>
+      <p class="tab-desc" id="tabDesc">買房相關的小工具與小知識</p>
     </div>
 
     <main class="main">
-      <section class="pane is-active" id="pane-apps" role="tabpanel" aria-labelledby="tab-apps">
-        <h2 class="pane-title">小應用</h2>
-        <div class="group" id="list-apps">
+      <section class="pane is-active" id="pane-buy" role="tabpanel" aria-labelledby="tab-buy">
+        <h2 class="pane-title">買房</h2>
+        <h3 class="section-label">小工具</h3>
+        <div class="group" id="list-buy-tools">
+          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/?d=南屯區" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-全台中實價登錄">
+            <div class="cell-body">
+              <div class="cell-title">全台中實價登錄</div>
+              <div class="cell-desc">趨勢查詢</div>
+            </div>
+            <span class="chevron" aria-hidden="true"></span>
+          </a>
+          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/population/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-全台／台中人口">
+            <div class="cell-body">
+              <div class="cell-title">全台／台中人口</div>
+              <div class="cell-desc">統計查詢</div>
+            </div>
+            <span class="chevron" aria-hidden="true"></span>
+          </a>
+          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/rental-calculator" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-套房租金投報率">
+            <div class="cell-body">
+              <div class="cell-title">套房租金投報率</div>
+              <div class="cell-desc">一鍵試算</div>
+            </div>
+            <span class="chevron" aria-hidden="true"></span>
+          </a>
+          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/finance-model" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-毛投報 &amp; 現金投報">
+            <div class="cell-body">
+              <div class="cell-title">毛投報 &amp; 現金投報</div>
+              <div class="cell-desc">相對關係圖表</div>
+            </div>
+            <span class="chevron" aria-hidden="true"></span>
+          </a>
+        </div>
+        <h3 class="section-label">小知識</h3>
+        <div class="group" id="list-buy-knowledge">
+          <a class="cell is-link" href="https://alex15ander.github.io/ecard/buy/" data-goatcounter-click="點擊-買房">
+            <div class="cell-body"><div class="cell-title">買房</div></div>
+            <span class="cell-meta">閱讀 ›</span>
+          </a>
+          <a class="cell is-link" href="https://alex15ander.github.io/ecard/timeline/" data-goatcounter-click="點擊-房市大事記">
+            <div class="cell-body"><div class="cell-title">房市大事記</div></div>
+            <span class="cell-meta">閱讀 ›</span>
+          </a>
+          <a class="cell is-link" href="https://alex15ander.github.io/ecard/investor/" data-goatcounter-click="點擊-投資客收租指南">
+            <div class="cell-body"><div class="cell-title">投資客收租指南</div></div>
+            <span class="cell-meta">閱讀 ›</span>
+          </a>
+        </div>
+      </section>
+      <section class="pane" id="pane-sell" role="tabpanel" aria-labelledby="tab-sell">
+        <h2 class="pane-title">賣房</h2>
+        <h3 class="section-label">小工具</h3>
+        <div class="group" id="list-sell-tools">
+          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/?d=南屯區" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-全台中實價登錄">
+            <div class="cell-body">
+              <div class="cell-title">全台中實價登錄</div>
+              <div class="cell-desc">趨勢查詢</div>
+            </div>
+            <span class="chevron" aria-hidden="true"></span>
+          </a>
+          <a class="cell is-link" href="https://alex15ander.github.io/sale-sheet/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-售資產生器">
+            <div class="cell-body">
+              <div class="cell-title">售資產生器</div>
+              <div class="cell-desc">貼上物件連結</div>
+            </div>
+            <span class="chevron" aria-hidden="true"></span>
+          </a>
+        </div>
+        <h3 class="section-label">小知識</h3>
+        <div class="group" id="list-sell-knowledge">
+          <a class="cell is-link" href="https://alex15ander.github.io/ecard/sell/" data-goatcounter-click="點擊-賣房">
+            <div class="cell-body"><div class="cell-title">賣房</div></div>
+            <span class="cell-meta">閱讀 ›</span>
+          </a>
+          <a class="cell is-link" href="https://alex15ander.github.io/ecard/timeline/" data-goatcounter-click="點擊-房市大事記">
+            <div class="cell-body"><div class="cell-title">房市大事記</div></div>
+            <span class="cell-meta">閱讀 ›</span>
+          </a>
+        </div>
+      </section>
+      <section class="pane" id="pane-rent" role="tabpanel" aria-labelledby="tab-rent">
+        <h2 class="pane-title">收租</h2>
+        <h3 class="section-label">小工具</h3>
+        <div class="group" id="list-rent-tools">
+          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/population/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-全台／台中人口">
+            <div class="cell-body">
+              <div class="cell-title">全台／台中人口</div>
+              <div class="cell-desc">統計查詢</div>
+            </div>
+            <span class="chevron" aria-hidden="true"></span>
+          </a>
+          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/rental-calculator" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-套房租金投報率">
+            <div class="cell-body">
+              <div class="cell-title">套房租金投報率</div>
+              <div class="cell-desc">一鍵試算</div>
+            </div>
+            <span class="chevron" aria-hidden="true"></span>
+          </a>
+          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/tax-calculator" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-房東稅費試算">
+            <div class="cell-body">
+              <div class="cell-title">房東稅費試算</div>
+              <div class="cell-desc">簡易版 &amp; 詳細版</div>
+            </div>
+            <span class="chevron" aria-hidden="true"></span>
+          </a>
+        </div>
+        <h3 class="section-label">小知識</h3>
+        <div class="group" id="list-rent-knowledge">
+          <a class="cell is-link" href="https://alex15ander.github.io/ecard/rent/" data-goatcounter-click="點擊-收租">
+            <div class="cell-body"><div class="cell-title">收租</div></div>
+            <span class="cell-meta">閱讀 ›</span>
+          </a>
+          <a class="cell is-link" href="https://alex15ander.github.io/ecard/timeline/" data-goatcounter-click="點擊-房市大事記">
+            <div class="cell-body"><div class="cell-title">房市大事記</div></div>
+            <span class="cell-meta">閱讀 ›</span>
+          </a>
+        </div>
+      </section>
+      <section class="pane" id="pane-tenant" role="tabpanel" aria-labelledby="tab-tenant">
+        <h2 class="pane-title">租客</h2>
+        <h3 class="section-label">小工具</h3>
+        <div id="list-tenant-tools">
+          <div class="empty">
+            <p class="empty-title">尚無專用小工具</p>
+            <p class="empty-desc">上架後會出現在這裡。</p>
+          </div>
+        </div>
+        <h3 class="section-label">小知識</h3>
+        <div class="group" id="list-tenant-knowledge">
+          <a class="cell is-link" href="https://alex15ander.github.io/ecard/tenant/" data-goatcounter-click="點擊-租客">
+            <div class="cell-body"><div class="cell-title">租客</div></div>
+            <span class="cell-meta">閱讀 ›</span>
+          </a>
+        </div>
+      </section>
+      <section class="pane" id="pane-investor" role="tabpanel" aria-labelledby="tab-investor">
+        <h2 class="pane-title">投資客</h2>
+        <h3 class="section-label">小工具</h3>
+        <div class="group" id="list-investor-tools">
           <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/?d=南屯區" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-全台中實價登錄">
             <div class="cell-body">
               <div class="cell-title">全台中實價登錄</div>
@@ -496,12 +682,20 @@
             </div>
             <span class="chevron" aria-hidden="true"></span>
           </a>
-          <a class="cell is-link" href="https://alex15ander.github.io/sale-sheet/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-售資產生器">
-            <div class="cell-body">
-              <div class="cell-title">售資產生器</div>
-              <div class="cell-desc">貼上物件連結</div>
-            </div>
-            <span class="chevron" aria-hidden="true"></span>
+        </div>
+        <h3 class="section-label">小知識</h3>
+        <div class="group" id="list-investor-knowledge">
+          <a class="cell is-link" href="https://alex15ander.github.io/ecard/rent/" data-goatcounter-click="點擊-收租">
+            <div class="cell-body"><div class="cell-title">收租</div></div>
+            <span class="cell-meta">閱讀 ›</span>
+          </a>
+          <a class="cell is-link" href="https://alex15ander.github.io/ecard/timeline/" data-goatcounter-click="點擊-房市大事記">
+            <div class="cell-body"><div class="cell-title">房市大事記</div></div>
+            <span class="cell-meta">閱讀 ›</span>
+          </a>
+          <a class="cell is-link" href="https://alex15ander.github.io/ecard/investor/" data-goatcounter-click="點擊-投資客收租指南">
+            <div class="cell-body"><div class="cell-title">投資客收租指南</div></div>
+            <span class="cell-meta">閱讀 ›</span>
           </a>
         </div>
       </section>
@@ -513,36 +707,6 @@
             <p class="empty-title">不動產相關書籍，即將上架</p>
             <p class="empty-desc">之後會在這裡放買賣房、收租相關的出版內容，上架後再通知你。</p>
           </div>
-        </div>
-      </section>
-
-      <section class="pane" id="pane-knowledge" role="tabpanel" aria-labelledby="tab-knowledge">
-        <h2 class="pane-title">小知識</h2>
-        <div class="group" id="list-knowledge">
-          <a class="cell is-link" href="https://alex15ander.github.io/ecard/buy/" data-goatcounter-click="點擊-買房">
-            <div class="cell-body"><div class="cell-title">買房</div></div>
-            <span class="cell-meta">閱讀 ›</span>
-          </a>
-          <a class="cell is-link" href="https://alex15ander.github.io/ecard/sell/" data-goatcounter-click="點擊-賣房">
-            <div class="cell-body"><div class="cell-title">賣房</div></div>
-            <span class="cell-meta">閱讀 ›</span>
-          </a>
-          <a class="cell is-link" href="https://alex15ander.github.io/ecard/rent/" data-goatcounter-click="點擊-收租">
-            <div class="cell-body"><div class="cell-title">收租</div></div>
-            <span class="cell-meta">閱讀 ›</span>
-          </a>
-          <a class="cell is-link" href="https://alex15ander.github.io/ecard/tenant/" data-goatcounter-click="點擊-租客">
-            <div class="cell-body"><div class="cell-title">租客</div></div>
-            <span class="cell-meta">閱讀 ›</span>
-          </a>
-          <a class="cell is-link" href="https://alex15ander.github.io/ecard/timeline/" data-goatcounter-click="點擊-房市大事記">
-            <div class="cell-body"><div class="cell-title">房市大事記</div></div>
-            <span class="cell-meta">閱讀 ›</span>
-          </a>
-          <a class="cell is-link" href="https://alex15ander.github.io/ecard/investor/" data-goatcounter-click="點擊-投資客收租指南">
-            <div class="cell-body"><div class="cell-title">投資客收租指南</div></div>
-            <span class="cell-meta">閱讀 ›</span>
-          </a>
         </div>
       </section>
 
@@ -605,31 +769,29 @@
         tagline: "幫第一次投資買房收租的台中人，在出價前算清楚投報和風險",
         photo: "",
         blurbs: {
-          apps: "這些是我自己做的小程式，歡迎取用；想要其他功能，歡迎留言許願。",
           shop: "不動產相關書籍準備中，上架後會放在這裡。",
-          knowledge: "買房、賣房、收租的實用知識，陸續整理中。",
           contact: "有買房、賣房或收租的問題，選一個你習慣的方式找我。"
         }
       },
       links: [
-        { tab: "小應用", sort: 10, name: "全台中實價登錄", url: "https://alex15ander.github.io/taichung-house/?d=南屯區", note: "趨勢查詢" },
-        { tab: "小應用", sort: 20, name: "全台／台中人口", url: "https://alex15ander.github.io/taichung-house/population/", note: "統計查詢" },
-        { tab: "小應用", sort: 30, name: "套房租金投報率", url: "https://alex15ander.github.io/taichung-house/rental-calculator", note: "一鍵試算" },
-        { tab: "小應用", sort: 40, name: "房東稅費試算", url: "https://alex15ander.github.io/taichung-house/tax-calculator", note: "簡易版 & 詳細版" },
-        { tab: "小應用", sort: 50, name: "毛投報 & 現金投報", url: "https://alex15ander.github.io/taichung-house/finance-model", note: "相對關係圖表" },
-        { tab: "小應用", sort: 60, name: "售資產生器", url: "https://alex15ander.github.io/sale-sheet/", note: "貼上物件連結" },
-        { tab: "小知識", sort: 10, name: "買房", url: "https://alex15ander.github.io/ecard/buy/", note: "閱讀 ›" },
-        { tab: "小知識", sort: 20, name: "賣房", url: "https://alex15ander.github.io/ecard/sell/", note: "閱讀 ›" },
-        { tab: "小知識", sort: 30, name: "收租", url: "https://alex15ander.github.io/ecard/rent/", note: "閱讀 ›" },
-        { tab: "小知識", sort: 40, name: "租客", url: "https://alex15ander.github.io/ecard/tenant/", note: "閱讀 ›" },
-        { tab: "小知識", sort: 50, name: "房市大事記", url: "https://alex15ander.github.io/ecard/timeline/", note: "閱讀 ›" },
-        { tab: "小知識", sort: 60, name: "投資客收租指南", url: "https://alex15ander.github.io/ecard/investor/", note: "閱讀 ›" },
-        { tab: "聯絡我", sort: 10, name: "LINE@", url: "https://line.me/R/ti/p/@825gowqf", note: "問「投報」" },
-        { tab: "聯絡我", sort: 20, name: "LINE", url: "https://line.me/ti/p/omdeW4oKS0", note: "屋主專區" },
-        { tab: "聯絡我", sort: 30, name: "Email", url: "mailto:alex15ander.tseng@gmail.com", note: "" },
-        { tab: "聯絡我", sort: 40, name: "Facebook", url: "https://www.facebook.com/profile.php?id=61556173517967", note: "" },
-        { tab: "聯絡我", sort: 50, name: "Instagram", url: "https://www.instagram.com/cengyixiang816", note: "" },
-        { tab: "聯絡我", sort: 60, name: "Threads", url: "https://www.threads.com/@cengyixiang816", note: "" }
+        { tab: "小應用", sort: 10, name: "全台中實價登錄", url: "https://alex15ander.github.io/taichung-house/?d=南屯區", note: "趨勢查詢", audiences: "買房,賣房,投資客" },
+        { tab: "小應用", sort: 20, name: "全台／台中人口", url: "https://alex15ander.github.io/taichung-house/population/", note: "統計查詢", audiences: "買房,收租,投資客" },
+        { tab: "小應用", sort: 30, name: "套房租金投報率", url: "https://alex15ander.github.io/taichung-house/rental-calculator", note: "一鍵試算", audiences: "買房,收租,投資客" },
+        { tab: "小應用", sort: 40, name: "房東稅費試算", url: "https://alex15ander.github.io/taichung-house/tax-calculator", note: "簡易版 & 詳細版", audiences: "收租,投資客" },
+        { tab: "小應用", sort: 50, name: "毛投報 & 現金投報", url: "https://alex15ander.github.io/taichung-house/finance-model", note: "相對關係圖表", audiences: "投資客,買房" },
+        { tab: "小應用", sort: 60, name: "售資產生器", url: "https://alex15ander.github.io/sale-sheet/", note: "貼上物件連結", audiences: "賣房" },
+        { tab: "小知識", sort: 10, name: "買房", url: "https://alex15ander.github.io/ecard/buy/", note: "閱讀 ›", audiences: "買房" },
+        { tab: "小知識", sort: 20, name: "賣房", url: "https://alex15ander.github.io/ecard/sell/", note: "閱讀 ›", audiences: "賣房" },
+        { tab: "小知識", sort: 30, name: "收租", url: "https://alex15ander.github.io/ecard/rent/", note: "閱讀 ›", audiences: "收租,投資客" },
+        { tab: "小知識", sort: 40, name: "租客", url: "https://alex15ander.github.io/ecard/tenant/", note: "閱讀 ›", audiences: "租客" },
+        { tab: "小知識", sort: 50, name: "房市大事記", url: "https://alex15ander.github.io/ecard/timeline/", note: "閱讀 ›", audiences: "買房,賣房,收租,投資客" },
+        { tab: "小知識", sort: 60, name: "投資客收租指南", url: "https://alex15ander.github.io/ecard/investor/", note: "閱讀 ›", audiences: "投資客,買房" },
+        { tab: "聯絡我", sort: 10, name: "LINE@", url: "https://line.me/R/ti/p/@825gowqf", note: "問「投報」", audiences: "" },
+        { tab: "聯絡我", sort: 20, name: "LINE", url: "https://line.me/ti/p/omdeW4oKS0", note: "屋主專區", audiences: "" },
+        { tab: "聯絡我", sort: 30, name: "Email", url: "mailto:alex15ander.tseng@gmail.com", note: "", audiences: "" },
+        { tab: "聯絡我", sort: 40, name: "Facebook", url: "https://www.facebook.com/profile.php?id=61556173517967", note: "", audiences: "" },
+        { tab: "聯絡我", sort: 50, name: "Instagram", url: "https://www.instagram.com/cengyixiang816", note: "", audiences: "" },
+        { tab: "聯絡我", sort: 60, name: "Threads", url: "https://www.threads.com/@cengyixiang816", note: "", audiences: "" }
       ]
     };
 
@@ -638,13 +800,32 @@
       var GID_PROFILE = "758855621";
       var GID_LINKS = "136731492";
       var DEFAULT_PHOTO = "assets/avatar.jpg";
-      var CACHE_VERSION = 1;
+      var CACHE_VERSION = 2;
       var CACHE_KEY = "ecard-sheet-cache-v" + CACHE_VERSION + ":" + SHEET_ID;
-      var TAB_MAP = { "小應用": "apps", "小商店": "shop", "小知識": "knowledge", "聯絡我": "contact" };
+      var TYPE_MAP = { "小應用": "tools", "小知識": "knowledge", "小商店": "shop", "聯絡我": "contact" };
+      var TAB_MAP = TYPE_MAP;
+      var AUDIENCE_IDS = ["buy", "sell", "rent", "tenant", "investor"];
+      var ALL_TABS = ["buy", "sell", "rent", "tenant", "investor", "shop", "contact"];
+      var AUDIENCE_MAP = { "買房": "buy", "賣房": "sell", "收租": "rent", "租客": "tenant", "投資客": "investor" };
+      var HASH_ALIASES = {
+        apps: "buy", knowledge: "buy",
+        buy: "buy", sell: "sell", rent: "rent", tenant: "tenant", investor: "investor",
+        shop: "shop", contact: "contact",
+        "買房": "buy", "賣房": "sell", "收租": "rent", "租客": "tenant", "投資客": "investor",
+        "小應用": "buy", "小知識": "buy", "小商店": "shop", "聯絡我": "contact"
+      };
+      var DEFAULT_TAB = "buy";
+      var TAB_BLURBS = {
+        buy: "買房相關的小工具與小知識",
+        sell: "賣房相關的小工具與小知識",
+        rent: "收租相關的小工具與小知識",
+        tenant: "租客相關的小工具與小知識",
+        investor: "投資客相關的小工具與小知識"
+      };
       var PLACEHOLDERS = {
         shop: { title: "不動產相關書籍，即將上架", desc: "之後會在這裡放買賣房、收租相關的出版內容，上架後再通知你。" },
         knowledge: { title: "文章準備中", desc: "之後會在這裡放買房、賣房、收租相關的知識內容。" },
-        apps: { title: "尚無小應用", desc: "上架後會出現在這裡。" },
+        tools: { title: "尚無專用小工具", desc: "上架後會出現在這裡。" },
         contact: { title: "尚無聯絡方式", desc: "上架後會出現在這裡。" }
       };
 
@@ -731,7 +912,30 @@
         };
       }
 
-      function parseLinksCsv(text) {
+      function parseAudienceList(raw) {
+        var parts = [];
+        if (Array.isArray(raw)) parts = raw;
+        else parts = textOf(raw).split(/[,，、]/);
+        var seen = {};
+        var out = [];
+        parts.forEach(function (part) {
+          var label = textOf(part);
+          var id = AUDIENCE_MAP[label] || (AUDIENCE_IDS.indexOf(label) !== -1 ? label : "");
+          if (id && !seen[id]) {
+            seen[id] = true;
+            out.push(id);
+          }
+        });
+        return out;
+      }
+
+      function resolveTab(hash) {
+        var raw = textOf(hash).replace(/^#/, "");
+        try { raw = decodeURIComponent(raw); } catch (e) {}
+        return HASH_ALIASES[raw] || "";
+      }
+
+            function parseLinksCsv(text) {
         var rows = parseCsv(text);
         if (!rows.length) throw new Error("empty links csv");
         var h = rows[0];
@@ -741,13 +945,14 @@
         var iUrl = colIndex(h, "網址");
         var iShow = colIndex(h, "顯示");
         var iNote = colIndex(h, "說明");
+        var iAud = colIndex(h, "客群");
         if (iTab < 0 || iName < 0) throw new Error("missing link columns");
         var out = [];
         for (var r = 1; r < rows.length; r++) {
           var row = rows[r];
           if (iShow >= 0 && !isShown(row[iShow])) continue;
           var tab = textOf(row[iTab]);
-          if (!TAB_MAP[tab]) continue;
+          if (!TYPE_MAP[tab]) continue;
           var name = textOf(row[iName]);
           if (!name) continue;
           var sort = iSort >= 0 ? Number(String(row[iSort]).trim()) : r;
@@ -757,7 +962,8 @@
             sort: sort,
             name: name,
             url: iUrl >= 0 ? safeUrl(row[iUrl]) : "",
-            note: iNote >= 0 ? textOf(row[iNote]) : ""
+            note: iNote >= 0 ? textOf(row[iNote]) : "",
+            audiences: iAud >= 0 ? parseAudienceList(row[iAud]) : []
           });
         }
         out.sort(function (a, b) { return a.sort - b.sort; });
@@ -770,13 +976,18 @@
       }
 
       var currentBlurbs = {};
-      var currentTabId = "apps";
+      var currentTabId = DEFAULT_TAB;
 
       function updateTabDesc(tabId) {
         if (tabId) currentTabId = tabId;
         var el = document.getElementById("tabDesc");
         if (!el) return;
-        var text = textOf((currentBlurbs || {})[currentTabId] || "");
+        var text = "";
+        if (currentTabId === "shop" || currentTabId === "contact") {
+          text = textOf((currentBlurbs || {})[currentTabId] || "");
+        } else {
+          text = textOf(TAB_BLURBS[currentTabId] || "");
+        }
         el.textContent = text;
         el.classList.toggle("is-empty", !text);
       }
@@ -904,76 +1115,97 @@
         updateTabDesc(currentTabId);
       }
 
-      function renderLists(links) {
-        var groups = { apps: [], shop: [], knowledge: [], contact: [] };
-        (links || []).forEach(function (item) {
-          var key = TAB_MAP[item.tab];
-          if (key) groups[key].push(item);
-        });
-        ["apps", "shop", "knowledge", "contact"].forEach(function (key) {
-          var host = document.getElementById("list-" + key);
-          if (!host) return;
-          host.textContent = "";
-          var items = groups[key];
-          if (!items.length) {
-            host.className = "";
-            host.appendChild(emptyState(key));
-            return;
+      function appendCell(host, item, kind) {
+        var url = item.url;
+        var el = document.createElement(url ? "a" : "div");
+        el.className = url ? "cell is-link" : "cell";
+        if (url) {
+          el.href = url;
+          if (item.name) {
+            el.setAttribute("data-goatcounter-click", "點擊-" + item.name);
           }
-          host.className = "group";
-          items.forEach(function (item) {
-            var url = item.url;
-            var el = document.createElement(url ? "a" : "div");
-            el.className = url ? "cell is-link" : "cell";
-            if (url) {
-              el.href = url;
-              if (item.name) {
-                el.setAttribute("data-goatcounter-click", "點擊-" + item.name);
-              }
-              if (url.indexOf("mailto:") !== 0 && key !== "knowledge") {
-                el.target = "_blank";
-                el.rel = "noopener noreferrer";
-              }
-            }
-            if (key === "contact") {
-              var icon = iconFor(url);
-              if (icon) {
-                var box = document.createElement("div");
-                box.className = "icon-box";
-                box.appendChild(icon);
-                el.appendChild(box);
-              }
-            }
-            var body = document.createElement("div");
-            body.className = "cell-body";
-            body.appendChild(splitTitle(item.name));
-            if (item.note && key !== "knowledge") {
-              var desc = document.createElement("div");
-              desc.className = "cell-desc";
-              desc.textContent = item.note;
-              body.appendChild(desc);
-            }
-            el.appendChild(body);
-            if (key === "knowledge") {
-              var meta = document.createElement("span");
-              meta.className = "cell-meta";
-              meta.textContent = item.note || (url ? "閱讀 ›" : "文章準備中");
-              el.appendChild(meta);
-            } else if (url) {
-              var chev = document.createElement("span");
-              chev.className = "chevron";
-              chev.setAttribute("aria-hidden", "true");
-              el.appendChild(chev);
-            }
-            host.appendChild(el);
-          });
+          if (url.indexOf("mailto:") !== 0 && kind !== "knowledge") {
+            el.target = "_blank";
+            el.rel = "noopener noreferrer";
+          }
+        }
+        if (kind === "contact") {
+          var icon = iconFor(url);
+          if (icon) {
+            var box = document.createElement("div");
+            box.className = "icon-box";
+            box.appendChild(icon);
+            el.appendChild(box);
+          }
+        }
+        var body = document.createElement("div");
+        body.className = "cell-body";
+        body.appendChild(splitTitle(item.name));
+        if (item.note && kind !== "knowledge") {
+          var desc = document.createElement("div");
+          desc.className = "cell-desc";
+          desc.textContent = item.note;
+          body.appendChild(desc);
+        }
+        el.appendChild(body);
+        if (kind === "knowledge") {
+          var meta = document.createElement("span");
+          meta.className = "cell-meta";
+          meta.textContent = item.note || (url ? "閱讀 ›" : "文章準備中");
+          el.appendChild(meta);
+        } else if (url) {
+          var chev = document.createElement("span");
+          chev.className = "chevron";
+          chev.setAttribute("aria-hidden", "true");
+          el.appendChild(chev);
+        }
+        host.appendChild(el);
+      }
+
+      function fillHost(hostId, items, kind) {
+        var host = document.getElementById(hostId);
+        if (!host) return;
+        host.textContent = "";
+        if (!items.length) {
+          host.className = "";
+          host.appendChild(emptyState(kind));
+          return;
+        }
+        host.className = "group";
+        items.forEach(function (item) {
+          appendCell(host, item, kind);
         });
+      }
+
+      function renderLists(links) {
+        var shop = [];
+        var contact = [];
+        var byAudience = {};
+        AUDIENCE_IDS.forEach(function (id) {
+          byAudience[id] = { tools: [], knowledge: [] };
+        });
+        (links || []).forEach(function (item) {
+          var kind = TYPE_MAP[item.tab];
+          if (kind === "shop") shop.push(item);
+          else if (kind === "contact") contact.push(item);
+          else if (kind === "tools" || kind === "knowledge") {
+            parseAudienceList(item.audiences).forEach(function (id) {
+              if (byAudience[id]) byAudience[id][kind].push(item);
+            });
+          }
+        });
+        AUDIENCE_IDS.forEach(function (id) {
+          fillHost("list-" + id + "-tools", byAudience[id].tools, "tools");
+          fillHost("list-" + id + "-knowledge", byAudience[id].knowledge, "knowledge");
+        });
+        fillHost("list-shop", shop, "shop");
+        fillHost("list-contact", contact, "contact");
         if (window.goatcounter && typeof window.goatcounter.bind_events === "function") {
           window.goatcounter.bind_events();
         }
       }
 
-      function normalizeData(data) {
+            function normalizeData(data) {
         var p = (data && data.profile) ? data.profile : {};
         var blurbs = p.blurbs || {};
         var links = ((data && data.links) ? data.links : []).map(function (item) {
@@ -984,10 +1216,11 @@
             sort: isFinite(sort) ? sort : 0,
             name: textOf(item.name),
             url: textOf(item.url),
-            note: textOf(item.note)
+            note: textOf(item.note),
+            audiences: parseAudienceList(item.audiences)
           };
         }).filter(function (item) {
-          return item.name && TAB_MAP[item.tab];
+          return item.name && TYPE_MAP[item.tab];
         });
         links.sort(function (a, b) {
           if (a.sort !== b.sort) return a.sort - b.sort;
@@ -1002,9 +1235,7 @@
             tagline: textOf(p.tagline),
             photo: textOf(p.photo),
             blurbs: {
-              apps: textOf(blurbs.apps),
               shop: textOf(blurbs.shop),
-              knowledge: textOf(blurbs.knowledge),
               contact: textOf(blurbs.contact)
             }
           },
@@ -1066,6 +1297,7 @@
       }
 
       function applyData(data, source) {
+        data = normalizeData(data);
         renderProfile(data.profile || {});
         renderLists(data.links || []);
         document.documentElement.dataset.source = source;
@@ -1089,13 +1321,14 @@
         return { profile: parseProfileCsv(pair[0]), links: parseLinksCsv(pair[1]) };
       }
 
-      var validTabs = ["apps", "shop", "knowledge", "contact"];
       function switchTab(id, updateHash) {
-        if (validTabs.indexOf(id) === -1) id = "apps";
-        document.querySelectorAll(".tab").forEach(function (btn) {
+        if (ALL_TABS.indexOf(id) === -1) id = DEFAULT_TAB;
+        document.querySelectorAll("[data-tab]").forEach(function (btn) {
           var on = btn.getAttribute("data-tab") === id;
           btn.classList.toggle("is-active", on);
-          btn.setAttribute("aria-selected", on ? "true" : "false");
+          if (btn.getAttribute("role") === "tab") {
+            btn.setAttribute("aria-selected", on ? "true" : "false");
+          }
         });
         document.querySelectorAll(".pane").forEach(function (pane) {
           pane.classList.toggle("is-active", pane.id === "pane-" + id);
@@ -1107,17 +1340,26 @@
         }
       }
 
-      document.querySelectorAll(".tab").forEach(function (btn) {
+      document.querySelectorAll(".tabs-wrap [data-tab]").forEach(function (btn) {
         btn.addEventListener("click", function () {
           switchTab(btn.getAttribute("data-tab"), true);
         });
       });
       window.addEventListener("hashchange", function () {
-        var hash = window.location.hash.replace("#", "").trim();
-        if (validTabs.indexOf(hash) !== -1) switchTab(hash, false);
+        var id = resolveTab(window.location.hash);
+        if (id) switchTab(id, false);
       });
-      var initial = window.location.hash.replace("#", "").trim();
-      switchTab(validTabs.indexOf(initial) !== -1 ? initial : "apps", false);
+      var initial = resolveTab(window.location.hash);
+      switchTab(initial || DEFAULT_TAB, false);
+      if (window.location.hash) {
+        var canon = initial || DEFAULT_TAB;
+        var raw = window.location.hash.replace(/^#/, "");
+        try { raw = decodeURIComponent(raw); } catch (e) {}
+        if (raw !== canon) {
+          try { history.replaceState(null, "", "#" + canon); }
+          catch (e) {}
+        }
+      }
 
       var applied = readCache() || window.ECARD_FALLBACK;
       applyData(applied, applied === window.ECARD_FALLBACK ? "fallback" : "cache");
