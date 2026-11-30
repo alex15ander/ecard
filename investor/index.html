@@ -1,0 +1,732 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+  <title>投資客收租指南｜翔買鶴厝</title>
+  <meta name="description" content="從買之前到出租後，給想在台中買套房收租的人：選區與客群、紙本投報的限制、套房格局與合法隔間、坪效算法，以及室內裝修何時要申請許可。">
+  <meta name="theme-color" content="#F5F5F7">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="投資客收租指南｜翔買鶴厝">
+  <meta property="og:description" content="從買之前到出租後，給想在台中買套房收租的人：選區與客群、紙本投報的限制、套房格局與合法隔間、坪效算法，以及室內裝修何時要申請許可。">
+  <meta property="og:url" content="https://alex15ander.github.io/ecard/investor/">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
+
+  <style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+    html {
+      scroll-behavior: smooth;
+      background-color: #F5F5F7;
+    }
+    body {
+      background-color: #F5F5F7;
+      color: #0F2042;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "PingFang TC", "Noto Sans TC", "Helvetica Neue", sans-serif;
+      line-height: 1.5;
+      font-size: 17px;
+      min-height: 100vh;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    :focus-visible {
+      outline: 2px solid #0F2042;
+      outline-offset: 2px;
+    }
+    .page-container {
+      width: 100%;
+      max-width: 720px;
+      padding: 20px 20px 72px;
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+    }
+    .page-main-content {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      width: 100%;
+    }
+    .site-header {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding-top: 8px;
+    }
+    .brand-nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 44px;
+    }
+    .brand-nav-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: #0F2042;
+      font-weight: 600;
+      font-size: 17px;
+      min-height: 44px;
+    }
+    .brand-logo-img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      object-fit: contain;
+      background: #FFFFFF;
+      display: block;
+    }
+    .nav-back-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #0F2042;
+      background-color: #E8E8ED;
+      padding: 8px 14px;
+      border-radius: 980px;
+      text-decoration: none;
+      min-height: 36px;
+    }
+    .nav-back-pill:hover {
+      background-color: #DEDEE3;
+    }
+    .header-hero {
+      text-align: left;
+      padding: 8px 0 4px;
+    }
+    .page-title {
+      font-size: 34px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: #0F2042;
+      line-height: 1.15;
+      margin-bottom: 8px;
+    }
+    .page-subtitle {
+      font-size: 17px;
+      color: #6E6E73;
+      line-height: 1.4;
+    }
+    .index-card {
+      background-color: #FFFFFF;
+      border-radius: 18px;
+      padding: 8px 0 10px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06);
+    }
+    .index-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: #6E6E73;
+      letter-spacing: 0;
+      text-transform: none;
+      margin: 0;
+      padding: 12px 20px 6px;
+    }
+    .index-list {
+      display: block;
+      list-style: none;
+    }
+    .index-list li + li .index-link {
+      border-top: 1px solid rgba(60, 60, 67, 0.12);
+    }
+    .index-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 48px;
+      margin: 0 20px;
+      padding: 12px 0;
+      background: transparent;
+      border: none;
+      border-radius: 0;
+      text-decoration: none;
+      color: #0F2042;
+      font-size: 17px;
+      font-weight: 400;
+    }
+    .index-link:hover {
+      color: #1E3A6E;
+    }
+    .index-arrow {
+      color: #C7C7CC;
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 1;
+    }
+    .instructions-box {
+      background-color: #FFFFFF;
+      border: none;
+      border-radius: 18px;
+      padding: 20px 22px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06);
+    }
+    .instructions-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: #0F2042;
+      margin-bottom: 10px;
+    }
+    .instructions-list {
+      list-style: disc;
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      color: #6E6E73;
+      font-size: 15px;
+      line-height: 1.55;
+    }
+    .theme-section {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      scroll-margin-top: 16px;
+    }
+    .section-header {
+      padding: 4px 4px 0;
+    }
+    .section-title {
+      font-size: 24px;
+      font-weight: 700;
+      color: #0F2042;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+    .cards-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .card-unit {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .dark-card {
+      background-color: #FFFFFF;
+      border: none;
+      border-radius: 18px;
+      padding: 24px 22px 20px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06);
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+    .dark-card::before {
+      content: none;
+    }
+    .card-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .card-num-badge {
+      display: inline-block;
+      background-color: #F5F5F7;
+      color: #6E6E73;
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      padding: 4px 9px;
+      border-radius: 8px;
+    }
+    .card-brand-tag {
+      font-size: 13px;
+      font-weight: 600;
+      color: #6E6E73;
+      letter-spacing: 0;
+    }
+    .card-heading {
+      font-size: 22px;
+      font-weight: 700;
+      color: #0F2042;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+    }
+    .card-body-lines {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+    .card-line {
+      font-size: 17px;
+      line-height: 1.55;
+      color: #0F2042;
+    }
+    .card-footnote-box {
+      border-top: 1px solid rgba(60, 60, 67, 0.12);
+      padding-top: 12px;
+    }
+    .card-footnote-text {
+      font-size: 13px;
+      line-height: 1.5;
+      color: #6E6E73;
+      word-break: break-word;
+    }
+    .card-supplement {
+      border: none;
+      border-radius: 18px;
+      background-color: #FFFFFF;
+      overflow: hidden;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06);
+    }
+    .supplement-summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 44px;
+      padding: 12px 18px;
+      font-size: 15px;
+      font-weight: 500;
+      color: #6E6E73;
+      cursor: pointer;
+      user-select: none;
+      background-color: #FFFFFF;
+    }
+    .supplement-summary:hover {
+      color: #0F2042;
+    }
+    .supplement-summary:focus-visible {
+      outline: 2px solid #0F2042;
+      outline-offset: -2px;
+    }
+    .supplement-summary::after {
+      content: "›";
+      font-size: 20px;
+      color: #C7C7CC;
+      transform: rotate(90deg);
+      transition: transform 0.2s ease;
+    }
+    .card-supplement[open] .supplement-summary::after {
+      transform: rotate(270deg);
+    }
+    .card-supplement[open] .supplement-summary {
+      border-bottom: 1px solid rgba(60, 60, 67, 0.12);
+    }
+    .supplement-content {
+      padding: 14px 18px 18px;
+      font-size: 15px;
+      line-height: 1.6;
+      color: #6E6E73;
+      background-color: #FFFFFF;
+    }
+    .back-to-index-wrap {
+      display: flex;
+      justify-content: center;
+      padding: 4px 0 8px;
+    }
+    .back-to-index-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 22px;
+      background-color: #E8E8ED;
+      border: none;
+      border-radius: 980px;
+      color: #0F2042;
+      font-size: 15px;
+      font-weight: 500;
+      text-decoration: none;
+      box-shadow: none;
+    }
+    .back-to-index-btn:hover {
+      background-color: #DEDEE3;
+    }
+    .verification-footer {
+      background-color: #FFFFFF;
+      border: none;
+      border-radius: 18px;
+      padding: 24px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06);
+    }
+    .footer-block-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: #0F2042;
+      margin-bottom: 12px;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+    }
+    .footer-ordered-list {
+      padding-left: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 14px;
+      line-height: 1.55;
+      color: #6E6E73;
+    }
+    .footer-ordered-list a {
+      color: #0F2042;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      word-break: break-all;
+    }
+    .footer-ordered-list a:hover {
+      color: #1E3A6E;
+    }
+    .site-sign-off {
+      text-align: center;
+      padding-top: 4px;
+      font-size: 15px;
+      font-weight: 600;
+      color: #0F2042;
+      letter-spacing: 0;
+    }
+    @media (max-width: 399px) {
+      .page-title { font-size: 30px; }
+      .card-heading { font-size: 20px; }
+      body { font-size: 16px; }
+      .card-line { font-size: 16px; }
+    }
+  </style>
+
+  <style>
+    /* CSS 二：投資客收租指南專用（只新增，不改 CSS 一的顏色、圓角、字體或 .page-container 的 max-width: 720px） */
+    .ig-chip-row {
+      display: flex; flex-wrap: wrap; gap: 8px;
+    }
+    .ig-chip {
+      appearance: none; border: none; cursor: pointer; font: inherit;
+      font-size: 15px; font-weight: 500; color: #0F2042; background: #E8E8ED;
+      border-radius: 980px; padding: 0 14px; min-height: 36px;
+      text-decoration: none; display: inline-flex; align-items: center;
+    }
+    .ig-chip:hover { background: #DEDEE3; }
+    .ig-section { scroll-margin-top: 16px; }
+    .ig-prose, .ig-prose p, .ig-prose li {
+      font-size: 17px; line-height: 1.6; color: #0F2042;
+    }
+    .ig-prose p + p, .ig-prose ul { margin-top: 12px; }
+    .ig-prose ul { padding-left: 1.3em; }
+    .ig-prose h3 {
+      font-size: 19px; font-weight: 700; color: #0F2042;
+      margin: 20px 0 10px; letter-spacing: -0.01em;
+    }
+    .ig-source {
+      border-top: 1px solid rgba(60,60,67,0.12);
+      padding-top: 10px; margin-top: 16px;
+      font-size: 13px; line-height: 1.5; color: #6E6E73;
+      overflow-wrap: anywhere; word-break: break-word;
+    }
+    .ig-source a { color: #0F2042; text-decoration: underline; text-underline-offset: 2px; }
+    .ig-tbl-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: thin; margin: 16px 0; }
+    .ig-tbl-wrap table {
+      width: 100%; border-collapse: collapse; background: #FFFFFF;
+      font-size: 15px; color: #0F2042;
+    }
+    .ig-tbl-wrap th, .ig-tbl-wrap td {
+      padding: 10px 12px; text-align: right;
+      border-bottom: 1px solid rgba(60,60,67,0.12);
+      white-space: nowrap;
+    }
+    .ig-tbl-wrap th:first-child, .ig-tbl-wrap td:first-child { text-align: left; }
+    .ig-tbl-wrap thead th { font-weight: 600; color: #6E6E73; background: #F5F5F7; }
+    .ig-tool-list { list-style: none; padding: 0; }
+    .ig-tool-list li + li { border-top: 1px solid rgba(60,60,67,0.12); }
+    .ig-tool-list a {
+      display: flex; align-items: center; justify-content: space-between;
+      gap: 12px; min-height: 52px; padding: 12px 0;
+      color: #0F2042; text-decoration: none; font-weight: 600;
+    }
+    .ig-tool-list a:hover { color: #1E3A6E; }
+    .ig-example-label {
+      display: inline-block; font-size: 13px; font-weight: 600;
+      color: #0F2042; background: #E8ECF4; border-radius: 8px;
+      padding: 3px 8px; margin-bottom: 8px;
+    }
+    @media (max-width: 640px) {
+      .ig-tbl-wrap th, .ig-tbl-wrap td { padding: 10px 8px; }
+      th:first-child, td:first-child {
+        position: sticky; left: 0; z-index: 2; background: #FFFFFF;
+        box-shadow: 4px 0 8px rgba(15,32,66,.08);
+      }
+      thead th:first-child { background: #F5F5F7; z-index: 3; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page-container">
+
+    <!-- 頁首與導覽 -->
+    <header class="site-header">
+      <nav class="brand-nav-bar" aria-label="導覽">
+        <a href="https://alex15ander.github.io/ecard/#knowledge" class="brand-nav-link" title="回電子名片小知識分頁">
+          <img src="../assets/logo.png" alt="" width="32" height="32" class="brand-logo-img" aria-hidden="true">
+          <span>翔買鶴厝</span>
+        </a>
+        <a href="https://alex15ander.github.io/ecard/#knowledge" class="nav-back-pill">‹ 回小知識</a>
+      </nav>
+      <div class="header-hero">
+        <h1 class="page-title">投資客收租指南</h1>
+        <p class="page-subtitle">從買之前到出租後，給想在台中買套房收租的人。</p>
+      </div>
+    </header>
+
+    <main class="page-main-content">
+
+      <!-- 閱讀與使用說明 -->
+      <section class="instructions-box" aria-labelledby="instructions-heading">
+        <h2 class="instructions-title" id="instructions-heading">閱讀與使用說明</h2>
+        <ul class="instructions-list">
+          <li>本頁談的是「買套房來收租」要先弄清楚的事；租約怎麼簽、租金怎麼報稅、公益出租人或包租代管怎麼選，請看小知識裡的「收租」頁。</li>
+          <li>法令只寫已查證的一般原則。個案能不能隔、要不要申請許可或變更使用，請洽專業人士，或向臺中市政府都市發展局、消防局確認。</li>
+          <li>頁中標示「範例」的數字，只是為了示範怎麼算，不是某一個行政區的行情，也不是真實成交案例。</li>
+          <li>文末可連到「套房租金投報率」「毛投報 &amp; 現金投報」「房東稅費試算」，用你自己的總價、租金與稅務條件去試算。</li>
+        </ul>
+      </section>
+
+      <!-- 最上方錨點 chips -->
+      <nav class="instructions-box" id="index" aria-label="知識索引">
+        <div class="ig-chip-row">
+          <a href="#buy" class="ig-chip">買房收租需知</a>
+          <a href="#layout" class="ig-chip">套房格局設計</a>
+          <a href="#pingxiao" class="ig-chip">坪效算法</a>
+          <a href="#renovation" class="ig-chip">室內裝修</a>
+          <a href="#tools" class="ig-chip">相關小應用</a>
+        </div>
+      </nav>
+
+      <!-- 主題一、買房收租需知 -->
+      <section class="theme-section ig-section" id="buy" aria-labelledby="sec-buy-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-buy-title">一、買房收租需知</h2>
+        </header>
+        <div class="dark-card">
+          <div class="ig-prose">
+            <p>先想清楚要租給誰，再決定看哪一區。學生、上班族或家庭客，通勤與生活圈不一樣；沒有「一定賺」的行政區。可以用電子名片裡的「全台／台中人口」看人口結構，用「全台中實價登錄」核對附近實際成交，不要只憑廣告或口耳相傳。</p>
+            <p>紙本投報（常見算法是把一年租金除以總價）只能當起點，不能當結論。它通常沒有扣掉空租、管理費、修繕、房屋稅與地價稅、所得稅，也還沒算貸款利息與本金。看起來很高的數字，扣完以後現金流可能所剩不多，甚至不夠繳貸。要用自己的數字試算，請到文末的投報與稅費小應用；本頁不提供任何區域租金或成交價。</p>
+            <p>看屋時，除了新舊與開價，也要核對權狀、使用執照與現況是否相符。格局是不是後來才隔出來的、逃生動線與消防設備有沒有被擋到，會影響能不能合法使用，細節見下一節。買之前就可以先想出租後要走哪一種房東身分、稅怎麼算，細節請看「收租」頁。</p>
+            <p>個案能否購買、貸款或出租，請洽專業人士，不要只憑這頁的一般說明做決定。</p>
+          </div>
+          <div class="ig-source">
+            資料來源：本節為選屋與投報觀念整理，未引用法定數字。租金報稅與房東身分請見「收租」頁及其所列官方來源。｜查證日期：2026/11/30
+          </div>
+        </div>
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+
+      <!-- 主題二、套房格局設計 -->
+      <section class="theme-section ig-section" id="layout" aria-labelledby="sec-layout-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-layout-title">二、套房格局設計</h2>
+        </header>
+        <div class="dark-card">
+          <div class="ig-prose">
+            <p>市場上常聽到「棟套、透套、隔套」，這三個詞是俗稱，不是法令上的分類：</p>
+            <ul>
+              <li>棟套：通常指公寓或大樓裡，一戶作為套房使用的產品，有的在設計時就是套房。</li>
+              <li>透套：通常指透天厝被改成多間套房出租。</li>
+              <li>隔套：通常指在原有空間裡再隔出多間可獨立使用的房間或套房。</li>
+            </ul>
+            <p>三種都可能合法，也都可能有問題，關鍵不在名稱，而在現況是否符合使用執照、有沒有擅自變更使用或隔間，以及消防與逃生是否合格。</p>
+            <p>建築物應依核定的使用類組使用。變更使用類組，或對主要構造、防火區劃、防火避難設施、消防設備、停車空間等作出與原核定使用不合的變更，應申請變更使用執照；一定規模以下的使用變更，是否免辦，由直轄市、縣（市）主管建築機關定之。在台中，個案請向臺中市政府都市發展局確認。</p>
+            <p>隔間常會碰到這些法令點：</p>
+            <ul>
+              <li>建管：現況隔間若與使用執照平面不符，或把一戶改成多戶使用，可能涉及變更使用或室內裝修（尤其是變更分間牆、增設廁所或浴室）。是否應申請，請依個案向都發局或專業人士確認。</li>
+              <li>消防：不屬於應設置火警自動警報設備的住宅場所，管理權人應設置並維護住宅用火災警報器。安裝位置包括寢室、廚房；有寢室的樓層還要在樓梯設置（該樓層為避難層者，不在此限）。寢室、樓梯及走廊用離子式或光電式，廚房用定溫式。若該場所依法應設置火警自動警報設備，即以該設備為準。室內裝修也不得妨害或破壞防火避難設施、消防設備、防火區劃及主要構造。</li>
+              <li>公寓大廈：共用部分應依設置目的及通常使用方法使用。不能把走廊、逃生動線、防火避難或法定共用部分改成房間或堆放雜物；涉及共用部分構造或使用目的變更，應依公寓大廈管理條例辦理。</li>
+            </ul>
+            <p>不要假設「大家都這樣隔就一定可以」。現況能不能出租、要不要改回來，請洽專業人士，並向臺中市政府都市發展局、消防局確認。</p>
+          </div>
+          <div class="ig-source">
+            資料來源：<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109" target="_blank" rel="noopener noreferrer">建築法第 73 條</a>；<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109" target="_blank" rel="noopener noreferrer">建築法第 77 條之 2</a>；<a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120001&amp;flno=6" target="_blank" rel="noopener noreferrer">消防法第 6 條第 5 項</a>；<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120046" target="_blank" rel="noopener noreferrer">住宅用火災警報器設置辦法第 3、5 條</a>；<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118" target="_blank" rel="noopener noreferrer">公寓大廈管理條例第 8、9 條</a>；<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0070148" target="_blank" rel="noopener noreferrer">建築物室內裝修管理辦法第 3、26、28 條</a>。｜查證日期：2026/11/30
+          </div>
+        </div>
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+
+      <!-- 主題三、坪效算法 -->
+      <section class="theme-section ig-section" id="pingxiao" aria-labelledby="sec-pingxiao-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-pingxiao-title">三、坪效算法</h2>
+        </header>
+        <div class="dark-card">
+          <div class="ig-prose">
+            <p>「坪效」不是法令名詞，而是市場上用來比較「實際走進去能用的室內面積」和「權狀登記面積」的說法。權狀上的建物面積，通常不只是你看到的房間，還可能包括主建物、已登記的附屬建物（例如陽台等），以及分攤的共有部分。依土地登記規則，區分所有建物的共有部分，其建號、總面積與權利範圍會記在各專有部分的所有權狀上，不另發狀。所以權狀坪數，不一定等於室內看起來的坪數。</p>
+            <p>比較時，面積請以登記謄本上的平方公尺為準，不要只看廣告寫的「使用坪」或「權狀坪」。</p>
+            <p>市場上常見的算法是：<br>坪效 ＝ 實際可使用的室內面積 ÷ 權狀登記的建物面積</p>
+            <h3>範例（只示範怎麼算，不是某區行情，也不是成交實例）</h3>
+            <p>假設一間套房的權狀登記建物面積是 10 坪，其中主建物 7 坪、附屬建物 0.5 坪、分攤共有部分 2.5 坪；你實際量到的室內可使用面積約 7 坪。</p>
+            <div class="ig-tbl-wrap">
+              <table>
+                <thead>
+                  <tr>
+                    <th scope="col">項目</th>
+                    <th scope="col">面積（坪）</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>主建物</td>
+                    <td>7</td>
+                  </tr>
+                  <tr>
+                    <td>附屬建物</td>
+                    <td>0.5</td>
+                  </tr>
+                  <tr>
+                    <td>分攤共有部分</td>
+                    <td>2.5</td>
+                  </tr>
+                  <tr>
+                    <td>權狀登記建物面積（合計）</td>
+                    <td>10</td>
+                  </tr>
+                  <tr>
+                    <td>實際可使用室內面積</td>
+                    <td>7</td>
+                  </tr>
+                  <tr>
+                    <td>坪效（7 ÷ 10）</td>
+                    <td>70%</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p>同一個 10 坪權狀，室內能用的面積不同，使用起來的感覺就會差很多。坪效高或低，都不等於投報一定好，還是要把空租、稅費與貸款一起看。個案如何認列面積、現況能否與登記相符，請洽專業人士或地政事務所。</p>
+          </div>
+          <div class="ig-source">
+            資料來源：<a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060003&amp;flno=81" target="_blank" rel="noopener noreferrer">土地登記規則第 81 條</a>（共有部分之登記方式）。坪效為市場慣用算法，不是法定公式；範例數字僅供練習。｜查證日期：2026/11/30
+          </div>
+        </div>
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+
+      <!-- 主題四、室內裝修 -->
+      <section class="theme-section ig-section" id="renovation" aria-labelledby="sec-renovation-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-renovation-title">四、室內裝修</h2>
+        </header>
+        <div class="dark-card">
+          <div class="ig-prose">
+            <p>先分清什麼叫「室內裝修」。依建築物室內裝修管理辦法，壁紙、壁布、窗簾、家具、活動隔屏、地氈等黏貼與擺設，不算室內裝修。下列才算：</p>
+            <ol style="padding-left: 1.3em; margin-top: 12px; display: flex; flex-direction: column; gap: 4px;">
+              <li>固著於建築物構造體的天花板裝修</li>
+              <li>內部牆面裝修</li>
+              <li>高度超過地板面 1.2 公尺的固定隔屏，或兼作櫥櫃使用的隔屏裝修</li>
+              <li>分間牆變更</li>
+            </ol>
+            <p>什麼情況要先申請審查許可，才能施工？</p>
+            <ul>
+              <li>供公眾使用建築物的室內裝修，應申請審查許可。建築法所稱供公眾使用之建築物，指供公眾工作、營業、居住、遊覽、娛樂及其他供公眾使用之建築物。個案是否屬供公眾使用，請向臺中市政府都市發展局確認。</li>
+              <li>非供公眾使用建築物，經內政部認有必要時，亦應申請。內政部 96 年 2 月 26 日台內營字第 0960800834 號令指定：非供公眾使用之集合住宅及辦公廳，除地面層至最上層均屬同一權利主體所有者外，任一戶有下列情形之一，應申請室內裝修審查許可：（一）增設廁所或浴室；（二）增設 2 間以上之居室造成分間牆之變更。此原則經內政部 113 年 7 月 30 日內授國建管字第 11308085031 號函再為說明。</li>
+              <li>室內裝修應由經內政部登記許可的室內裝修從業者辦理（開業建築師、營造業或室內裝修業，依其業務範圍）。</li>
+              <li>申請時，起造人、所有權人或使用人應向直轄市、縣（市）主管建築機關或審查機構申請審核圖說，審核合格並領得許可文件後，始得施工。在臺中，一般案件多向審查機構（經核備的建築師公會）提出；符合建築物室內裝修管理辦法第 33 條的簡易程序者，得先申報施工，完工後再申請審查許可並發給合格證明。施工期限等作業細節，依臺中市相關規範辦理。</li>
+              <li>裝修不得妨害或破壞防火避難設施、消防設備、防火區劃及主要構造；圖說若涉及消防安全設備變更，應依消防法規，於施工前取得當地消防主管機關審核合格文件。</li>
+              <li>未經許可擅自裝修，或未由合法室內裝修從業者設計、施工，主管機關得依建築法處建築物所有權人、使用人或室內裝修從業者罰鍰，並限期改善或補辦。</li>
+            </ul>
+            <p>預算怎麼抓、錢該花在哪：本頁不寫每坪行情。比較值得先排進去的，是合法從業者、應申請的許可與圖說、符合規定的裝修材料，以及不會擋住逃生或破壞防火、消防設備的施工。表面裝潢可以後補；把錢只花在看起來新、卻沒處理隔間與消防，風險會留在出租之後。具體報價與工法，請洽合法室內裝修從業者或專業人士，並向臺中市政府都市發展局確認本案要走一般或簡易程序。</p>
+          </div>
+          <div class="ig-source">
+            資料來源：<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109" target="_blank" rel="noopener noreferrer">建築法第 5 條、第 77 條之 2、第 95 條之 1</a>；<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0070148" target="_blank" rel="noopener noreferrer">建築物室內裝修管理辦法第 2、3、4、22、28、33 條</a>；內政部 96 年 2 月 26 日台內營字第 0960800834 號令；內政部 113 年 7 月 30 日內授國建管字第 11308085031 號函；<a href="https://law.taichung.gov.tw/LawContent.aspx?id=GL000177" target="_blank" rel="noopener noreferrer">臺中市建築物室內裝修審查機構作業事項規範</a>。｜查證日期：2026/11/30
+          </div>
+        </div>
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+
+      <!-- 主題五、相關小應用 -->
+      <section class="theme-section ig-section" id="tools" aria-labelledby="sec-tools-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-tools-title">五、相關小應用</h2>
+        </header>
+        <div class="dark-card">
+          <div class="ig-prose">
+            <p>算投報與稅費時，請填你自己的總價、租金與條件，不要套用別人的紙本數字。</p>
+            <ul class="ig-tool-list" style="margin-top: 14px;">
+              <li>
+                <a href="https://alex15ander.github.io/taichung-house/rental-calculator" target="_blank" rel="noopener noreferrer">
+                  <span>套房租金投報率</span>
+                  <span class="index-arrow" aria-hidden="true">›</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://alex15ander.github.io/taichung-house/finance-model" target="_blank" rel="noopener noreferrer">
+                  <span>毛投報 &amp; 現金投報</span>
+                  <span class="index-arrow" aria-hidden="true">›</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://alex15ander.github.io/taichung-house/tax-calculator" target="_blank" rel="noopener noreferrer">
+                  <span>房東稅費試算</span>
+                  <span class="index-arrow" aria-hidden="true">›</span>
+                </a>
+              </li>
+              <li>
+                <a href="https://alex15ander.github.io/ecard/rent/">
+                  <span>出租契約、稅務與房東身分的說明，請看「收租」</span>
+                  <span class="index-arrow" aria-hidden="true">›</span>
+                </a>
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 頁尾 -->
+    <footer class="verification-footer" aria-label="資料來源與查證說明">
+      <div>
+        <h2 class="footer-block-title">關於這份指南</h2>
+        <div class="ig-prose" style="font-size: 14px; line-height: 1.55; color: #6E6E73;">
+          <p>查證日期：2026/11/30。來源以政府機關公開資料為主。</p>
+          <p>本頁僅整理一般原則，不構成投資或法律建議；個案情形請洽專業人士或主管機關。</p>
+        </div>
+      </div>
+
+      <div>
+        <h2 class="footer-block-title">資料來源一覽（查證日期：2026/11/30）</h2>
+        <ol class="footer-ordered-list">
+          <li>建築法第 5 條、第 73 條、第 77 條之 2、第 95 條之 1：<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109</a></li>
+          <li>建築物室內裝修管理辦法第 2、3、4、22、26、28、33 條：<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0070148" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0070148</a></li>
+          <li>內政部 96 年 2 月 26 日台內營字第 0960800834 號令（經內政部 113 年 7 月 30 日內授國建管字第 11308085031 號函再為說明）</li>
+          <li>消防法第 6 條第 5 項：<a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120001&amp;flno=6" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120001&amp;flno=6</a></li>
+          <li>住宅用火災警報器設置辦法第 3、5 條：<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120046" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120046</a></li>
+          <li>公寓大廈管理條例第 8、9 條：<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070118</a></li>
+          <li>土地登記規則第 81 條：<a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060003&amp;flno=81" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0060003&amp;flno=81</a></li>
+          <li>臺中市建築物室內裝修審查機構作業事項規範：<a href="https://law.taichung.gov.tw/LawContent.aspx?id=GL000177" target="_blank" rel="noopener noreferrer">https://law.taichung.gov.tw/LawContent.aspx?id=GL000177</a></li>
+          <li>臺中市政府都市發展局〈臺中市建築物室內裝修審查機構作業事項規範（含簡易室內裝修申請文件）〉：<a href="https://www.ud.taichung.gov.tw/28928/29030/29036/1090802" target="_blank" rel="noopener noreferrer">https://www.ud.taichung.gov.tw/28928/29030/29036/1090802</a></li>
+        </ol>
+      </div>
+
+      <div class="site-sign-off">翔買鶴厝</div>
+    </footer>
+
+  </div>
+
+  <script data-goatcounter="https://alex15ander-ecard.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+</body>
+</html>
