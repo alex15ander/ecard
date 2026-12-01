@@ -23,406 +23,550 @@
     })();
   </script>
   <link rel="stylesheet" href="../assets/theme.css">
-  <meta name="description" content="給在台中租屋的房客：租客需知、租金抵稅、租金補貼、合約細節。四個主題共 20 張知識圖卡。">
+  <meta name="description" content="給在台中租屋的房客：租客需知、看房檢查（違建、消防、住警器）與檢核清單、租金抵稅、租金補貼、合約細節。本頁是知識整理，不是評分工具。">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="租客知識｜翔買鶴厝">
-  <meta property="og:description" content="給在台中租屋的房客：租客需知、租金抵稅、租金補貼、合約細節。">
+  <meta property="og:description" content="給在台中租屋的房客：租客需知、看房檢查（違建、消防、住警器）與檢核清單、租金抵稅、租金補貼、合約細節。本頁是知識整理，不是評分工具。">
   <meta property="og:url" content="https://alex15ander.github.io/ecard/tenant/">
 
   <!-- Favicon -->
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
 
   <style>
-*, *::before, *::after {
-box-sizing: border-box;
-margin: 0;
-padding: 0;
--webkit-tap-highlight-color: transparent;
-}
-html {
-scroll-behavior: smooth;
-background-color: var(--color-bg);
-}
-body {
-background-color: var(--color-bg);
-color: var(--color-ink);
-font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "PingFang TC", "Noto Sans TC", "Helvetica Neue", sans-serif;
-line-height: 1.5;
-font-size: 17px;
-min-height: 100vh;
-overflow-x: hidden;
-display: flex;
-flex-direction: column;
-align-items: center;
-}
-:focus-visible {
-outline: 2px solid var(--color-focus);
-outline-offset: 2px;
-}
-.page-container {
-width: 100%;
-max-width: 720px;
-padding: 20px 20px 72px;
-display: flex;
-flex-direction: column;
-gap: 36px;
-}
-.page-main-content {
-display: flex;
-flex-direction: column;
-gap: 40px;
-width: 100%;
-}
-.site-header {
-display: flex;
-flex-direction: column;
-gap: 20px;
-padding-top: 8px;
-}
-.brand-nav-bar {
-display: flex;
-align-items: center;
-justify-content: space-between;
-min-height: 44px;
-}
-.brand-nav-link {
-display: inline-flex;
-align-items: center;
-gap: 8px;
-text-decoration: none;
-color: var(--color-ink);
-font-weight: 600;
-font-size: 17px;
-min-height: 44px;
-}
-.brand-logo-img {
-width: 32px;
-height: 32px;
-border-radius: 8px;
-object-fit: contain;
-background: var(--color-surface);
-display: block;
-}
-.nav-back-pill {
-display: inline-flex;
-align-items: center;
-gap: 4px;
-font-size: 15px;
-font-weight: 500;
-color: var(--color-ink);
-background-color: var(--color-chip);
-padding: 8px 14px;
-border-radius: 980px;
-text-decoration: none;
-min-height: 36px;
-}
-.nav-back-pill:hover {
-background-color: var(--color-chip-hover);
-}
-.header-hero {
-text-align: left;
-padding: 8px 0 4px;
-}
-.page-title {
-font-size: 34px;
-font-weight: 700;
-letter-spacing: -0.03em;
-color: var(--color-ink);
-line-height: 1.15;
-margin-bottom: 8px;
-}
-.page-subtitle {
-font-size: 17px;
-color: var(--color-secondary);
-line-height: 1.4;
-}
-.index-card {
-background-color: var(--color-on-accent);
-border-radius: 18px;
-padding: 8px 0 10px;
-box-shadow: var(--shadow-card);
-}
-.index-title {
-font-size: 13px;
-font-weight: 600;
-color: var(--color-secondary);
-letter-spacing: 0;
-text-transform: none;
-margin: 0;
-padding: 12px 20px 6px;
-}
-.index-list {
-display: block;
-list-style: none;
-}
-.index-list li + li .index-link {
-border-top: 1px solid var(--color-separator);
-}
-.index-link {
-display: flex;
-align-items: center;
-justify-content: space-between;
-min-height: 48px;
-margin: 0 20px;
-padding: 12px 0;
-background: transparent;
-border: none;
-border-radius: 0;
-text-decoration: none;
-color: var(--color-ink);
-font-size: 17px;
-font-weight: 400;
-}
-.index-link:hover {
-color: var(--color-accent-hover);
-}
-.index-arrow {
-color: var(--color-chevron);
-font-size: 20px;
-font-weight: 400;
-line-height: 1;
-}
-.instructions-box {
-background-color: var(--color-on-accent);
-border: none;
-border-radius: 18px;
-padding: 20px 22px;
-box-shadow: var(--shadow-card);
-}
-.instructions-title {
-font-size: 15px;
-font-weight: 600;
-color: var(--color-ink);
-margin-bottom: 10px;
-}
-.instructions-list {
-list-style: disc;
-padding-left: 20px;
-display: flex;
-flex-direction: column;
-gap: 8px;
-color: var(--color-secondary);
-font-size: 15px;
-line-height: 1.55;
-}
-.theme-section {
-display: flex;
-flex-direction: column;
-gap: 20px;
-scroll-margin-top: 16px;
-}
-.section-header {
-padding: 4px 4px 0;
-}
-.section-title {
-font-size: 24px;
-font-weight: 700;
-color: var(--color-ink);
-line-height: 1.25;
-letter-spacing: -0.02em;
-}
-.cards-grid {
-display: flex;
-flex-direction: column;
-gap: 16px;
-}
-.card-unit {
-display: flex;
-flex-direction: column;
-gap: 8px;
-}
-.dark-card {
-background-color: var(--color-on-accent);
-border: none;
-border-radius: 18px;
-padding: 24px 22px 20px;
-box-shadow: var(--shadow-card);
-display: flex;
-flex-direction: column;
-position: relative;
-}
-.dark-card::before {
-content: none;
-}
-.card-topbar {
-display: flex;
-align-items: center;
-justify-content: space-between;
-margin-bottom: 14px;
-}
-.card-num-badge {
-display: inline-block;
-background-color: var(--color-bg);
-color: var(--color-secondary);
-font-size: 12px;
-font-weight: 600;
-letter-spacing: 0.01em;
-padding: 4px 9px;
-border-radius: 8px;
-}
-.card-brand-tag {
-font-size: 13px;
-font-weight: 600;
-color: var(--color-secondary);
-letter-spacing: 0;
-}
-.card-heading {
-font-size: 22px;
-font-weight: 700;
-color: var(--color-ink);
-line-height: 1.3;
-letter-spacing: -0.02em;
-margin-bottom: 14px;
-}
-.card-body-lines {
-display: flex;
-flex-direction: column;
-gap: 6px;
-margin-bottom: 18px;
-}
-.card-line {
-font-size: 17px;
-line-height: 1.55;
-color: var(--color-ink);
-}
-.card-footnote-box {
-border-top: 1px solid var(--color-separator);
-padding-top: 12px;
-}
-.card-footnote-text {
-font-size: 13px;
-line-height: 1.5;
-color: var(--color-secondary);
-word-break: break-word;
-}
-.card-supplement {
-border: none;
-border-radius: 18px;
-background-color: var(--color-on-accent);
-overflow: hidden;
-box-shadow: var(--shadow-card);
-}
-.supplement-summary {
-display: flex;
-align-items: center;
-justify-content: space-between;
-min-height: 44px;
-padding: 12px 18px;
-font-size: 15px;
-font-weight: 500;
-color: var(--color-secondary);
-cursor: pointer;
-user-select: none;
-background-color: var(--color-on-accent);
-}
-.supplement-summary:hover {
-color: var(--color-ink);
-}
-.supplement-summary:focus-visible {
-outline: 2px solid var(--color-focus);
-outline-offset: -2px;
-}
-.supplement-summary::after {
-content: "›";
-font-size: 20px;
-color: var(--color-chevron);
-transform: rotate(90deg);
-transition: transform 0.2s ease;
-}
-.card-supplement[open] .supplement-summary::after {
-transform: rotate(270deg);
-}
-.card-supplement[open] .supplement-summary {
-border-bottom: 1px solid var(--color-separator);
-}
-.supplement-content {
-padding: 14px 18px 18px;
-font-size: 15px;
-line-height: 1.6;
-color: var(--color-secondary);
-background-color: var(--color-on-accent);
-}
-.back-to-index-wrap {
-display: flex;
-justify-content: center;
-padding: 4px 0 8px;
-}
-.back-to-index-btn {
-display: inline-flex;
-align-items: center;
-justify-content: center;
-min-height: 44px;
-padding: 0 22px;
-background-color: var(--color-chip);
-border: none;
-border-radius: 980px;
-color: var(--color-ink);
-font-size: 15px;
-font-weight: 500;
-text-decoration: none;
-box-shadow: none;
-}
-.back-to-index-btn:hover {
-background-color: var(--color-chip-hover);
-}
-.verification-footer {
-background-color: var(--color-on-accent);
-border: none;
-border-radius: 18px;
-padding: 24px 22px;
-display: flex;
-flex-direction: column;
-gap: 28px;
-box-shadow: var(--shadow-card);
-}
-.footer-block-title {
-font-size: 20px;
-font-weight: 700;
-color: var(--color-ink);
-margin-bottom: 12px;
-line-height: 1.3;
-letter-spacing: -0.02em;
-}
-.footer-ordered-list {
-padding-left: 22px;
-display: flex;
-flex-direction: column;
-gap: 10px;
-font-size: 14px;
-line-height: 1.55;
-color: var(--color-secondary);
-}
-.footer-ordered-list a {
-color: var(--color-ink);
-text-decoration: underline;
-text-underline-offset: 2px;
-word-break: break-all;
-}
-.footer-ordered-list a:hover {
-color: var(--color-accent-hover);
-}
-.site-sign-off {
-text-align: center;
-padding-top: 4px;
-font-size: 15px;
-font-weight: 600;
-color: var(--color-ink);
-letter-spacing: 0;
-}
-@media (max-width: 399px) {
-.page-title { font-size: 30px; }
-.card-heading { font-size: 20px; }
-body { font-size: 16px; }
-.card-line { font-size: 16px; }
-}
-/* overflow fix: long official URLs inside 補充 must wrap at 375px */
-.supplement-content a {
-overflow-wrap: anywhere;
-word-break: break-word;
-}
-</style>
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      -webkit-tap-highlight-color: transparent;
+    }
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--color-bg, #F5F5F7);
+    }
+    body {
+      background-color: var(--color-bg, #F5F5F7);
+      color: var(--color-ink, #0F2042);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "PingFang TC", "Noto Sans TC", "Helvetica Neue", sans-serif;
+      line-height: 1.5;
+      font-size: 17px;
+      min-height: 100vh;
+      overflow-x: hidden;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    :focus-visible {
+      outline: 2px solid var(--color-focus, #0F2042);
+      outline-offset: 2px;
+    }
+    .page-container {
+      width: 100%;
+      max-width: 720px;
+      padding: 20px 20px 72px;
+      display: flex;
+      flex-direction: column;
+      gap: 36px;
+    }
+    .page-main-content {
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+      width: 100%;
+    }
+    .site-header {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      padding-top: 8px;
+    }
+    .brand-nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 44px;
+      gap: 12px;
+    }
+    .brand-nav-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      text-decoration: none;
+      color: var(--color-ink, #0F2042);
+      font-weight: 600;
+      font-size: 17px;
+      min-height: 44px;
+    }
+    .brand-logo-img {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      object-fit: contain;
+      background: #FFFFFF;
+      display: block;
+    }
+    .nav-back-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--color-ink, #0F2042);
+      background-color: var(--color-chip, #E8E8ED);
+      padding: 8px 14px;
+      border-radius: 980px;
+      text-decoration: none;
+      min-height: 36px;
+    }
+    .nav-back-pill:hover {
+      background-color: var(--color-chip-hover, #DEDEE3);
+    }
+    .brand-nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .theme-toggle {
+      width: 40px;
+      height: 40px;
+      border: 0;
+      border-radius: 50%;
+      background: transparent;
+      color: var(--color-ink, #0F2042);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+    .theme-toggle:hover {
+      background-color: var(--color-chip, #E8E8ED);
+    }
+    .theme-icon {
+      display: none;
+      pointer-events: none;
+    }
+    html[data-theme="light"] .theme-icon-moon,
+    html:not([data-theme]) .theme-icon-moon {
+      display: block;
+    }
+    html[data-theme="dark"] .theme-icon-sun {
+      display: block;
+    }
+    .header-hero {
+      text-align: left;
+      padding: 8px 0 4px;
+    }
+    .page-title {
+      font-size: 34px;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      color: var(--color-ink, #0F2042);
+      line-height: 1.15;
+      margin-bottom: 8px;
+    }
+    .page-subtitle {
+      font-size: 17px;
+      color: var(--color-secondary, #6E6E73);
+      line-height: 1.4;
+    }
+    .index-card {
+      background-color: var(--color-surface, #FFFFFF);
+      border-radius: 18px;
+      padding: 8px 0 10px;
+      box-shadow: var(--shadow-card, 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06));
+    }
+    .index-title {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--color-secondary, #6E6E73);
+      letter-spacing: 0;
+      text-transform: none;
+      margin: 0;
+      padding: 12px 20px 6px;
+    }
+    .index-list {
+      display: block;
+      list-style: none;
+    }
+    .index-list li + li .index-link {
+      border-top: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
+    }
+    .index-link {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 48px;
+      margin: 0 20px;
+      padding: 12px 0;
+      background: transparent;
+      border: none;
+      border-radius: 0;
+      text-decoration: none;
+      color: var(--color-ink, #0F2042);
+      font-size: 17px;
+      font-weight: 400;
+    }
+    .index-link:hover {
+      color: var(--color-accent-hover, #1E3A6E);
+    }
+    .index-arrow {
+      color: var(--color-chevron, #C7C7CC);
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 1;
+    }
+    .instructions-box {
+      background-color: var(--color-surface, #FFFFFF);
+      border: none;
+      border-radius: 18px;
+      padding: 20px 22px;
+      box-shadow: var(--shadow-card, 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06));
+    }
+    .instructions-title {
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--color-ink, #0F2042);
+      margin-bottom: 10px;
+    }
+    .instructions-list {
+      list-style: disc;
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      color: var(--color-secondary, #6E6E73);
+      font-size: 15px;
+      line-height: 1.55;
+    }
+    .theme-section {
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+      scroll-margin-top: 16px;
+    }
+    .section-header {
+      padding: 4px 4px 0;
+    }
+    .section-title {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--color-ink, #0F2042);
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+    }
+    .cards-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .card-unit {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .dark-card {
+      background-color: var(--color-surface, #FFFFFF);
+      border: none;
+      border-radius: 18px;
+      padding: 24px 22px 20px;
+      box-shadow: var(--shadow-card, 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06));
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+    .dark-card::before {
+      content: none;
+    }
+    .card-topbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 14px;
+    }
+    .card-num-badge {
+      display: inline-block;
+      background-color: var(--color-bg, #F5F5F7);
+      color: var(--color-secondary, #6E6E73);
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.01em;
+      padding: 4px 9px;
+      border-radius: 8px;
+    }
+    .card-brand-tag {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--color-secondary, #6E6E73);
+      letter-spacing: 0;
+    }
+    .card-heading {
+      font-size: 22px;
+      font-weight: 700;
+      color: var(--color-ink, #0F2042);
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      margin-bottom: 14px;
+      scroll-margin-top: 24px;
+    }
+    .card-body-lines {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-bottom: 18px;
+    }
+    .card-line {
+      font-size: 17px;
+      line-height: 1.55;
+      color: var(--color-ink, #0F2042);
+    }
+    .card-footnote-box {
+      border-top: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
+      padding-top: 12px;
+    }
+    .card-footnote-text {
+      font-size: 13px;
+      line-height: 1.5;
+      color: var(--color-secondary, #6E6E73);
+      word-break: break-word;
+    }
+    /* Guide cards for expanded narrative sections */
+    .guide-card {
+      gap: 14px;
+    }
+    .guide-card .card-heading {
+      font-size: 20px;
+      margin-bottom: 0;
+    }
+    .guide-para {
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--color-ink, #0F2042);
+      word-break: break-word;
+    }
+    .inline-text-link {
+      color: var(--color-accent, #0F2042);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      word-break: break-word;
+    }
+    .inline-text-link:hover {
+      color: var(--color-accent-hover, #1E3A6E);
+    }
+    /* Interactive non-scoring checklist */
+    .checklist-card {
+      gap: 20px;
+    }
+    .checklist-group {
+      border: 0;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .checklist-group + .checklist-group {
+      border-top: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
+      padding-top: 18px;
+    }
+    .checklist-group-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--color-ink, #0F2042);
+      line-height: 1.35;
+      margin-bottom: 4px;
+    }
+    .checklist-items {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+    }
+    .checklist-items li + li {
+      border-top: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
+    }
+    .checklist-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 11px 0;
+      min-height: 44px;
+      cursor: pointer;
+    }
+    .checklist-input {
+      width: 20px;
+      height: 20px;
+      margin-top: 3px;
+      flex-shrink: 0;
+      accent-color: var(--color-accent, #0F2042);
+      cursor: pointer;
+    }
+    .checklist-text {
+      font-size: 16px;
+      line-height: 1.55;
+      color: var(--color-ink, #0F2042);
+      word-break: break-word;
+      transition: color 0.15s ease;
+    }
+    .checklist-input:checked + .checklist-text {
+      color: var(--color-secondary, #6E6E73);
+    }
+    .checklist-actions {
+      border-top: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
+      padding-top: 16px;
+      display: flex;
+      justify-content: flex-end;
+    }
+    .checklist-clear-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 40px;
+      padding: 8px 16px;
+      background-color: var(--color-chip, #E8E8ED);
+      border: none;
+      border-radius: 980px;
+      color: var(--color-ink, #0F2042);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .checklist-clear-btn:hover {
+      background-color: var(--color-chip-hover, #DEDEE3);
+    }
+    .card-supplement {
+      border: none;
+      border-radius: 18px;
+      background-color: var(--color-surface, #FFFFFF);
+      overflow: hidden;
+      box-shadow: var(--shadow-card, 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06));
+    }
+    .supplement-summary {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: 44px;
+      padding: 12px 18px;
+      font-size: 15px;
+      font-weight: 500;
+      color: var(--color-secondary, #6E6E73);
+      cursor: pointer;
+      user-select: none;
+      background-color: var(--color-surface, #FFFFFF);
+    }
+    .supplement-summary:hover {
+      color: var(--color-ink, #0F2042);
+    }
+    .supplement-summary:focus-visible {
+      outline: 2px solid var(--color-focus, #0F2042);
+      outline-offset: -2px;
+    }
+    .supplement-summary::after {
+      content: "›";
+      font-size: 20px;
+      color: var(--color-chevron, #C7C7CC);
+      transform: rotate(90deg);
+      transition: transform 0.2s ease;
+    }
+    .card-supplement[open] .supplement-summary::after {
+      transform: rotate(270deg);
+    }
+    .card-supplement[open] .supplement-summary {
+      border-bottom: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
+    }
+    .supplement-content {
+      padding: 14px 18px 18px;
+      font-size: 15px;
+      line-height: 1.6;
+      color: var(--color-secondary, #6E6E73);
+      background-color: var(--color-surface, #FFFFFF);
+    }
+    .back-to-index-wrap {
+      display: flex;
+      justify-content: center;
+      padding: 4px 0 8px;
+    }
+    .back-to-index-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 44px;
+      padding: 0 22px;
+      background-color: var(--color-chip, #E8E8ED);
+      border: none;
+      border-radius: 980px;
+      color: var(--color-ink, #0F2042);
+      font-size: 15px;
+      font-weight: 500;
+      text-decoration: none;
+      box-shadow: none;
+    }
+    .back-to-index-btn:hover {
+      background-color: var(--color-chip-hover, #DEDEE3);
+    }
+    .verification-footer {
+      background-color: var(--color-surface, #FFFFFF);
+      border: none;
+      border-radius: 18px;
+      padding: 24px 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 28px;
+      box-shadow: var(--shadow-card, 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06));
+    }
+    .footer-block-title {
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--color-ink, #0F2042);
+      margin-bottom: 12px;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+    }
+    .footer-ordered-list {
+      padding-left: 22px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--color-secondary, #6E6E73);
+    }
+    .footer-ordered-list a {
+      color: var(--color-accent, #0F2042);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      word-break: break-all;
+    }
+    .footer-ordered-list a:hover {
+      color: var(--color-accent-hover, #1E3A6E);
+    }
+    .site-sign-off {
+      text-align: center;
+      padding-top: 4px;
+      font-size: 15px;
+      font-weight: 600;
+      color: var(--color-ink, #0F2042);
+      letter-spacing: 0;
+    }
+    @media (max-width: 399px) {
+      .page-title { font-size: 30px; }
+      .card-heading { font-size: 20px; }
+      .guide-card .card-heading { font-size: 19px; }
+      body { font-size: 16px; }
+      .card-line { font-size: 16px; }
+      .guide-para, .checklist-text { font-size: 15.5px; }
+    }
+    /* overflow fix: long official URLs inside 補充 must wrap at 375px */
+    .supplement-content a {
+      color: var(--color-accent, #0F2042);
+      overflow-wrap: anywhere;
+      word-break: break-word;
+    }
+  </style>
 </head>
 <body>
 
@@ -431,12 +575,12 @@ word-break: break-word;
     <!-- 頁首與導覽 -->
     <header class="site-header">
       <nav class="brand-nav-bar" aria-label="導覽">
-        <a href="../#knowledge" class="brand-nav-link" title="回電子名片小知識分頁">
+        <a href="../#tenant" id="brandNavHome" class="brand-nav-link" title="回電子名片租客分頁">
           <img src="../assets/logo.png" alt="" width="32" height="32" class="brand-logo-img" aria-hidden="true">
           <span>翔買鶴厝</span>
         </a>
         <div class="brand-nav-actions">
-          <a href="../#knowledge" class="nav-back-pill">‹ 回小知識</a>
+          <a href="../#tenant" id="navBackPill" class="nav-back-pill">‹ 回租客</a>
           <button type="button" class="theme-toggle" id="themeToggle" aria-label="切換深色模式" title="切換深色">
             <span class="theme-icon theme-icon-moon" aria-hidden="true">🌙</span>
             <span class="theme-icon theme-icon-sun" aria-hidden="true">☀️</span>
@@ -446,7 +590,7 @@ word-break: break-word;
 
       <div class="header-hero">
         <h1 class="page-title">租客</h1>
-        <p class="page-subtitle">給在台中租屋的房客</p>
+        <p class="page-subtitle">租客需知、看房檢查、租金抵稅、租金補貼、合約細節</p>
       </div>
     </header>
 
@@ -469,6 +613,18 @@ word-break: break-word;
           <li>
             <a href="#basics" class="index-link">
               <span>租客需知</span>
+              <span class="index-arrow" aria-hidden="true">›</span>
+            </a>
+          </li>
+          <li>
+            <a href="#safety" class="index-link">
+              <span>看房檢查</span>
+              <span class="index-arrow" aria-hidden="true">›</span>
+            </a>
+          </li>
+          <li>
+            <a href="#checklist" class="index-link">
+              <span>檢核清單</span>
               <span class="index-arrow" aria-hidden="true">›</span>
             </a>
           </li>
@@ -629,6 +785,241 @@ word-break: break-word;
               </div>
             </details>
           </article>
+        </div>
+
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+
+      <!-- 看房檢查 -->
+      <section class="theme-section" id="safety" aria-labelledby="sec-safety-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-safety-title">看房檢查</h2>
+        </header>
+
+        <div class="cards-grid">
+          <article class="dark-card guide-card">
+            <p class="guide-para">這一段整理看房當下你可以檢查的事：頂加或違建怎麼觀察、怎麼對使用執照和建物登記，以及消防逃生、住警器、熱水器與用電。目的是讓你在簽約前先看清楚，不是替這間房子打分數。</p>
+            <p class="guide-para">漏水、壁癌、水電現況與點交時的現況確認書，本頁既有圖卡「<a href="#card-1-1-title" class="inline-text-link">看房先檢查屋況</a>」（卡 1-1）已經寫過。本段只補違建、消防與住警器，不重寫那張卡。</p>
+            <p class="guide-para">現場看起來像不像加蓋，或系統查有沒有列管，都只是線索。查無紀錄不代表一定沒有違建，當下看得到住警器也不等於以後一定有效。有疑問請向臺中市政府都市發展局、消防局或專業人士確認。</p>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="safety-illegal-title">
+            <h3 class="card-heading" id="safety-illegal-title">頂加與違建</h3>
+            <p class="guide-para">建築法適用地區內，依法應申請主管建築機關審查許可並發給執照才能建築，卻擅自建築的，就是違章建築處理辦法所稱的違章建築。建築物非經領得使用執照，原则上不准接水、接電及使用；也應依核定的使用類組使用，變更使用類組，或對主要構造、防火區劃、防火避難設施、消防設備、停車空間等作出與原核定使用不合的變更，應申請變更使用執照。一定規模以下是否免辦，由地方主管建築機關定之。</p>
+            <p class="guide-para">頂加、後來才隔出來的房間，不能只憑名稱判斷合法或違法。看房時可以先觀察：屋頂是否多出與樓下明顯不同的房間或鐵皮加蓋、屋頂平台是否被隔成居住空間、室內是否後來砌牆隔成多間而把走廊或通往樓梯的路變窄。這些只是現場線索，不能單獨用來認定違法或合法。</p>
+            <p class="guide-para">請把現場和文件對在一起。使用執照可以看出核准的層數與用途；建物登記謄本可以看出登記的層次與面積。在臺中，建築執照存根、違章列管情形，可到「臺中市建築管理系統便民服務網」查詢；建物謄本可向地政事務所申請，或使用內政部的地政電子謄本服務。系統沒查到使用執照，不自動等於一定沒有執照（早期建物或資料未完整入系統都有可能）；查無違章列管，也不代表一定沒有違建。</p>
+            <p class="guide-para">違建可能被查報、列管或拆除。臺中市把民國 100 年 4 月 21 日以後興建的，稱為新違建，原則上應查報；既存違建若占用屋頂避難平台、防火巷，或屋頂違建隔出三個以上使用單元、加蓋第二層以上等影響公共安全的情形，仍應查報。不能把「現在還在出租」當成不會被處理的保證。</p>
+            <p class="guide-para">現況與使用執照平面不符，或把一戶改成多戶使用，可能涉及變更使用或室內裝修許可，尤其是變更分間牆、增設廁所或浴室。是不是應申請，要依個案向都發局或專業人士確認，本頁不寫成「隔套一律合法」或「隔套一律違法」。</p>
+            <p class="guide-para">申請租金補貼時，房屋須符合計畫規定的合法住宅等條件。細節見本頁既有圖卡「<a href="#card-3-4-title" class="inline-text-link">房屋和契約也要符合</a>」（卡 3-4），不要自行認定一定過或不過。</p>
+            <p class="guide-para">出租人應以合於約定居住使用的住宅交付承租人，並在租賃期間保持這種狀態。廣告內容應與事實相符。看過的現況，建議用照片記下，並在簽約、點交時寫進「住宅租賃標的現況確認書」。</p>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：建築法第 25、73 條；違章建築處理辦法第 2、11 條之 1；〈臺中市違章建築執行原則〉第 2、4、6 點；建築物室內裝修管理辦法第 3、4 條；租賃住宅市場發展及管理條例第 8、12、13 條；內政部〈住宅租賃定型化契約應記載及不得記載事項〉應記載事項第 2 點及附件一「租賃標的現況確認書」；臺中市建築管理系統便民服務網｜查證日期：2026/12/01</p>
+            </div>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="safety-fire-title">
+            <h3 class="card-heading" id="safety-fire-title">消防與逃生</h3>
+            <p class="guide-para">看房時先走一次你以後要逃的路：從房間走到走廊、樓梯或安全出口，路是否暢通，有沒有被雜物、加蓋、加鎖鐵門擋住。屋頂如果是避難平台，是否被房間或雜物占用。建築技術規則對特定規模或用途的樓層，會要求足夠的直通樓梯或避難層出口；這是以整棟或該樓層來檢討，不是每一間套房自己都要有兩扇門。</p>
+            <p class="guide-para">鐵窗或鐵捲門若把開口完全封死，火災時可能出不去，救災也進不來。內政部消防署宣導鐵窗、鐵捲門要留逃生出口。建築技術規則對以窗戶或開口替代緊急進口的情形，也要求開口達到規定尺寸，且沒有柵欄或其他阻礙物。不是「裝鐵窗就一定違法」，但看房時請確認有沒有可從室內開啟的逃生口，不要只剩外面才打得開的鎖。</p>
+            <p class="guide-para">不是每一棟住宅都要辦理「建築物公共安全檢查簽證及申報」。建築法規定，供公眾使用的建築物，以及內政部認有必要的非供公眾使用建築物，應由所有權人或使用人定期委託認可的專業機構或人員檢查簽證並向當地主管建築機關申報。住宿類（H-2，例如集合住宅、住宅）在臺中：八層以上未達十六層且建築物高度未達五十公尺者，自民國 112 年 1 月 1 日起納入；六層以上未達八層者，自民國 114 年 1 月 1 日起納入。申報情形可到臺中市建築管理系統便民服務網的公安申報查詢看。查不到申報，不自動等於違法（可能不在應申報範圍，或尚未到該次申報期），也不等於一定安全。</p>
+            <p class="guide-para">一般住宅場所，消防法規定的是管理權人應設置並維護住宅用火災警報器（見下一節），不是把滅火器寫成全國強制項目。若該場所依法應設置火警自動警報設備或其他消防安全設備，即以該規定為準。現場看得到的設備，請確認沒有被遮住或顯然無法使用。</p>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：建築法第 77 條；建築物公共安全檢查簽證及申報辦法（含附表一）；建築技術規則建築設計施工編（防火避難設施及消防設備章，含第 108 條有關緊急進口開口）；違章建築處理辦法第 11 條之 1；內政部消防署〈鐵窗、鐵捲門留出口〉宣導；消防法第 2、6 條；各類場所消防安全設備設置標準；臺中市政府都市發展局公告（八層以上未達十六層且高度未達五十公尺之 H-2 自 112 年 1 月 1 日納入；六層以上未達八層之 H-2 自 114 年 1 月 1 日納入）；臺中市建築管理系統便民服務網｜查證日期：2026/12/01</p>
+            </div>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="safety-alarm-title">
+            <h3 class="card-heading" id="safety-alarm-title">住警器</h3>
+            <p class="guide-para">不屬於應設置火警自動警報設備的住宅場所，管理權人應設置並維護住宅用火災警報器。消防法所稱管理權人，是指依法令或契約對該場所有實際支配管理權的人；屬法人者，為其負責人。既設的這類住宅場所，設置辦法所定改善期限是中華民國 106 年 12 月 31 日以前，現在看房時，原則上應該已經裝好，並維持功能正常。</p>
+            <p class="guide-para">應安裝的位置包括：寢室（供就寢用的居室）、廚房；有寢室的樓層還要在樓梯設置（該樓層已是避難層者，不在此限）。若任一樓層有超過七平方公尺的居室達五間以上，還要設在走廊；無走廊者設於樓梯。寢室、樓梯及走廊用離子式或光電式（偵煙）；廚房用定溫式，以免炒菜油煙誤報。已設有符合規定之自動撒水設備，在有效範圍內得免設住警器。若該場所依法應設置火警自動警報設備，即以該設備為準，不是「兩種都沒有」。</p>
+            <p class="guide-para">看房時請確認看得到警報器、沒有被卸下，並可請對方測試聲響或說明如何自檢。以電池為電源者，電壓不足發出提示時應更換電池；不具備自動試驗功能者，應在使用期限屆滿前更換。</p>
+            <p class="guide-para">臺中市火災預防自治條例另外規定：依法無須設置火警自動警報設備，且不屬於消防法第六條第四項應設住警器的特定場所，其管理權人仍應設置並維護住警器，包括經學校通報的學生校外賃居處所、經勞工局通報的外籍移工住宿地、各類場所消防安全設備設置標準第十二條第一款所定場所，以及其他經消防局公告指定的場所。違反該條，經消防局通知限期改善而屆期不改善者，可處管理權人罰鍰。這是針對條例列出的場所，本頁不把「一般套房未裝就罰多少」寫成全市統一的裁罰。</p>
+            <p class="guide-para">「住宅租賃標的現況確認書」應確認有無住宅用火災警報器、有無其他消防設施，以及有無定期辦理消防安全檢查。簽約、點交時請逐項核對，不要只看廣告照片。</p>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：消防法第 2、6 條第 5 項；住宅用火災警報器設置辦法第 3、4、5、6、7、10 條；臺中市火災預防自治條例第 7、11 條；內政部〈住宅租賃定型化契約應記載及不得記載事項〉附件一「租賃標的現況確認書」；內政部消防署住宅用火災警報器說明｜查證日期：2026/12/01</p>
+            </div>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="safety-heater-title">
+            <h3 class="card-heading" id="safety-heater-title">熱水器、一氧化碳與用電</h3>
+            <p class="guide-para">使用燃氣的熱水器，依法應裝設於建築物外牆，或裝設於有開口且與戶外空氣流通的位置；無法符合時，應裝設排氣管把廢氣排到戶外。屋外式熱水器不得安裝在屋內，也不得裝在會影響空氣流通的處所。看房時請看：熱水器是不是被裝在密閉浴室或室內、排氣管有沒有完整接到戶外、陽台若加窗或加門是否把排氣擋住。</p>
+            <p class="guide-para">自中華民國 95 年 2 月 1 日起，燃氣熱水器的安裝，應由向地方政府登記的承裝業僱用領有合格證照的技術士為之。安裝完工後，承裝業應張貼施工標籤（含承裝業、技術士與施工日期等），並把施工紀錄交給用戶。看得到標籤或紀錄，比較能核對是不是依規定安裝；沒看到也不要自己拆，請先問清楚。</p>
+            <p class="guide-para">一氧化碳警報器不是全國住宅的強制設置項目，本頁不寫成法定義務。防範一氧化碳中毒，仍要以正確安裝、廢氣排到戶外、使用時保持通風為先，並可參考經濟部標準檢驗局與消防署的官方宣導。</p>
+            <p class="guide-para">用電部分，本頁沒有把「必須更換電箱」或特定安培數寫成租屋的法定標準。看房時仍可依消防署居家防火宣導，觀察電線是否明顯破損或鬆脫、插座是否過熱變色、有沒有大量串接延長線。這些是現場安全觀察，不是自行改裝的依據。</p>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：消防法第 15 條之 1；燃氣熱水器及其配管安裝標準第 4、9、12 條；經濟部標準檢驗局一氧化碳中毒防範宣導；內政部消防署居家防火宣導｜查證日期：2026/12/01</p>
+            </div>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="safety-questions-title">
+            <h3 class="card-heading" id="safety-questions-title">可以問房東的問題</h3>
+            <p class="guide-para">這些問題是為了核對居住使用與安全現況，不是要一次要齊無關資料。對方如果無法說明，你可以把「還不知道」記下來，再自己查使用執照、謄本或違章系統。</p>
+            <p class="guide-para">可以問：使用執照記載的層數和用途是什麼，現況有沒有加蓋或後來才隔出來？可不可以一起看使用執照或建物謄本？這棟或這個房間有沒有被查報、列管的違建？</p>
+            <p class="guide-para">可以問：住警器裝在哪裡、怎麼測試、電池或到期更換是誰負責？如果這棟依法應設置火警自動警報設備，設備是否正常？</p>
+            <p class="guide-para">可以問：燃氣熱水器是哪一種、排氣接到哪裡、是不是由登記的承裝業和合格技術士安裝？這棟樓是否屬於應辦理建築物公共安全檢查申報的範圍，最近一次申報情形如何？</p>
+            <p class="guide-para">可以問：簽約、點交時，現況確認書會不會把住警器和其他消防設施寫進去？修繕範圍與聯絡方式是什麼？</p>
+            <p class="guide-para">本頁沒有標準題庫，也不依回答打分。條件或現況談不攏，就據實考慮是否繼續，不要把「還沒查到資料」說成已經合法。</p>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：租賃住宅市場發展及管理條例第 8、12、13 條；內政部〈住宅租賃定型化契約應記載及不得記載事項〉應記載事項第 2 點及附件一「租賃標的現況確認書」；消防法第 2、6、15 條之 1；建築法第 73、77 條｜查證日期：2026/12/01</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+
+      <!-- 檢核清單 -->
+      <section class="theme-section" id="checklist" aria-labelledby="sec-checklist-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-checklist-title">檢核清單</h2>
+        </header>
+
+        <div class="cards-grid">
+          <article class="dark-card guide-card">
+            <p class="guide-para">這份清單只是提醒你，看房時有沒有做完這些檢查。它不會打分，不會顯示通過或未通過，也不會把勾選結果存到你的裝置以外，或送到任何地方。重新整理這個頁面後，勾選會回到未勾選。</p>
+          </article>
+
+          <div class="dark-card checklist-card" id="viewingChecklist">
+            <div class="checklist-group" role="group" aria-labelledby="chk-group-illegal">
+              <h3 class="checklist-group-title" id="chk-group-illegal">頂加與違建</h3>
+              <ul class="checklist-items">
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">現場有沒有像屋頂加蓋、陽台外推或後來才隔出來的房間，已經看過；知道外觀不能單獨認定合法或違法</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">已對過使用執照的層數與用途，或已嘗試到臺中市建築管理系統便民服務網查詢</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">已對過建物登記謄本，或已知道要向地政事務所或內政部電子謄本服務申請</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">已查臺中市違章查詢；並了解查無列管不代表一定沒有違建</span>
+                  </label>
+                </li>
+              </ul>
+            </div>
+
+            <div class="checklist-group" role="group" aria-labelledby="chk-group-fire">
+              <h3 class="checklist-group-title" id="chk-group-fire">逃生與消防</h3>
+              <ul class="checklist-items">
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">從房間走到樓梯或出口的路暢通，沒有被雜物、加蓋或加鎖門擋住</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">鐵窗或鐵捲門有可從室內開啟的逃生口，沒有完全封死</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">已問過或查過這棟是否應辦理、以及是否已辦理建築物公共安全檢查申報</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">看得到的消防設備沒有被遮住，也沒有顯然無法使用</span>
+                  </label>
+                </li>
+              </ul>
+            </div>
+
+            <div class="checklist-group" role="group" aria-labelledby="chk-group-alarm">
+              <h3 class="checklist-group-title" id="chk-group-alarm">住警器</h3>
+              <ul class="checklist-items">
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">寢室看得到住警器（離子式或光電式）</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">若有獨立廚房，看得到定溫式住警器</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">已測試或問過功能是否正常，以及電池或到期誰負責更換</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">若該場所已有火警自動警報設備，已確認不是兩種都沒有</span>
+                  </label>
+                </li>
+              </ul>
+            </div>
+
+            <div class="checklist-group" role="group" aria-labelledby="chk-group-heater">
+              <h3 class="checklist-group-title" id="chk-group-heater">熱水器與用電</h3>
+              <ul class="checklist-items">
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">燃氣熱水器不在密閉室內直排，排氣有接到戶外，陽台通風沒有被封死</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">看得到安裝施工標籤，或已問過是否由登記的承裝業與合格技術士安裝</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">電線、插座沒有明顯破損、鬆脫或過熱變色，也沒有大量串接延長線</span>
+                  </label>
+                </li>
+              </ul>
+            </div>
+
+            <div class="checklist-group" role="group" aria-labelledby="chk-group-docs">
+              <h3 class="checklist-group-title" id="chk-group-docs">問過與文件</h3>
+              <ul class="checklist-items">
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">已問使用執照、現況是否有加蓋或後來隔間，以及有無違建列管</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">現況確認書會記載住警器和其他消防設施，簽約點交時要逐項核對</span>
+                  </label>
+                </li>
+              </ul>
+            </div>
+
+            <div class="checklist-actions">
+              <button type="button" id="clearChecklistBtn" class="checklist-clear-btn">清除勾選</button>
+            </div>
+          </div>
         </div>
 
         <div class="back-to-index-wrap">
@@ -1103,12 +1494,80 @@ word-break: break-word;
         </ol>
       </div>
 
+      <div>
+        <h2 class="footer-block-title">本次擴充資料來源（查證日期：2026/12/01）</h2>
+        <ol class="footer-ordered-list">
+          <li>消防法（本頁引用既已施行的第 2、6、15 條之 1） <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0120001" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0120001</a></li>
+          <li>住宅用火災警報器設置辦法 <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120046" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120046</a></li>
+          <li>燃氣熱水器及其配管安裝標準 <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0120013" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0120013</a></li>
+          <li>建築法（第 25、73、77 條） <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070109</a></li>
+          <li>違章建築處理辦法 <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070124" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070124</a></li>
+          <li>〈臺中市違章建築執行原則〉（修正日期 113/2/26） <a href="https://law.taichung.gov.tw/LawContent.aspx?id=GL002360" target="_blank" rel="noopener noreferrer">https://law.taichung.gov.tw/LawContent.aspx?id=GL002360</a></li>
+          <li>臺中市火災預防自治條例（修正日期 113/8/6）第 7、11 條 <a href="https://law.taichung.gov.tw/LawContent.aspx?id=GL001209" target="_blank" rel="noopener noreferrer">https://law.taichung.gov.tw/LawContent.aspx?id=GL001209</a></li>
+          <li>建築物公共安全檢查簽證及申報辦法 <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070149" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070149</a></li>
+          <li>建築技術規則建築設計施工編 <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0070115</a></li>
+          <li>建築物室內裝修管理辦法 <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0070148" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0070148</a></li>
+          <li>各類場所消防安全設備設置標準 <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120020" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120020</a></li>
+          <li>租賃住宅市場發展及管理條例 <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0060125" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0060125</a></li>
+          <li>內政部〈住宅租賃定型化契約應記載及不得記載事項〉內政部定型化契約專頁 <a href="https://www.moi.gov.tw/cl.aspx?n=16168" target="_blank" rel="noopener noreferrer">https://www.moi.gov.tw/cl.aspx?n=16168</a></li>
+          <li>臺中市建築管理系統便民服務網（建築執照存根、違章查詢、公安申報查詢） <a href="https://mcgbm.taichung.gov.tw/" target="_blank" rel="noopener noreferrer">https://mcgbm.taichung.gov.tw/</a></li>
+          <li>臺中市政府都市發展局：六層以上未達八層之 H-2 自 114 年 1 月 1 日起納入公安申報 <a href="https://www.ud.taichung.gov.tw/28928/28931/28937/2729983" target="_blank" rel="noopener noreferrer">https://www.ud.taichung.gov.tw/28928/28931/28937/2729983</a></li>
+          <li>臺中市住宅發展工程處：八層以上未達十六層且高度未達五十公尺之 H-2 自 112 年 1 月 1 日起納入公安申報 <a href="https://thd.taichung.gov.tw/981499/981508/981517/981518/2704830" target="_blank" rel="noopener noreferrer">https://thd.taichung.gov.tw/981499/981508/981517/981518/2704830</a></li>
+          <li>內政部消防署住宅用火災警報器說明 <a href="https://www.nfa.gov.tw/cht/index.php?code=list&amp;ids=1083" target="_blank" rel="noopener noreferrer">https://www.nfa.gov.tw/cht/index.php?code=list&amp;ids=1083</a></li>
+          <li>內政部消防署〈鐵窗、鐵捲門留出口〉宣導 <a href="https://www.nfa.gov.tw/cht/index.php?code=list&amp;ids=604" target="_blank" rel="noopener noreferrer">https://www.nfa.gov.tw/cht/index.php?code=list&amp;ids=604</a></li>
+          <li>內政部全國地政電子謄本系統 <a href="https://epaper.land.moi.gov.tw/" target="_blank" rel="noopener noreferrer">https://epaper.land.moi.gov.tw/</a></li>
+        </ol>
+      </div>
+
       <div class="site-sign-off">翔買鶴厝</div>
     </footer>
 
   </div>
 
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var from = params.get("from");
+        var fromMap = {
+          rent: { text: "‹ 回收租", href: "../#rent", title: "回電子名片收租分頁" },
+          invest: { text: "‹ 回投資客", href: "../#invest", title: "回電子名片投資客分頁" },
+          tenant: { text: "‹ 回租客", href: "../#tenant", title: "回電子名片租客分頁" },
+          buy: { text: "‹ 回買房", href: "../#buy", title: "回電子名片買房分頁" },
+          sell: { text: "‹ 回賣房", href: "../#sell", title: "回電子名片賣房分頁" }
+        };
+        var target = (from && Object.prototype.hasOwnProperty.call(fromMap, from)) ? fromMap[from] : fromMap.tenant;
+        var pill = document.getElementById("navBackPill");
+        var brandNav = document.getElementById("brandNavHome");
+        if (pill) {
+          pill.textContent = target.text;
+          pill.setAttribute("href", target.href);
+        }
+        if (brandNav) {
+          brandNav.setAttribute("href", target.href);
+          brandNav.setAttribute("title", target.title);
+        }
+      } catch (e) {}
+
+      function resetChecklist() {
+        var inputs = document.querySelectorAll("#viewingChecklist .checklist-input");
+        for (var i = 0; i < inputs.length; i++) {
+          inputs[i].checked = false;
+        }
+      }
+
+      resetChecklist();
+      window.addEventListener("pageshow", function () {
+        resetChecklist();
+      });
+
+      var clearBtn = document.getElementById("clearChecklistBtn");
+      if (clearBtn) {
+        clearBtn.addEventListener("click", resetChecklist);
+      }
+    })();
+  </script>
   <script src="../assets/theme.js"></script>
-<script data-goatcounter="https://alex15ander-ecard.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <script data-goatcounter="https://alex15ander-ecard.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
