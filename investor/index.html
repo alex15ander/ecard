@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
   <title>投資客收租指南｜翔買鶴厝</title>
-  <meta name="description" content="從買之前到出租後，給想在台中買套房收租的人：選區與客群、紙本投報的限制、套房格局與合法隔間、坪效算法，以及室內裝修何時要申請許可。">
+  <meta name="description" content="給想在台中買套房收租的投資客：選區與格局、合法隔間、坪效算法，以及持有稅（房屋稅、地價稅、租賃所得）與出場稅（房地合一、土地增值稅）。本頁是知識整理，試算不是稅單。">
   <meta name="theme-color" content="#F5F5F7">
   <script>
     (function () {
@@ -28,7 +28,7 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="投資客收租指南｜翔買鶴厝">
-  <meta property="og:description" content="從買之前到出租後，給想在台中買套房收租的人：選區與客群、紙本投報的限制、套房格局與合法隔間、坪效算法，以及室內裝修何時要申請許可。">
+  <meta property="og:description" content="給想在台中買套房收租的投資客：選區與格局、合法隔間、坪效算法，以及持有稅（房屋稅、地價稅、租賃所得）與出場稅（房地合一、土地增值稅）。本頁是知識整理，試算不是稅單。">
   <meta property="og:url" content="https://alex15ander.github.io/ecard/investor/">
 
   <!-- Favicon -->
@@ -43,11 +43,11 @@
     }
     html {
       scroll-behavior: smooth;
-      background-color: var(--color-bg);
+      background-color: var(--color-bg, #F5F5F7);
     }
     body {
-      background-color: var(--color-bg);
-      color: var(--color-ink);
+      background-color: var(--color-bg, #F5F5F7);
+      color: var(--color-ink, #0F2042);
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "PingFang TC", "Noto Sans TC", "Helvetica Neue", sans-serif;
       line-height: 1.5;
       font-size: 17px;
@@ -58,7 +58,7 @@
       align-items: center;
     }
     :focus-visible {
-      outline: 2px solid var(--color-focus);
+      outline: 2px solid var(--color-focus, #0F2042);
       outline-offset: 2px;
     }
     .page-container {
@@ -86,13 +86,14 @@
       align-items: center;
       justify-content: space-between;
       min-height: 44px;
+      gap: 12px;
     }
     .brand-nav-link {
       display: inline-flex;
       align-items: center;
       gap: 8px;
       text-decoration: none;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       font-weight: 600;
       font-size: 17px;
       min-height: 44px;
@@ -102,7 +103,7 @@
       height: 32px;
       border-radius: 8px;
       object-fit: contain;
-      background: var(--color-surface);
+      background: #FFFFFF;
       display: block;
     }
     .nav-back-pill {
@@ -111,15 +112,50 @@
       gap: 4px;
       font-size: 15px;
       font-weight: 500;
-      color: var(--color-ink);
-      background-color: var(--color-chip);
+      color: var(--color-ink, #0F2042);
+      background-color: var(--color-chip, #E8E8ED);
       padding: 8px 14px;
       border-radius: 980px;
       text-decoration: none;
       min-height: 36px;
     }
     .nav-back-pill:hover {
-      background-color: var(--color-chip-hover);
+      background-color: var(--color-chip-hover, #DEDEE3);
+    }
+    .brand-nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .theme-toggle {
+      width: 40px;
+      height: 40px;
+      border: 0;
+      border-radius: 50%;
+      background: transparent;
+      color: var(--color-ink, #0F2042);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+    .theme-toggle:hover {
+      background-color: var(--color-chip, #E8E8ED);
+    }
+    .theme-icon {
+      display: none;
+      pointer-events: none;
+    }
+    html[data-theme="light"] .theme-icon-moon,
+    html:not([data-theme]) .theme-icon-moon {
+      display: block;
+    }
+    html[data-theme="dark"] .theme-icon-sun {
+      display: block;
     }
     .header-hero {
       text-align: left;
@@ -129,25 +165,25 @@
       font-size: 34px;
       font-weight: 700;
       letter-spacing: -0.03em;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       line-height: 1.15;
       margin-bottom: 8px;
     }
     .page-subtitle {
       font-size: 17px;
-      color: var(--color-secondary);
+      color: var(--color-secondary, #6E6E73);
       line-height: 1.4;
     }
     .index-card {
-      background-color: var(--color-on-accent);
+      background-color: var(--color-surface, #FFFFFF);
       border-radius: 18px;
       padding: 8px 0 10px;
-      box-shadow: var(--shadow-card);
+      box-shadow: var(--shadow-card, 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06));
     }
     .index-title {
       font-size: 13px;
       font-weight: 600;
-      color: var(--color-secondary);
+      color: var(--color-secondary, #6E6E73);
       letter-spacing: 0;
       text-transform: none;
       margin: 0;
@@ -158,7 +194,7 @@
       list-style: none;
     }
     .index-list li + li .index-link {
-      border-top: 1px solid var(--color-separator);
+      border-top: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
     }
     .index-link {
       display: flex;
@@ -171,30 +207,30 @@
       border: none;
       border-radius: 0;
       text-decoration: none;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       font-size: 17px;
       font-weight: 400;
     }
     .index-link:hover {
-      color: var(--color-accent-hover);
+      color: var(--color-accent-hover, #1E3A6E);
     }
     .index-arrow {
-      color: var(--color-chevron);
+      color: var(--color-chevron, #C7C7CC);
       font-size: 20px;
       font-weight: 400;
       line-height: 1;
     }
     .instructions-box {
-      background-color: var(--color-on-accent);
+      background-color: var(--color-surface, #FFFFFF);
       border: none;
       border-radius: 18px;
       padding: 20px 22px;
-      box-shadow: var(--shadow-card);
+      box-shadow: var(--shadow-card, 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06));
     }
     .instructions-title {
       font-size: 15px;
       font-weight: 600;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       margin-bottom: 10px;
     }
     .instructions-list {
@@ -203,7 +239,7 @@
       display: flex;
       flex-direction: column;
       gap: 8px;
-      color: var(--color-secondary);
+      color: var(--color-secondary, #6E6E73);
       font-size: 15px;
       line-height: 1.55;
     }
@@ -219,7 +255,7 @@
     .section-title {
       font-size: 24px;
       font-weight: 700;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       line-height: 1.25;
       letter-spacing: -0.02em;
     }
@@ -234,11 +270,11 @@
       gap: 8px;
     }
     .dark-card {
-      background-color: var(--color-on-accent);
+      background-color: var(--color-surface, #FFFFFF);
       border: none;
       border-radius: 18px;
       padding: 24px 22px 20px;
-      box-shadow: var(--shadow-card);
+      box-shadow: var(--shadow-card, 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06));
       display: flex;
       flex-direction: column;
       position: relative;
@@ -254,8 +290,8 @@
     }
     .card-num-badge {
       display: inline-block;
-      background-color: var(--color-bg);
-      color: var(--color-secondary);
+      background-color: var(--color-bg, #F5F5F7);
+      color: var(--color-secondary, #6E6E73);
       font-size: 12px;
       font-weight: 600;
       letter-spacing: 0.01em;
@@ -265,13 +301,13 @@
     .card-brand-tag {
       font-size: 13px;
       font-weight: 600;
-      color: var(--color-secondary);
+      color: var(--color-secondary, #6E6E73);
       letter-spacing: 0;
     }
     .card-heading {
       font-size: 22px;
       font-weight: 700;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       line-height: 1.3;
       letter-spacing: -0.02em;
       margin-bottom: 14px;
@@ -285,24 +321,24 @@
     .card-line {
       font-size: 17px;
       line-height: 1.55;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
     }
     .card-footnote-box {
-      border-top: 1px solid var(--color-separator);
+      border-top: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
       padding-top: 12px;
     }
     .card-footnote-text {
       font-size: 13px;
       line-height: 1.5;
-      color: var(--color-secondary);
+      color: var(--color-secondary, #6E6E73);
       word-break: break-word;
     }
     .card-supplement {
       border: none;
       border-radius: 18px;
-      background-color: var(--color-on-accent);
+      background-color: var(--color-surface, #FFFFFF);
       overflow: hidden;
-      box-shadow: var(--shadow-card);
+      box-shadow: var(--shadow-card, 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06));
     }
     .supplement-summary {
       display: flex;
@@ -312,22 +348,22 @@
       padding: 12px 18px;
       font-size: 15px;
       font-weight: 500;
-      color: var(--color-secondary);
+      color: var(--color-secondary, #6E6E73);
       cursor: pointer;
       user-select: none;
-      background-color: var(--color-on-accent);
+      background-color: var(--color-surface, #FFFFFF);
     }
     .supplement-summary:hover {
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
     }
     .supplement-summary:focus-visible {
-      outline: 2px solid var(--color-focus);
+      outline: 2px solid var(--color-focus, #0F2042);
       outline-offset: -2px;
     }
     .supplement-summary::after {
       content: "›";
       font-size: 20px;
-      color: var(--color-chevron);
+      color: var(--color-chevron, #C7C7CC);
       transform: rotate(90deg);
       transition: transform 0.2s ease;
     }
@@ -335,14 +371,14 @@
       transform: rotate(270deg);
     }
     .card-supplement[open] .supplement-summary {
-      border-bottom: 1px solid var(--color-separator);
+      border-bottom: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
     }
     .supplement-content {
       padding: 14px 18px 18px;
       font-size: 15px;
       line-height: 1.6;
-      color: var(--color-secondary);
-      background-color: var(--color-on-accent);
+      color: var(--color-secondary, #6E6E73);
+      background-color: var(--color-surface, #FFFFFF);
     }
     .back-to-index-wrap {
       display: flex;
@@ -355,32 +391,32 @@
       justify-content: center;
       min-height: 44px;
       padding: 0 22px;
-      background-color: var(--color-chip);
+      background-color: var(--color-chip, #E8E8ED);
       border: none;
       border-radius: 980px;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       font-size: 15px;
       font-weight: 500;
       text-decoration: none;
       box-shadow: none;
     }
     .back-to-index-btn:hover {
-      background-color: var(--color-chip-hover);
+      background-color: var(--color-chip-hover, #DEDEE3);
     }
     .verification-footer {
-      background-color: var(--color-on-accent);
+      background-color: var(--color-surface, #FFFFFF);
       border: none;
       border-radius: 18px;
       padding: 24px 22px;
       display: flex;
       flex-direction: column;
       gap: 28px;
-      box-shadow: var(--shadow-card);
+      box-shadow: var(--shadow-card, 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06));
     }
     .footer-block-title {
       font-size: 20px;
       font-weight: 700;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       margin-bottom: 12px;
       line-height: 1.3;
       letter-spacing: -0.02em;
@@ -392,23 +428,23 @@
       gap: 10px;
       font-size: 14px;
       line-height: 1.55;
-      color: var(--color-secondary);
+      color: var(--color-secondary, #6E6E73);
     }
     .footer-ordered-list a {
-      color: var(--color-ink);
+      color: var(--color-accent, #0F2042);
       text-decoration: underline;
       text-underline-offset: 2px;
       word-break: break-all;
     }
     .footer-ordered-list a:hover {
-      color: var(--color-accent-hover);
+      color: var(--color-accent-hover, #1E3A6E);
     }
     .site-sign-off {
       text-align: center;
       padding-top: 4px;
       font-size: 15px;
       font-weight: 600;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       letter-spacing: 0;
     }
     @media (max-width: 399px) {
@@ -426,60 +462,105 @@
     }
     .ig-chip {
       appearance: none; border: none; cursor: pointer; font: inherit;
-      font-size: 15px; font-weight: 500; color: var(--color-ink); background: var(--color-chip);
+      font-size: 15px; font-weight: 500; color: var(--color-ink, #0F2042); background: var(--color-chip, #E8E8ED);
       border-radius: 980px; padding: 0 14px; min-height: 36px;
       text-decoration: none; display: inline-flex; align-items: center;
     }
-    .ig-chip:hover { background: var(--color-chip-hover); }
+    .ig-chip:hover { background: var(--color-chip-hover, #DEDEE3); }
     .ig-section { scroll-margin-top: 16px; }
     .ig-prose, .ig-prose p, .ig-prose li {
-      font-size: 17px; line-height: 1.6; color: var(--color-ink);
+      font-size: 17px; line-height: 1.6; color: var(--color-ink, #0F2042);
+      word-break: break-word;
     }
     .ig-prose p + p, .ig-prose ul { margin-top: 12px; }
     .ig-prose ul { padding-left: 1.3em; }
     .ig-prose h3 {
-      font-size: 19px; font-weight: 700; color: var(--color-ink);
+      font-size: 19px; font-weight: 700; color: var(--color-ink, #0F2042);
       margin: 20px 0 10px; letter-spacing: -0.01em;
     }
+    .inline-text-link {
+      color: var(--color-accent, #0F2042);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      word-break: break-word;
+    }
+    .inline-text-link:hover {
+      color: var(--color-accent-hover, #1E3A6E);
+    }
+    .ig-myth-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+    }
+    .ig-myth-list li {
+      font-size: 17px;
+      line-height: 1.6;
+      color: var(--color-ink, #0F2042);
+      padding: 12px 0;
+      word-break: break-word;
+    }
+    .ig-myth-list li:first-child {
+      padding-top: 0;
+    }
+    .ig-myth-list li:last-child {
+      padding-bottom: 0;
+    }
+    .ig-myth-list li + li {
+      border-top: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
+    }
     .ig-source {
-      border-top: 1px solid var(--color-separator);
+      border-top: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
       padding-top: 10px; margin-top: 16px;
-      font-size: 13px; line-height: 1.5; color: var(--color-secondary);
+      font-size: 13px; line-height: 1.5; color: var(--color-secondary, #6E6E73);
       overflow-wrap: anywhere; word-break: break-word;
     }
-    .ig-source a { color: var(--color-ink); text-decoration: underline; text-underline-offset: 2px; }
+    .ig-source a { color: var(--color-accent, #0F2042); text-decoration: underline; text-underline-offset: 2px; }
+    .ig-source a:hover { color: var(--color-accent-hover, #1E3A6E); }
     .ig-tbl-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: thin; margin: 16px 0; }
     .ig-tbl-wrap table {
-      width: 100%; border-collapse: collapse; background: var(--color-surface);
-      font-size: 15px; color: var(--color-ink);
+      width: 100%; border-collapse: collapse; background: var(--color-surface, #FFFFFF);
+      font-size: 15px; color: var(--color-ink, #0F2042);
     }
     .ig-tbl-wrap th, .ig-tbl-wrap td {
       padding: 10px 12px; text-align: right;
-      border-bottom: 1px solid var(--color-separator);
+      border-bottom: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
       white-space: nowrap;
     }
     .ig-tbl-wrap th:first-child, .ig-tbl-wrap td:first-child { text-align: left; }
-    .ig-tbl-wrap thead th { font-weight: 600; color: var(--color-secondary); background: var(--color-bg); }
+    .ig-tbl-wrap thead th { font-weight: 600; color: var(--color-secondary, #6E6E73); background: var(--color-bg, #F5F5F7); }
     .ig-tool-list { list-style: none; padding: 0; }
-    .ig-tool-list li + li { border-top: 1px solid var(--color-separator); }
+    .ig-tool-list li + li { border-top: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12)); }
     .ig-tool-list a {
       display: flex; align-items: center; justify-content: space-between;
       gap: 12px; min-height: 52px; padding: 12px 0;
-      color: var(--color-ink); text-decoration: none; font-weight: 600;
+      color: var(--color-ink, #0F2042); text-decoration: none; font-weight: 600;
     }
-    .ig-tool-list a:hover { color: var(--color-accent-hover); }
+    .ig-tool-list a:hover { color: var(--color-accent-hover, #1E3A6E); }
     .ig-example-label {
       display: inline-block; font-size: 13px; font-weight: 600;
-      color: var(--color-ink); background: var(--color-accent-soft); border-radius: 8px;
+      color: var(--color-ink, #0F2042); background: var(--color-accent-soft, #E8ECF4); border-radius: 8px;
       padding: 3px 8px; margin-bottom: 8px;
+    }
+    .ig-footer-about p {
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--color-secondary, #6E6E73);
+    }
+    .ig-footer-about p + p {
+      margin-top: 8px;
     }
     @media (max-width: 640px) {
       .ig-tbl-wrap th, .ig-tbl-wrap td { padding: 10px 8px; }
       th:first-child, td:first-child {
-        position: sticky; left: 0; z-index: 2; background: var(--color-surface);
-        box-shadow: var(--shadow-sticky);
+        position: sticky; left: 0; z-index: 2; background: var(--color-surface, #FFFFFF);
+        box-shadow: var(--shadow-sticky, 4px 0 8px rgba(15, 32, 66, 0.08));
       }
-      thead th:first-child { background: var(--color-bg); z-index: 3; }
+      thead th:first-child { background: var(--color-bg, #F5F5F7); z-index: 3; }
+    }
+    @media (max-width: 399px) {
+      .ig-prose, .ig-prose p, .ig-prose li, .ig-myth-list li { font-size: 16px; }
     }
   </style>
 </head>
@@ -490,12 +571,12 @@
     <!-- 頁首與導覽 -->
     <header class="site-header">
       <nav class="brand-nav-bar" aria-label="導覽">
-        <a href="https://alex15ander.github.io/ecard/#knowledge" class="brand-nav-link" title="回電子名片小知識分頁">
+        <a href="../#investor" id="brandNavHome" class="brand-nav-link" title="回電子名片投資客分頁">
           <img src="../assets/logo.png" alt="" width="32" height="32" class="brand-logo-img" aria-hidden="true">
           <span>翔買鶴厝</span>
         </a>
         <div class="brand-nav-actions">
-          <a href="https://alex15ander.github.io/ecard/#knowledge" class="nav-back-pill">‹ 回小知識</a>
+          <a href="../#investor" id="navBackPill" class="nav-back-pill">‹ 回投資客</a>
           <button type="button" class="theme-toggle" id="themeToggle" aria-label="切換深色模式" title="切換深色">
             <span class="theme-icon theme-icon-moon" aria-hidden="true">🌙</span>
             <span class="theme-icon theme-icon-sun" aria-hidden="true">☀️</span>
@@ -504,7 +585,7 @@
       </nav>
       <div class="header-hero">
         <h1 class="page-title">投資客收租指南</h1>
-        <p class="page-subtitle">從買之前到出租後，給想在台中買套房收租的人。</p>
+        <p class="page-subtitle">選區與格局、合法隔間、坪效，以及持有稅與出場稅</p>
       </div>
     </header>
 
@@ -528,6 +609,10 @@
           <a href="#layout" class="ig-chip">套房格局設計</a>
           <a href="#pingxiao" class="ig-chip">坪效算法</a>
           <a href="#renovation" class="ig-chip">室內裝修</a>
+          <a href="#holding" class="ig-chip">持有稅</a>
+          <a href="#exit" class="ig-chip">出場稅</a>
+          <a href="#timing" class="ig-chip">持有期間</a>
+          <a href="#myths" class="ig-chip">常見誤區</a>
           <a href="#tools" class="ig-chip">相關小應用</a>
         </div>
       </nav>
@@ -678,6 +763,164 @@
         </div>
       </section>
 
+      <!-- 新增主題：持有稅 -->
+      <section class="theme-section ig-section" id="holding" aria-labelledby="sec-holding-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-holding-title">持有稅</h2>
+        </header>
+        <div class="cards-grid">
+          <article class="dark-card">
+            <div class="ig-prose">
+              <p>持有期間常見的是房屋稅、地價稅，以及租金併入綜合所得稅的租賃所得；出場常見的是房地合一稅和土地增值稅。契稅原則上由買方申報繳納，不是賣方出場的主稅。</p>
+              <p>稅率、戶數和持有期間都會影響結果，本頁只整理已查證的原則，不代替申報，也不保證你實際會適用哪一檔。數字請用自己的稅單、契約和取得日來算。</p>
+              <p>公益出租人、社會住宅包租代管的完整優惠，請看「<a href="https://alex15ander.github.io/ecard/rent/" class="inline-text-link">收租知識</a>」頁；房地合一自住優惠和土地增值稅自用的較長說明，請看「<a href="https://alex15ander.github.io/ecard/sell/" class="inline-text-link">賣房知識</a>」頁。本段只寫投資客在台中套房最常碰到的部分。</p>
+            </div>
+          </article>
+
+          <article class="dark-card" aria-labelledby="holding-house-title">
+            <h3 class="card-heading" id="holding-house-title">房屋稅與囤房稅 2.0</h3>
+            <div class="ig-prose">
+              <p>房屋稅條例修正後的房屋稅新制（常被稱為囤房稅 2.0）自民國 113 年 7 月 1 日起施行，114 年 5 月起依新制開徵。非自住的住家用房屋改採「全國歸戶」：以所有人在全國持有的這類房屋戶數計算，不是只算臺中市內有幾戶。適用差別稅率時採「全數累進」：戶數跨到下一級，同一類的房屋全部改按較高稅率，不是只有多出來的那一戶適用較高稅率。</p>
+              <p>自住住家用房屋，須同時符合：房屋無出租或供營業；供本人、配偶或直系親屬實際居住，並在該屋辦竣戶籍登記；本人、配偶及未成年子女全國合計 3 戶以內。符合者稅率為 1.2%。若本人、配偶及未成年子女全國僅持有 1 戶房屋，供自住且房屋現值在當地公告的一定金額以下，稅率降至 1%。臺中市公告 116 年期全國單一自住房屋現值一定金額為 152 萬 6,400 元；之後年度以臺中市政府當年公告為準。超過該金額、但仍符合自住要件者，仍按 1.2%，不是改列非自住。</p>
+              <p>投資出租的套房，通常不是自住。若要適用較低的「出租」房屋稅率，須把房屋出租供住家使用，申報的租賃所得達到所得稅法規定的當地一般租金標準，並在房屋稅開徵 40 日前（原則為 3 月 22 日，遇假日順延）向房屋所在地稽徵機關申報。只是實際上有人住，或契約沒有拿去申報，都不自動適用較低稅率。</p>
+              <p>依《臺中市房屋稅徵收率自治條例》，在臺中的住家用房屋，相關徵收率如下。出租申報租賃所得達租金標準者，或繼承取得的共有房屋，兩類合併計算全國總戶數：4 戶以下每戶 1.5%，5 至 6 戶每戶 2%，7 戶以上每戶 2.4%。其他非自住住家用房屋：2 戶以下每戶 3.2%，3 至 4 戶每戶 3.8%，5 至 6 戶每戶 4.2%，7 戶以上每戶 4.8%。公益出租人出租使用為 1.2%，沒有戶數限制。起造人待銷售房屋另有依持有年限的稅率，本頁對象是已持有、準備或正在出租的投資客，不展開那一類。</p>
+              <p>社會住宅、包租代管之租賃住宅等特定房屋，依法得不計入全國總持有戶數，並按地方徵收率以單一稅率課徵。細節依臺中市地方稅務局及<a href="https://alex15ander.github.io/ecard/rent/" class="inline-text-link">收租知識頁</a>，本頁不把所有例外寫成同一個稅率。</p>
+              <p>房屋使用情形變更、要適用自住或出租較低稅率，應在開徵 40 日前申報，原則上才由當期開始適用。未如期申報或申報的租賃所得未達租金標準，可能改按其他非自住稅率課徵。實際核定以地方稅務局為準。</p>
+            </div>
+            <div class="ig-source">
+              資料來源：房屋稅條例第 5、6 條；住家用房屋供自住及公益出租人出租使用認定標準第 2 條；財政部房屋稅 2.0 專區（全國歸戶、全數累進）；《臺中市房屋稅徵收率自治條例》第 3、4 條（修正日期 114/1/13）；臺中市政府地方稅務局房屋稅稅率說明；臺中市政府地方稅務局〈116 年期全國單一自住房屋現值一定金額為 152 萬 6,400 元〉（張貼日 2026/9/9）｜查證日期：2026/12/01
+            </div>
+          </article>
+
+          <article class="dark-card" aria-labelledby="holding-land-title">
+            <h3 class="card-heading" id="holding-land-title">地價稅</h3>
+            <div class="ig-prose">
+              <p>已規定地價的土地，除依法課徵田賦者外，應課徵地價稅。地價稅按每一土地所有權人在同一直轄市或縣（市）內之地價總額計徵。</p>
+              <p>一般用地基本稅率為千分之十。地價總額未超過該縣市累進起點地價者，按基本稅率；超過者，就超過部分依規定累進，稅率為千分之十五、二十五、三十五、四十五、五十五。累進起點地價以各該縣市土地七公畝之平均地價為準，但不包括工業、礦業、農業用地及免稅土地。本頁不寫死臺中當年度的累進起點金額，請以地方稅務局公告或稅單為準。</p>
+              <p>符合自用住宅用地規定者，地價稅按千分之二計徵，而且不累進。土地稅法所稱自用住宅用地，指土地所有權人或其配偶、直系親屬於該地辦竣戶籍登記，且無出租或供營業用的住宅用地。都市土地面積以未超過三公畝部分為限，非都市土地以未超過七公畝部分為限。土地所有權人與其配偶及未成年之受扶養親屬，適用此稅率者以一處為限。</p>
+              <p>套房拿去出租後，通常不再符合「無出租或供營業用」，不能再按自用住宅用地的千分之二計徵，而要改按一般用地稅率。房屋稅已按自住課徵，不表示地價稅會自動改為自用；兩者的要件和申請期限不同，要分別向地方稅務局申請。</p>
+              <p>要適用自用住宅用地特別稅率，應在每年地價稅開徵 40 日前提出申請（實務上約為 9 月 22 日，遇假日順延）；逾期申請者，自申請之次年開始適用。前已核定且用途未變更者，以後免再申請。用途變更（例如改為出租）應依法申報。</p>
+            </div>
+            <div class="ig-source">
+              資料來源：土地稅法第 9、14、15、16、17、41 條｜查證日期：2026/12/01
+            </div>
+          </article>
+
+          <article class="dark-card" aria-labelledby="holding-income-title">
+            <h3 class="card-heading" id="holding-income-title">租賃所得稅</h3>
+            <div class="ig-prose">
+              <p>出租土地和房屋的所得屬於租賃所得，要課徵綜合所得稅。房屋租賃所得，是把全年租金收入減除必要損耗及費用後的餘額當作所得額。必要費用包括折舊、修理費、地價稅、房屋稅、保險費，以及向金融機構貸款購屋出租而支付的利息等。能提出證明文件的，可按實際發生數核實減除；無法舉證時，得依財政部核定的費用標準，減除租金收入的 43%，其餘 57% 列為租賃所得。</p>
+              <p>財政部公告「一百十四年度財產租賃必要損耗及費用標準」，固定資產為 43%；但僅出租土地的收入，只能減除該土地當年度繳納的地價稅，不得減除 43%。之後年度以財政部就該年度公告為準，本頁不預先寫死尚未公告的年度。</p>
+              <p>出租時若有收押金或類似押金的款項，應按郵政儲金一年期定期儲金固定利率計算租賃收入。利率以財政部就該年度公告為準，本頁不另寫死某一年的利率。</p>
+              <p>公益出租人、社會住宅包租代管另有租金免稅額與不同的必要費用率，不要和一般房東的 43% 混用。細節見本站「<a href="https://alex15ander.github.io/ecard/rent/" class="inline-text-link">收租知識</a>」頁。</p>
+              <p>持有階段的租金所得、房屋稅與地價稅，可先用「<a href="https://alex15ander.github.io/taichung-house/tax-calculator/?from=invest" class="inline-text-link">房東稅費試算</a>」估算。簡易版主要比較綜合所得稅；詳細版含房屋稅、地價稅等。試算不是稅單，實際戶數、稅率與核定以國稅局、地方稅務局為準。工具網址（請帶 ?from=invest）：<a href="https://alex15ander.github.io/taichung-house/tax-calculator/?from=invest" class="inline-text-link">https://alex15ander.github.io/taichung-house/tax-calculator/?from=invest</a></p>
+            </div>
+            <div class="ig-source">
+              資料來源：所得稅法第 14 條第 1 項第 5 類；所得稅法施行細則第 15 條；財政部〈一百十四年度財產租賃必要損耗及費用標準〉；財政部稅務入口網〈個人出租土地及房屋之所得，是否要課徵綜合所得稅？〉（更新 115/4/10）｜查證日期：2026/12/01
+            </div>
+          </article>
+        </div>
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+
+      <!-- 新增主題：出場稅 -->
+      <section class="theme-section ig-section" id="exit" aria-labelledby="sec-exit-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-exit-title">出場稅</h2>
+        </header>
+        <div class="cards-grid">
+          <article class="dark-card" aria-labelledby="exit-combined-title">
+            <h3 class="card-heading" id="exit-combined-title">房地合一稅 2.0</h3>
+            <div class="ig-prose">
+              <p>個人及營利事業交易中華民國 105 年 1 月 1 日以後取得的房屋、房屋及其坐落基地，或依法得核發建造執照的土地，其交易所得應依所得稅法房地合一相關規定課徵。本頁整理的是境內居住者適用的 2.0 稅率（交易日在 110 年 7 月 1 日以後）。若在 105 年 1 月 1 日以前取得，原則適用舊制，計算方式不同，不要套用下面的稅率。</p>
+              <p>境內居住者，依持有房屋、土地期間適用的稅率為：二年以內 45%；超過二年、未逾五年 35%；超過五年、未逾十年 20%；超過十年 15%。持有期間以取得日起算至交易日止為原則，一般以完成所有權移轉登記日計算。</p>
+              <p>「五年」有法定例外，不是自己認定即可改稅率。因財政部公告的調職、非自願離職或其他非自願性因素，交易持有期間在五年以下的房屋、土地，稅率為 20%。個人以自有土地與營利事業合作興建，自土地取得之日起算五年內完成並銷售；或依都市更新、危老重建規定，於興建完成後第一次移轉且持有期間在五年以下者，稅率也是 20%。例外情形以所得稅法及財政部公告為準。</p>
+              <p>自住房屋、土地另有優惠：個人或其配偶、未成年子女辦竣戶籍登記、持有並居住於該房屋連續滿六年；交易前六年內無出租、供營業或執行業務使用；且個人與其配偶及未成年子女於交易前六年內未曾適用這項規定。符合時，依規定計算的餘額在 400 萬元以下免稅，超過 400 萬元部分稅率 10%。投資出租的套房，交易前六年若有出租，通常不符合這項優惠。不要把 400 萬免稅或 10% 當成出租物件的出場稅率。較長說明見「<a href="https://alex15ander.github.io/ecard/sell/" class="inline-text-link">賣房知識</a>」頁。</p>
+              <p>出價取得者，所得額原則上是成交價額減除原始取得成本，以及因取得、改良及移轉而支付的費用後的餘額；再減除依土地稅法以公告土地現值計算的土地漲價總數額後，按上列稅率分開計稅，不併入綜合所得總額。本頁不自行舉例金額。</p>
+            </div>
+            <div class="ig-source">
+              資料來源：所得稅法第 4 條之 4、第 4 條之 5、第 14 條之 4；財政部房地合一專區（持有期間之計算、自住優惠）；財政部稅務入口網〈個人房屋土地交易所得稅所適用稅率為何？〉（更新 115/4/27）｜查證日期：2026/12/01
+            </div>
+          </article>
+
+          <article class="dark-card" aria-labelledby="exit-lvt-title">
+            <h3 class="card-heading" id="exit-lvt-title">土地增值稅</h3>
+            <div class="ig-prose">
+              <p>土地漲價總數額，依土地稅法按累進稅率課徵土地增值稅：超過原規定地價或前次移轉現值未達百分之一百者，就其漲價總數額徵收 20%；在百分之一百以上未達百分之二百者，超過部分徵收 30%；在百分之二百以上者，超過部分徵收 40%。</p>
+              <p>土地所有權人出售自用住宅用地，都市土地面積未超過三公畝部分，或非都市土地面積未超過七公畝部分，得就該部分的土地漲價總數額按 10% 徵收。出售前一年內曾供營業使用或出租者，不適用。依此稅率繳納者以一次為限，也就是常說的「一生一次」。</p>
+              <p>已經適用「一生一次」後，再出售自用住宅用地，符合下列全部條件者，可再適用 10%，也就是常說的「一生一屋」：出售都市土地面積未超過 1.5 公畝部分，或非都市土地未超過 3.5 公畝部分；出售時土地所有權人與其配偶及未成年子女，無該自用住宅以外的房屋；出售前持有該土地六年以上；土地所有權人或其配偶、未成年子女於出售前，在該地設有戶籍且持有該自用住宅連續滿六年；出售前五年內，無供營業使用或出租。</p>
+              <p>投資出租的套房，若出售前一年內有出租，通常不能用 10% 的自用稅率。是否符合，以地方稅務局核定為準。較長說明見「<a href="https://alex15ander.github.io/ecard/sell/" class="inline-text-link">賣房知識</a>」頁。</p>
+              <p>另外，持有土地年限超過二十、三十、四十年以上者，土地稅法就土地增值稅超過最低稅率的部分，分別有減徵 20%、30%、40% 的規定。這是法定減徵，不是自行打折。本頁不推算金額。</p>
+            </div>
+            <div class="ig-source">
+              資料來源：土地稅法第 33、34 條｜查證日期：2026/12/01
+            </div>
+          </article>
+
+          <article class="dark-card" aria-labelledby="exit-deed-title">
+            <h3 class="card-heading" id="exit-deed-title">契稅</h3>
+            <div class="ig-prose">
+              <p>不動產的買賣、承典、交換、贈與、分割或因占有而取得所有權者，應申報繳納契稅。買賣契稅為契價的 6%，納稅義務人是買受人。</p>
+              <p>因此，投資客買進時要考慮契稅；賣出時，法定應申報繳納買賣契稅的是買方，不是賣方。契約如果另有費用負擔的約定，是私人間誰付款的問題，不能改寫法定納稅義務人。賣方出場的主稅，仍是房地合一稅與土地增值稅。</p>
+              <p>出場可先用「<a href="https://alex15ander.github.io/taichung-house/sell-net/?from=invest" class="inline-text-link">賣掉實拿多少</a>」估算房地合一稅、土地增值稅等。試算不是申報結果。工具網址（請帶 ?from=invest）：<a href="https://alex15ander.github.io/taichung-house/sell-net/?from=invest" class="inline-text-link">https://alex15ander.github.io/taichung-house/sell-net/?from=invest</a></p>
+            </div>
+            <div class="ig-source">
+              資料來源：契稅條例第 2、3、4 條｜查證日期：2026/12/01
+            </div>
+          </article>
+        </div>
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+
+      <!-- 新增主題：持有期間與出場時機 -->
+      <section class="theme-section ig-section" id="timing" aria-labelledby="sec-timing-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-timing-title">持有期間與出場時機</h2>
+        </header>
+        <div class="dark-card">
+          <div class="ig-prose">
+            <p>房地合一稅率依持有期間分段，二年、五年、十年是法定切點。同樣一筆交易，持有期間跨過切點，適用稅率就可能不同。本頁只說明這個觀念，不估算「再等幾個月能少繳多少」。</p>
+            <p>自住優惠要連續滿六年，且交易前六年內不能有出租或供營業、執行業務使用。投資出租套房若在這六年內有出租，通常用不到 400 萬免稅或 10%。</p>
+            <p>五年以下改按 20% 的情形，以所得稅法和財政部公告的非自願性因素等為準，不是自行認定。</p>
+            <p>土地增值稅的自用 10%，「一生一次」要求出售前一年內無出租或營業；「一生一屋」還要求持有及設籍連續滿六年，且出售前五年內無出租或營業。長期持有土地，另有超過二十、三十、四十年的減徵規定。</p>
+            <p>持有期間原則以取得日起算至交易日止，一般以完成所有權移轉登記日計算。實際怎麼算、能不能適用例外，請用自己的取得日與契約，向國稅局、地方稅務局確認，或先用「<a href="https://alex15ander.github.io/taichung-house/sell-net/?from=invest" class="inline-text-link">賣掉實拿多少</a>」估算。不要在沒有憑證的情況下，用本頁的稅率心算出場淨額。</p>
+          </div>
+          <div class="ig-source">
+            資料來源：所得稅法第 4 條之 5、第 14 條之 4；財政部房地合一專區（持有期間之計算）；土地稅法第 33、34 條｜查證日期：2026/12/01
+          </div>
+        </div>
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+
+      <!-- 新增主題：常見誤區 -->
+      <section class="theme-section ig-section" id="myths" aria-labelledby="sec-myths-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-myths-title">常見誤區</h2>
+        </header>
+        <div class="dark-card">
+          <ul class="ig-myth-list">
+            <li>以為非自住房屋稅只算臺中市內有幾戶。新制是全國歸戶，而且是全數累進，不是只有多出來的那一戶適用較高稅率。</li>
+            <li>以為只要把房子租出去，房屋稅就會自動改成較低的出租稅率。須申報租賃所得達到當地一般租金標準，並在開徵 40 日前向地方稅務局申報。</li>
+            <li>以為房屋稅已經按自住課徵，地價稅就會自動改成自用住宅用地。兩者的要件和申請期限不同，要分別申請；出租後通常不再符合地價稅自用。</li>
+            <li>以為出租套房賣掉，也能用房地合一自住的 400 萬免稅或 10%。交易前六年內有出租、供營業或執行業務使用，就不符合該項優惠。</li>
+            <li>以為持有滿五年，房地合一稅率就變成 15%。超過五年、未逾十年是 20%；超過十年才是 15%。</li>
+            <li>以為賣方一定要繳契稅。買賣契稅的納稅義務人是買受人；賣方出場主稅是房地合一稅與土地增值稅。</li>
+          </ul>
+          <div class="ig-source">
+            資料來源：財政部房屋稅 2.0 常見問答（全國歸戶、全數累進、出租達租金標準）；《臺中市房屋稅徵收率自治條例》；土地稅法第 9、17、41 條；所得稅法第 4 條之 5、第 14 條之 4；契稅條例第 3、4 條｜查證日期：2026/12/01
+          </div>
+        </div>
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+
       <!-- 主題五、相關小應用 -->
       <section class="theme-section ig-section" id="tools" aria-labelledby="sec-tools-title">
         <header class="section-header">
@@ -725,7 +968,7 @@
     <footer class="verification-footer" aria-label="資料來源與查證說明">
       <div>
         <h2 class="footer-block-title">關於這份指南</h2>
-        <div class="ig-prose" style="font-size: 14px; line-height: 1.55; color: var(--color-secondary);">
+        <div class="ig-footer-about">
           <p>查證日期：2026/11/30。來源以政府機關公開資料為主。</p>
           <p>本頁僅整理一般原則，不構成投資或法律建議；個案情形請洽專業人士或主管機關。</p>
         </div>
@@ -746,11 +989,62 @@
         </ol>
       </div>
 
+      <div>
+        <h2 class="footer-block-title">本次擴充資料來源（查證日期：2026/12/01）</h2>
+        <ol class="footer-ordered-list">
+          <li>房屋稅條例 <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340102" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340102</a></li>
+          <li>住家用房屋供自住及公益出租人出租使用認定標準 <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340153" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340153</a></li>
+          <li>財政部房屋稅 2.0 專區（改革重點、常見問答） <a href="https://www.mof.gov.tw/house/" target="_blank" rel="noopener noreferrer">https://www.mof.gov.tw/house/</a></li>
+          <li>財政部稅務入口網〈房屋稅的稅率與計算〉（更新 114/5/19） <a href="https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-saving-manual/local/house-tax/5qYVKWW" target="_blank" rel="noopener noreferrer">https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-saving-manual/local/house-tax/5qYVKWW</a></li>
+          <li>《臺中市房屋稅徵收率自治條例》（修正日期 114/1/13） <a href="https://law.taichung.gov.tw/LawContent.aspx?id=GL000961" target="_blank" rel="noopener noreferrer">https://law.taichung.gov.tw/LawContent.aspx?id=GL000961</a></li>
+          <li>臺中市政府地方稅務局〈房屋稅稅率〉 <a href="https://www.tax.taichung.gov.tw/4499/4592/4626/4634/4635/6094/" target="_blank" rel="noopener noreferrer">https://www.tax.taichung.gov.tw/4499/4592/4626/4634/4635/6094/</a></li>
+          <li>臺中市政府地方稅務局〈116 年期全國單一自住房屋現值一定金額為 152 萬 6,400 元〉（張貼日 2026/9/9） <a href="https://www.tax.taichung.gov.tw/4499/5084/5176/59089/normalPost" target="_blank" rel="noopener noreferrer">https://www.tax.taichung.gov.tw/4499/5084/5176/59089/normalPost</a></li>
+          <li>土地稅法（第 9、14 至 17、33、34、41 條） <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340096" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340096</a></li>
+          <li>所得稅法（第 4 條之 4、第 4 條之 5、第 14 條、第 14 條之 4） <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340003" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340003</a></li>
+          <li>財政部〈一百十四年度財產租賃必要損耗及費用標準〉 <a href="https://law-out.mof.gov.tw/LawContent.aspx?id=GL011699" target="_blank" rel="noopener noreferrer">https://law-out.mof.gov.tw/LawContent.aspx?id=GL011699</a></li>
+          <li>財政部稅務入口網〈個人出租土地及房屋之所得，是否要課徵綜合所得稅？〉（更新 115/4/10） <a href="https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/taxation-scope/which-income/B9Z0L2W" target="_blank" rel="noopener noreferrer">https://www.etax.nat.gov.tw/etwmain/tax-info/understanding/tax-q-and-a/national/individual-income-tax/taxation-scope/which-income/B9Z0L2W</a></li>
+          <li>財政部房地合一專區 <a href="https://www.mof.gov.tw/houseandland/" target="_blank" rel="noopener noreferrer">https://www.mof.gov.tw/houseandland/</a></li>
+          <li>財政部稅務入口網〈個人房屋土地交易所得稅所適用稅率為何？〉（更新 115/4/27） <a href="https://www.etax.nat.gov.tw/etwmain/alien-tax-service/alien-tax-faq/E9r2Pzl" target="_blank" rel="noopener noreferrer">https://www.etax.nat.gov.tw/etwmain/alien-tax-service/alien-tax-faq/E9r2Pzl</a></li>
+          <li>契稅條例 <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340105" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=G0340105</a></li>
+          <li>本站收租知識頁 <a href="https://alex15ander.github.io/ecard/rent/" target="_blank" rel="noopener noreferrer">https://alex15ander.github.io/ecard/rent/</a></li>
+          <li>本站賣房知識頁 <a href="https://alex15ander.github.io/ecard/sell/" target="_blank" rel="noopener noreferrer">https://alex15ander.github.io/ecard/sell/</a></li>
+          <li>房東稅費試算（請帶 from=invest） <a href="https://alex15ander.github.io/taichung-house/tax-calculator/?from=invest" target="_blank" rel="noopener noreferrer">https://alex15ander.github.io/taichung-house/tax-calculator/?from=invest</a></li>
+          <li>賣掉實拿多少（請帶 from=invest） <a href="https://alex15ander.github.io/taichung-house/sell-net/?from=invest" target="_blank" rel="noopener noreferrer">https://alex15ander.github.io/taichung-house/sell-net/?from=invest</a></li>
+        </ol>
+      </div>
+
       <div class="site-sign-off">翔買鶴厝</div>
     </footer>
 
   </div>
 
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var from = params.get("from");
+        var fromMap = {
+          invest: { text: "‹ 回投資客", href: "../#investor", title: "回電子名片投資客分頁" },
+          investor: { text: "‹ 回投資客", href: "../#investor", title: "回電子名片投資客分頁" },
+          rent: { text: "‹ 回收租", href: "../#rent", title: "回電子名片收租分頁" },
+          buy: { text: "‹ 回買房", href: "../#buy", title: "回電子名片買房分頁" },
+          sell: { text: "‹ 回賣房", href: "../#sell", title: "回電子名片賣房分頁" },
+          tenant: { text: "‹ 回租客", href: "../#tenant", title: "回電子名片租客分頁" }
+        };
+        var target = (from && Object.prototype.hasOwnProperty.call(fromMap, from)) ? fromMap[from] : fromMap.investor;
+        var pill = document.getElementById("navBackPill");
+        var brandNav = document.getElementById("brandNavHome");
+        if (pill) {
+          pill.textContent = target.text;
+          pill.setAttribute("href", target.href);
+        }
+        if (brandNav) {
+          brandNav.setAttribute("href", target.href);
+          brandNav.setAttribute("title", target.title);
+        }
+      } catch (e) {}
+    })();
+  </script>
   <script src="../assets/theme.js"></script>
   <script data-goatcounter="https://alex15ander-ecard.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
