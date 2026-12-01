@@ -739,6 +739,13 @@
             </div>
             <span class="chevron" aria-hidden="true"></span>
           </a>
+          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/rent-lookup/?from=rent" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-台中租金查詢">
+            <div class="cell-body">
+              <div class="cell-title">台中租金查詢</div>
+              <div class="cell-desc">八區與路段近一年租金</div>
+            </div>
+            <span class="chevron" aria-hidden="true"></span>
+          </a>
           <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/rental-calculator" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-套房租金投報率">
             <div class="cell-body">
               <div class="cell-title">套房租金投報率</div>
@@ -769,11 +776,14 @@
       <section class="pane" id="pane-tenant" role="tabpanel" aria-labelledby="tab-tenant">
         <h2 class="pane-title">租客</h2>
         <h3 class="section-label">小工具</h3>
-        <div id="list-tenant-tools">
-          <div class="empty">
-            <p class="empty-title">尚無專用小工具</p>
-            <p class="empty-desc">上架後會出現在這裡。</p>
-          </div>
+        <div class="group" id="list-tenant-tools">
+          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/rent-lookup/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-台中租金查詢">
+            <div class="cell-body">
+              <div class="cell-title">台中租金查詢</div>
+              <div class="cell-desc">八區與路段近一年租金</div>
+            </div>
+            <span class="chevron" aria-hidden="true"></span>
+          </a>
         </div>
         <h3 class="section-label">小知識</h3>
         <div class="group" id="list-tenant-knowledge">
@@ -928,6 +938,8 @@
         { tab: "小應用", sort: 17, name: "台中行政區速查", url: "https://alex15ander.github.io/taichung-house/districts/", note: "八區人口、行情與建設", audiences: "買房" },
         { tab: "小應用", sort: 17, name: "台中行政區速查", url: "https://alex15ander.github.io/taichung-house/districts/?from=invest", note: "八區人口、行情與建設", audiences: "投資客" },
         { tab: "小應用", sort: 20, name: "全台／台中人口", url: "https://alex15ander.github.io/taichung-house/population/", note: "統計查詢", audiences: "買房,收租,投資客" },
+        { tab: "小應用", sort: 25, name: "台中租金查詢", url: "https://alex15ander.github.io/taichung-house/rent-lookup/", note: "八區與路段近一年租金", audiences: "租客" },
+        { tab: "小應用", sort: 25, name: "台中租金查詢", url: "https://alex15ander.github.io/taichung-house/rent-lookup/?from=rent", note: "八區與路段近一年租金", audiences: "收租" },
         { tab: "小應用", sort: 30, name: "套房租金投報率", url: "https://alex15ander.github.io/taichung-house/rental-calculator", note: "一鍵試算", audiences: "買房,收租,投資客" },
         { tab: "小應用", sort: 40, name: "房東稅費試算", url: "https://alex15ander.github.io/taichung-house/tax-calculator", note: "簡易版 & 詳細版", audiences: "收租,投資客" },
         { tab: "小應用", sort: 50, name: "毛投報 & 現金投報", url: "https://alex15ander.github.io/taichung-house/finance-model", note: "相對關係圖表", audiences: "投資客,買房" },
@@ -953,7 +965,7 @@
       var GID_PROFILE = "758855621";
       var GID_LINKS = "136731492";
       var DEFAULT_PHOTO = "assets/avatar.jpg";
-      var CACHE_VERSION = 10;
+      var CACHE_VERSION = 11;
       var CACHE_KEY = "ecard-sheet-cache-v" + CACHE_VERSION + ":" + SHEET_ID;
       var TYPE_MAP = { "小應用": "tools", "小知識": "knowledge", "小商店": "shop", "聯絡我": "contact" };
       var TAB_MAP = TYPE_MAP;
