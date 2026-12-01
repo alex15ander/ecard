@@ -23,12 +23,12 @@
     })();
   </script>
   <link rel="stylesheet" href="../assets/theme.css">
-  <meta name="description" content="給想在台中賣房的屋主：賣房流程、相關稅費、政府優惠、仲介篩選。四個主題共 20 張知識圖卡。">
+  <meta name="description" content="給想在台中賣房的屋主：開價策略、屋況整理、曝光回報、出價文件與簽約交屋，以及稅費、優惠與仲介篩選。">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="賣房知識｜翔買鶴厝">
-  <meta property="og:description" content="給想在台中賣房的屋主：賣房流程、相關稅費、政府優惠、仲介篩選。">
+  <meta property="og:description" content="給想在台中賣房的屋主：開價策略、屋況整理、曝光回報、出價文件與簽約交屋，以及稅費、優惠與仲介篩選。">
   <meta property="og:url" content="https://alex15ander.github.io/ecard/sell/">
 
   <!-- Favicon -->
@@ -43,11 +43,11 @@
     }
     html {
       scroll-behavior: smooth;
-      background-color: var(--color-bg);
+      background-color: var(--color-bg, #F5F5F7);
     }
     body {
-      background-color: var(--color-bg);
-      color: var(--color-ink);
+      background-color: var(--color-bg, #F5F5F7);
+      color: var(--color-ink, #0F2042);
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "PingFang TC", "Noto Sans TC", "Helvetica Neue", sans-serif;
       line-height: 1.5;
       font-size: 17px;
@@ -58,7 +58,7 @@
       align-items: center;
     }
     :focus-visible {
-      outline: 2px solid var(--color-focus);
+      outline: 2px solid var(--color-focus, #0F2042);
       outline-offset: 2px;
     }
     .page-container {
@@ -86,13 +86,14 @@
       align-items: center;
       justify-content: space-between;
       min-height: 44px;
+      gap: 12px;
     }
     .brand-nav-link {
       display: inline-flex;
       align-items: center;
       gap: 8px;
       text-decoration: none;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       font-weight: 600;
       font-size: 17px;
       min-height: 44px;
@@ -102,7 +103,7 @@
       height: 32px;
       border-radius: 8px;
       object-fit: contain;
-      background: var(--color-surface);
+      background: #FFFFFF;
       display: block;
     }
     .nav-back-pill {
@@ -111,15 +112,15 @@
       gap: 4px;
       font-size: 15px;
       font-weight: 500;
-      color: var(--color-ink);
-      background-color: var(--color-chip);
+      color: var(--color-ink, #0F2042);
+      background-color: var(--color-chip, #E8E8ED);
       padding: 8px 14px;
       border-radius: 980px;
       text-decoration: none;
       min-height: 36px;
     }
     .nav-back-pill:hover {
-      background-color: var(--color-chip-hover);
+      background-color: var(--color-chip-hover, #DEDEE3);
     }
     .header-hero {
       text-align: left;
@@ -129,25 +130,25 @@
       font-size: 34px;
       font-weight: 700;
       letter-spacing: -0.03em;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       line-height: 1.15;
       margin-bottom: 8px;
     }
     .page-subtitle {
       font-size: 17px;
-      color: var(--color-secondary);
+      color: var(--color-secondary, #6E6E73);
       line-height: 1.4;
     }
     .index-card {
-      background-color: var(--color-on-accent);
+      background-color: var(--color-surface, #FFFFFF);
       border-radius: 18px;
       padding: 8px 0 10px;
-      box-shadow: var(--shadow-card);
+      box-shadow: var(--shadow-card, 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06));
     }
     .index-title {
       font-size: 13px;
       font-weight: 600;
-      color: var(--color-secondary);
+      color: var(--color-secondary, #6E6E73);
       letter-spacing: 0;
       text-transform: none;
       margin: 0;
@@ -158,7 +159,7 @@
       list-style: none;
     }
     .index-list li + li .index-link {
-      border-top: 1px solid var(--color-separator);
+      border-top: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
     }
     .index-link {
       display: flex;
@@ -171,30 +172,30 @@
       border: none;
       border-radius: 0;
       text-decoration: none;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       font-size: 17px;
       font-weight: 400;
     }
     .index-link:hover {
-      color: var(--color-accent-hover);
+      color: var(--color-accent-hover, #1E3A6E);
     }
     .index-arrow {
-      color: var(--color-chevron);
+      color: var(--color-chevron, #C7C7CC);
       font-size: 20px;
       font-weight: 400;
       line-height: 1;
     }
     .instructions-box {
-      background-color: var(--color-on-accent);
+      background-color: var(--color-surface, #FFFFFF);
       border: none;
       border-radius: 18px;
       padding: 20px 22px;
-      box-shadow: var(--shadow-card);
+      box-shadow: var(--shadow-card, 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06));
     }
     .instructions-title {
       font-size: 15px;
       font-weight: 600;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       margin-bottom: 10px;
     }
     .instructions-list {
@@ -203,7 +204,7 @@
       display: flex;
       flex-direction: column;
       gap: 8px;
-      color: var(--color-secondary);
+      color: var(--color-secondary, #6E6E73);
       font-size: 15px;
       line-height: 1.55;
     }
@@ -219,7 +220,7 @@
     .section-title {
       font-size: 24px;
       font-weight: 700;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       line-height: 1.25;
       letter-spacing: -0.02em;
     }
@@ -234,11 +235,11 @@
       gap: 8px;
     }
     .dark-card {
-      background-color: var(--color-on-accent);
+      background-color: var(--color-surface, #FFFFFF);
       border: none;
       border-radius: 18px;
       padding: 24px 22px 20px;
-      box-shadow: var(--shadow-card);
+      box-shadow: var(--shadow-card, 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06));
       display: flex;
       flex-direction: column;
       position: relative;
@@ -254,8 +255,8 @@
     }
     .card-num-badge {
       display: inline-block;
-      background-color: var(--color-bg);
-      color: var(--color-secondary);
+      background-color: var(--color-bg, #F5F5F7);
+      color: var(--color-secondary, #6E6E73);
       font-size: 12px;
       font-weight: 600;
       letter-spacing: 0.01em;
@@ -265,13 +266,13 @@
     .card-brand-tag {
       font-size: 13px;
       font-weight: 600;
-      color: var(--color-secondary);
+      color: var(--color-secondary, #6E6E73);
       letter-spacing: 0;
     }
     .card-heading {
       font-size: 22px;
       font-weight: 700;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       line-height: 1.3;
       letter-spacing: -0.02em;
       margin-bottom: 14px;
@@ -285,24 +286,162 @@
     .card-line {
       font-size: 17px;
       line-height: 1.55;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
     }
     .card-footnote-box {
-      border-top: 1px solid var(--color-separator);
+      border-top: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
       padding-top: 12px;
     }
     .card-footnote-text {
       font-size: 13px;
       line-height: 1.5;
-      color: var(--color-secondary);
+      color: var(--color-secondary, #6E6E73);
       word-break: break-word;
+    }
+    /* Guide cards for expanded narrative sections */
+    .guide-card {
+      gap: 14px;
+    }
+    .guide-card .card-heading {
+      font-size: 20px;
+      margin-bottom: 0;
+    }
+    .guide-badge-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .guide-para {
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--color-ink, #0F2042);
+      word-break: break-word;
+    }
+    .guide-note {
+      font-size: 14px;
+      line-height: 1.55;
+      color: var(--color-secondary, #6E6E73);
+      word-break: break-word;
+    }
+    .guide-list {
+      list-style: disc;
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--color-ink, #0F2042);
+    }
+    .guide-list li::marker {
+      color: var(--color-secondary, #6E6E73);
+    }
+    .checklist-list {
+      list-style: none;
+      padding-left: 0;
+      display: flex;
+      flex-direction: column;
+    }
+    .checklist-list li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 10px 0;
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--color-ink, #0F2042);
+      word-break: break-word;
+    }
+    .checklist-list li + li {
+      border-top: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
+    }
+    .checklist-box {
+      flex-shrink: 0;
+      width: 18px;
+      height: 18px;
+      margin-top: 4px;
+      border: 1.5px solid var(--color-secondary, #6E6E73);
+      border-radius: 4px;
+      display: inline-block;
+    }
+    .step-list {
+      list-style: none;
+      padding-left: 0;
+      counter-reset: closing-step;
+      display: flex;
+      flex-direction: column;
+    }
+    .step-list li {
+      counter-increment: closing-step;
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 12px 0;
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--color-ink, #0F2042);
+      word-break: break-word;
+    }
+    .step-list li + li {
+      border-top: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
+    }
+    .step-list li::before {
+      content: counter(closing-step);
+      flex-shrink: 0;
+      width: 24px;
+      height: 24px;
+      margin-top: 2px;
+      border-radius: 980px;
+      background-color: var(--color-chip, #E8E8ED);
+      color: var(--color-ink, #0F2042);
+      font-size: 13px;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .tool-links-block {
+      border-top: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
+      padding-top: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .tool-links-label {
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--color-secondary, #6E6E73);
+    }
+    .tool-links-list {
+      list-style: disc;
+      padding-left: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--color-secondary, #6E6E73);
+    }
+    .inline-text-link {
+      color: var(--color-accent, #0F2042);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      word-break: break-word;
+    }
+    .inline-text-link:hover {
+      color: var(--color-accent-hover, #1E3A6E);
+    }
+    .section-source-box {
+      padding: 2px 4px 0;
     }
     .card-supplement {
       border: none;
       border-radius: 18px;
-      background-color: var(--color-on-accent);
+      background-color: var(--color-surface, #FFFFFF);
       overflow: hidden;
-      box-shadow: var(--shadow-card);
+      box-shadow: var(--shadow-card, 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06));
     }
     .supplement-summary {
       display: flex;
@@ -312,22 +451,22 @@
       padding: 12px 18px;
       font-size: 15px;
       font-weight: 500;
-      color: var(--color-secondary);
+      color: var(--color-secondary, #6E6E73);
       cursor: pointer;
       user-select: none;
-      background-color: var(--color-on-accent);
+      background-color: var(--color-surface, #FFFFFF);
     }
     .supplement-summary:hover {
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
     }
     .supplement-summary:focus-visible {
-      outline: 2px solid var(--color-focus);
+      outline: 2px solid var(--color-focus, #0F2042);
       outline-offset: -2px;
     }
     .supplement-summary::after {
       content: "›";
       font-size: 20px;
-      color: var(--color-chevron);
+      color: var(--color-chevron, #C7C7CC);
       transform: rotate(90deg);
       transition: transform 0.2s ease;
     }
@@ -335,14 +474,14 @@
       transform: rotate(270deg);
     }
     .card-supplement[open] .supplement-summary {
-      border-bottom: 1px solid var(--color-separator);
+      border-bottom: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
     }
     .supplement-content {
       padding: 14px 18px 18px;
       font-size: 15px;
       line-height: 1.6;
-      color: var(--color-secondary);
-      background-color: var(--color-on-accent);
+      color: var(--color-secondary, #6E6E73);
+      background-color: var(--color-surface, #FFFFFF);
     }
     .back-to-index-wrap {
       display: flex;
@@ -355,32 +494,32 @@
       justify-content: center;
       min-height: 44px;
       padding: 0 22px;
-      background-color: var(--color-chip);
+      background-color: var(--color-chip, #E8E8ED);
       border: none;
       border-radius: 980px;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       font-size: 15px;
       font-weight: 500;
       text-decoration: none;
       box-shadow: none;
     }
     .back-to-index-btn:hover {
-      background-color: var(--color-chip-hover);
+      background-color: var(--color-chip-hover, #DEDEE3);
     }
     .verification-footer {
-      background-color: var(--color-on-accent);
+      background-color: var(--color-surface, #FFFFFF);
       border: none;
       border-radius: 18px;
       padding: 24px 22px;
       display: flex;
       flex-direction: column;
       gap: 28px;
-      box-shadow: var(--shadow-card);
+      box-shadow: var(--shadow-card, 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06));
     }
     .footer-block-title {
       font-size: 20px;
       font-weight: 700;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       margin-bottom: 12px;
       line-height: 1.3;
       letter-spacing: -0.02em;
@@ -392,30 +531,31 @@
       gap: 10px;
       font-size: 14px;
       line-height: 1.55;
-      color: var(--color-secondary);
+      color: var(--color-secondary, #6E6E73);
     }
     .footer-ordered-list a {
-      color: var(--color-ink);
+      color: var(--color-accent, #0F2042);
       text-decoration: underline;
       text-underline-offset: 2px;
       word-break: break-all;
     }
     .footer-ordered-list a:hover {
-      color: var(--color-accent-hover);
+      color: var(--color-accent-hover, #1E3A6E);
     }
     .site-sign-off {
       text-align: center;
       padding-top: 4px;
       font-size: 15px;
       font-weight: 600;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       letter-spacing: 0;
     }
     @media (max-width: 399px) {
       .page-title { font-size: 30px; }
       .card-heading { font-size: 20px; }
+      .guide-card .card-heading { font-size: 19px; }
       body { font-size: 16px; }
-      .card-line { font-size: 16px; }
+      .card-line, .guide-para, .guide-list, .checklist-list li, .step-list li { font-size: 15.5px; }
     }
   </style>
 </head>
@@ -426,12 +566,12 @@
     <!-- 頁首與導覽 -->
     <header class="site-header">
       <nav class="brand-nav-bar" aria-label="導覽">
-        <a href="../#knowledge" class="brand-nav-link" title="回電子名片小知識分頁">
+        <a href="../#sell" id="brandNavHome" class="brand-nav-link" title="回電子名片賣房分頁">
           <img src="../assets/logo.png" alt="" width="32" height="32" class="brand-logo-img" aria-hidden="true">
           <span>翔買鶴厝</span>
         </a>
         <div class="brand-nav-actions">
-          <a href="../#knowledge" class="nav-back-pill">‹ 回小知識</a>
+          <a href="../#sell" id="navBackPill" class="nav-back-pill">‹ 回賣房</a>
           <button type="button" class="theme-toggle" id="themeToggle" aria-label="切換深色模式" title="切換深色">
             <span class="theme-icon theme-icon-moon" aria-hidden="true">🌙</span>
             <span class="theme-icon theme-icon-sun" aria-hidden="true">☀️</span>
@@ -454,6 +594,8 @@
           <li>105 年 1 月 1 日以後取得的房地，出售時原則適用房地合一新制；更早取得的，可能適用舊制，要先確認，不要用新制稅率硬套。</li>
           <li>仲介服務費的 6% 是買賣雙方合計的法定上限，不是固定費率，也不是「賣方一定要付某一成數」。</li>
           <li>法律、契約與稅務判斷，卡片已註明「請洽專業人士」，不可當成個案結論。</li>
+          <li>下面的開價、屋況、曝光回報、出價文件與簽約交屋，是讓你先看懂流程的說明，不是委託、成交或節稅保證。</li>
+          <li>實務建議沒有寫死天數或成數。連結出去的小工具只是方便查行情或試算。</li>
         </ul>
       </section>
 
@@ -461,6 +603,36 @@
       <nav class="index-card" id="index" aria-labelledby="index-heading">
         <h2 class="index-title" id="index-heading">知識索引</h2>
         <ul class="index-list">
+          <li>
+            <a href="#pricing" class="index-link">
+              <span>開價策略</span>
+              <span class="index-arrow" aria-hidden="true">›</span>
+            </a>
+          </li>
+          <li>
+            <a href="#condition" class="index-link">
+              <span>屋況整理</span>
+              <span class="index-arrow" aria-hidden="true">›</span>
+            </a>
+          </li>
+          <li>
+            <a href="#exposure" class="index-link">
+              <span>曝光與回報</span>
+              <span class="index-arrow" aria-hidden="true">›</span>
+            </a>
+          </li>
+          <li>
+            <a href="#negotiate" class="index-link">
+              <span>帶看、議價與出價文件</span>
+              <span class="index-arrow" aria-hidden="true">›</span>
+            </a>
+          </li>
+          <li>
+            <a href="#closing" class="index-link">
+              <span>簽約到交屋</span>
+              <span class="index-arrow" aria-hidden="true">›</span>
+            </a>
+          </li>
           <li>
             <a href="#process" class="index-link">
               <span>賣房流程</span>
@@ -487,6 +659,289 @@
           </li>
         </ul>
       </nav>
+
+      <!-- 新增主題一：開價策略 -->
+      <section class="theme-section" id="pricing" aria-labelledby="sec-pricing-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-pricing-title">開價策略</h2>
+        </header>
+
+        <div class="cards-grid">
+          <article class="dark-card guide-card">
+            <p class="guide-para">先用附近的實際成交，再回頭看自己的房子。開價沒有法定成數，也沒有「一定會成交」的公式。內政部委託銷售定型化契約規定，仲介在簽約前應據實提供該公司近三個月的成交行情，供你訂定售價參考；有隱匿不實，應負賠償責任。你自己也可以到內政部實價查詢服務，或用本站的小工具對過附近成交。</p>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="pricing-lvr-title">
+            <h3 class="card-heading" id="pricing-lvr-title">怎麼用實價登錄</h3>
+            <ul class="guide-list">
+              <li>官方查詢入口是內政部「不動產交易實價查詢服務網」。買賣案件是申請所有權移轉登記時，由權利人及義務人共同申報登錄；查詢資料通常在每月 1 日、11 日、21 日更新。</li>
+              <li>看個案時，盡量對照相近的行政區、屋齡、面積、樓層、格局、有無車位與有無管理組織，不要只看一筆最高或最低價，也不要把「均價」當成整區所有房子的行情。</li>
+              <li>官方說明：資料庫會篩掉顯著異於市場正常交易價格及特殊交易，因此不是每一筆成交都查得到；含車位、未登記增建或面積登載方式不同時，單價可能被拉高或拉低。使用時仍要考慮自己房子的實際差異。</li>
+              <li>刊登中的開價不是成交價。實價登錄記載的是已成交並經申報、揭露的資訊，不能拿來保證你一定賣到同一個數字。</li>
+            </ul>
+            <div class="tool-links-block">
+              <p class="tool-links-label">查詢與對照工具</p>
+              <ul class="tool-links-list">
+                <li><a href="https://alex15ander.github.io/taichung-house/price-check/?from=sell" target="_blank" rel="noopener noreferrer" class="inline-text-link">開價合不合理</a>（用附近成交對照開價）</li>
+                <li><a href="https://alex15ander.github.io/taichung-house/?from=sell" target="_blank" rel="noopener noreferrer" class="inline-text-link">全台中實價登錄</a>（查趨勢與成交）</li>
+                <li><a href="https://lvr.land.moi.gov.tw/" target="_blank" rel="noopener noreferrer" class="inline-text-link">內政部不動產交易實價查詢服務網</a></li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="pricing-margin-title">
+            <h3 class="card-heading" id="pricing-margin-title">怎麼訂開價、怎麼留議價空間</h3>
+            <p class="guide-para">開價是你對外露出的售價，成交價往往還要經過議價。留下一些協商空間是常見做法，但沒有法令規定要預留多少成。空間留太大，看起來會與附近成交脫節，可能讓有效詢問變少、物件在市場上待得較久；空間留太少或開在成交行情之下，可能較快有人問，但你也比較沒有往上談的餘地，等於少拿了本來可能談到的價錢。</p>
+            <p class="guide-para">比較穩妥的做法是：先蒐集可比成交與仲介提供的近三個月行情，誠實看待自己房子的樓層、屋況、裝修、車位與周邊條件，再決定開價。決定前也可先用「<a href="https://alex15ander.github.io/taichung-house/sell-net/?from=sell" target="_blank" rel="noopener noreferrer" class="inline-text-link">賣掉實拿多少</a>」看過稅費與貸款之後大概能拿走多少，避免只看總價、忽略出售成本。</p>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="pricing-risk-title">
+            <h3 class="card-heading" id="pricing-risk-title">開太高、開太低的風險</h3>
+            <ul class="guide-list">
+              <li>開太高：可能減少認真看屋與出價的人，物件在市場上停留較久；之後若大幅調降，有時反而讓後來的買方更觀望。這是實務觀察，不是法定效果。</li>
+              <li>開太低：可能較快成交，但賣方少拿價金；過低的開價有時也會讓買方懷疑屋況或權利是否有未說明的問題。</li>
+              <li>無論開高或開低，成交後該報的稅、該揭露的屋況都不會因此免除。</li>
+            </ul>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">本節資料來源（查證日期：2026/12/01）：平均地權條例第 47 條；不動產成交案件實際資訊申報登錄及預售屋銷售資訊備查辦法；內政部不動產交易實價查詢服務網（揭露原則、更新頻率）；內政部〈不動產委託銷售定型化契約應記載及不得記載事項〉受託人義務（簽約前應據實提供近三個月成交行情）。</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+
+      <!-- 新增主題二：屋況整理 -->
+      <section class="theme-section" id="condition" aria-labelledby="sec-condition-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-condition-title">屋況整理</h2>
+        </header>
+
+        <div class="cards-grid">
+          <article class="dark-card guide-card">
+            <p class="guide-para">上市前把房子整理到方便看、方便拍照，是實務上常見的準備，法令並沒有規定一定要重新裝修，也沒有「整理後一定較好賣」的官方數字。另一件同樣重要、而且有法令依據的事，是把該揭露的現況據實寫進文件，不要等帶看或簽約才補充。</p>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="condition-checklist-title">
+            <div class="guide-badge-row">
+              <span class="card-num-badge">上市前整理（實務建議）</span>
+            </div>
+            <h3 class="card-heading" id="condition-checklist-title">上市前整理清單（實務建議，無法定項目或金額）</h3>
+            <ul class="checklist-list">
+              <li>
+                <span class="checklist-box" aria-hidden="true"></span>
+                <span>清空：非附贈的家具、雜物盡量清出或收妥，讓空間與動線看得出來。</span>
+              </li>
+              <li>
+                <span class="checklist-box" aria-hidden="true"></span>
+                <span>小修：明顯損壞的開關、燈光、門窗、矽利康或鬆脫零件，能小修就先處理；大修或結構問題不要自行隱飾，應據實說明。</span>
+              </li>
+              <li>
+                <span class="checklist-box" aria-hidden="true"></span>
+                <span>漏水與壁癌（壁癖）：有滲漏、壁癌或修繕過的位置先自己看過，並準備修繕紀錄或保固資料。說明書若有滲漏水，應敘明位置。</span>
+              </li>
+              <li>
+                <span class="checklist-box" aria-hidden="true"></span>
+                <span>照明與氣味：帶看與拍照前打開照明、保持通風，避免異味干擾判斷。這是觀感準備，不是法定義務。</span>
+              </li>
+              <li>
+                <span class="checklist-box" aria-hidden="true"></span>
+                <span>拍照與上架：在整理後、光線足夠時拍攝室內外與公共設施；圖與現況應相符，不要用過舊或與現況不符的照片。若要製作物件說明，可使用<a href="https://alex15ander.github.io/sale-sheet/" target="_blank" rel="noopener noreferrer" class="inline-text-link">售資產生器</a>。</span>
+              </li>
+            </ul>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="condition-disclosure-title">
+            <h3 class="card-heading" id="condition-disclosure-title">賣方與仲介的告知義務</h3>
+            <p class="guide-para">委託仲介銷售時，經紀業應製作「不動產說明書」，由經紀人簽章，並在提供解說前經你（委託人）簽章；經紀人員須以說明書向買方解說。簽訂買賣契約時，說明書應交付買方簽章，並視為買賣契約的一部分。這些是《不動產經紀業管理條例》的規定，不是可選的服務項目。</p>
+            <p class="guide-para">內政部公告的〈不動產說明書應記載及不得記載事項〉（成屋部分，自 115 年 4 月 1 日生效）中，與屋況直接相關、你應據實配合提供的項目，至少包括：</p>
+            <ul class="guide-list">
+              <li>有無混凝土中水溶性氯離子含量檢測及輻射檢測；有檢測應附結果，沒有檢測應敘明原因。（一般所稱海砂屋、輻射屋，官方文件是用檢測與結果來問，不是用俗稱當法定名稱。）</li>
+              <li>是否有滲漏水；若有，應敘明位置。</li>
+              <li>有無違建或禁建；若有，應敘明位置、約略面積及建管機關列管情形。</li>
+              <li>是否曾經發生火災及其他天然災害或人為破壞，以及修繕情形。</li>
+              <li>目前是否因地震被建管單位公告為危險建築；樑、柱有無顯見間隙裂痕；鋼筋有無裸露。</li>
+              <li>本建物（專有部分）於你持有產權期間，是否曾發生兇殺、自殺、一氧化碳中毒或其他非自然死亡；若有，應敘明。官方文件用的是上述事實描述，不是「凶宅」這個詞。</li>
+            </ul>
+            <p class="guide-para">簽訂成屋買賣契約時，雙方還要在契約附件「建物現況確認書」互為確認。該確認書同樣會問輻射檢測、氯離子含量檢測，以及專有部分是否曾發生非自然死亡；其中非自然死亡除了「產權持有期間」，也讓賣方表示持有前是「確認無此事」「知道曾發生」或「不知道曾否發生」。現況確認書與不動產說明書是兩份不同文件，不要混成同一張表就交差。</p>
+            <p class="guide-para">即使沒有透過仲介，賣方依民法對買賣標的仍有瑕疵擔保責任；明知而不告知，相關免除或限制責任的約定可能無效。個案請洽地政士或律師，本頁不代替法律判斷。</p>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">本節資料來源（查證日期：2026/12/01）：不動產經紀業管理條例第 22、23、24 條；內政部〈不動產說明書應記載及不得記載事項〉（115/4/1 生效，應記載事項成屋建物瑕疵及其他重要事項）；內政部〈成屋買賣定型化契約應記載及不得記載事項〉（115/4/1 生效，建物現況確認書）；民法瑕疵擔保相關規定。</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+
+      <!-- 新增主題三：曝光與回報 -->
+      <section class="theme-section" id="exposure" aria-labelledby="sec-exposure-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-exposure-title">曝光與回報</h2>
+        </header>
+
+        <div class="cards-grid">
+          <article class="dark-card guide-card" aria-labelledby="exposure-channels-title">
+            <h3 class="card-heading" id="exposure-channels-title">仲介常用的曝光方式</h3>
+            <p class="guide-para">法令沒有規定仲介必須把物件刊登在哪一個網站，或每週要做幾場活動。委託銷售定型化契約有寫：市場調查、廣告企劃、買賣交涉等活動與支出，除契約另有終止情形外，原則由受託的仲介負責，不能事後再要你補貼；仲介也應依你的請求，提供相關廣告文案資料供你參考。</p>
+            <p class="guide-para">實務上常見的曝光方式包括：撰寫並經你確認的物件說明、網路物件刊登、門市與客戶介紹、配合帶看，以及仲介同業間在合法範圍內的物件流通。實際做哪些、用哪些管道，應以你簽的委託契約與仲介說明為準，不要只聽口頭承諾。</p>
+            <div class="tool-links-block">
+              <p class="guide-note"><a href="https://alex15ander.github.io/sale-sheet/" target="_blank" rel="noopener noreferrer" class="inline-text-link">售資產生器</a>可用來整理物件說明</p>
+            </div>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="exposure-report-title">
+            <h3 class="card-heading" id="exposure-report-title">給屋主的定期回報建議看什麼</h3>
+            <p class="guide-para">委託銷售定型化契約規定，受託人應隨時依委託人的查詢，向委託人報告銷售狀況。法令沒有規定一定要「每週一張表」，也沒有規定表格欄位。</p>
+            <p class="guide-para">為了讓你真的看懂這週發生什麼事，實務上建議至少請仲介定期以書面（或可保存的紀錄）說明：</p>
+            <ul class="guide-list">
+              <li>帶看組數（何時、何種條件的看屋者）</li>
+              <li>詢問情況（來電、留言或轉介，不必寫出個資）</li>
+              <li>是否有出價，以及出價條件</li>
+              <li>買方或看屋者對價格、屋況、樓層或社區的主要回饋</li>
+            </ul>
+            <p class="guide-para">有書面回報，之後要不要調整開價、要不要加拍照片或補說明，才有根據。回報頻率與格式沒有官方標準。</p>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="exposure-review-title">
+            <h3 class="card-heading" id="exposure-review-title">什麼時候該檢討開價</h3>
+            <p class="guide-para">沒有法令規定「刊登滿幾天就必須降價」。比較務實的做法是：用回報來看有效詢問、帶看與出價是否明顯偏少，並再對一次最近的實價與仲介提供的行情。如果市場可比成交已經改變，或看屋者反覆提到同一項價格或屋況疑慮，就該把開價拿出來檢討，而不是只再多等一段沒有依據的時間。</p>
+            <p class="guide-para">調整開價前，記得委託書上的售價、期間怎麼約定；若要改售價，應依契約以書面約定，不要只在通訊軟體裡口頭改一個數字。</p>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">本節資料來源（查證日期：2026/12/01）：內政部〈不動產委託銷售定型化契約應記載及不得記載事項〉受託人義務（廣告支出原則由受託人負責、應依查詢報告銷售狀況、應提供廣告文案資料）。帶看組數等週報欄位與檢討節奏為實務建議，不是法定格式。</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+
+      <!-- 新增主題四：帶看、議價與出價文件 -->
+      <section class="theme-section" id="negotiate" aria-labelledby="sec-negotiate-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-negotiate-title">帶看、議價與出價文件</h2>
+        </header>
+
+        <div class="cards-grid">
+          <article class="dark-card guide-card" aria-labelledby="negotiate-showing-title">
+            <h3 class="card-heading" id="negotiate-showing-title">帶看與議價</h3>
+            <p class="guide-para">帶看前，不動產說明書應已由你簽章，並由經紀人員向買方解說。你知道的滲漏、違建、檢測與非自然死亡等事項，不要在帶看時才輕描淡寫，更不要請仲介略過。議價過程盡量留下書面或可核對的紀錄，避免事後各說各話。</p>
+            <p class="guide-para">帶看時的整理、照明與安全性是實務禮貌，不是法令檢查表。議價金額沒有「市場一定幾成」的官方數字，應回歸你能接受的底線、附近成交與買方條件。</p>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="negotiate-offer-title">
+            <h3 class="card-heading" id="negotiate-offer-title">內政部版要約書，以及斡旋金</h3>
+            <p class="guide-para">買方要約，官方定型化契約的名稱是「要約書」，不是「出價單」。公平交易委員會對不動產經紀業的規範說明寫得很清楚：</p>
+            <ul class="guide-list">
+              <li>要約書：載明購買條件，由經紀業向賣方提出承購價款、付款條件或其他要約條件的書面，買方不預先把一筆錢交給經紀業。</li>
+              <li>斡旋金：買方先交付一定金錢給經紀業，委託其代為向賣方協議交易。實務上有時也會被叫做保證金、出價金或其他名稱，要看文件怎麼寫，不能只看標題。</li>
+            </ul>
+            <p class="guide-para">經紀業在向買方收取斡旋金之前，應以書面告知：斡旋金契約與內政部版要約書的區別及替代關係，以及買方可以選擇支付斡旋金或採用內政部版要約書。內政部版要約書的不得記載事項也寫明：不得約定在契約成立前，受託人得向消費者收取斡旋金、訂金或其他任何名目之費用。</p>
+            <p class="guide-para">對你（賣方）來說，重點是：</p>
+            <ul class="guide-list">
+              <li>仲介應在買方簽立要約書後 24 小時內轉交給你，不得隱瞞或扣留（因你的事由無法送達者不在此限）。</li>
+              <li>要約書經你親自記明承諾時間及簽章，並送達買方時，雙方即負有洽商簽立買賣契約的義務。若你把條件擴張、限制或變更再承諾，視為拒絕原要約而為新要約，還要再經買方承諾。</li>
+              <li>買方在要約期限內原則上可以書面撤回；但你的承諾已經送達買方後，買方就不能再撤回該要約。</li>
+              <li>若走的是斡旋金，你承諾之後，該筆款項依約定與民法定金規定，可能轉成定金，後續不履行時涉及不得請求返還或加倍返還等效果。簽約前一定要看文件怎麼寫，不要只聽口頭說明。</li>
+            </ul>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="negotiate-diff-title">
+            <h3 class="card-heading" id="negotiate-diff-title">「出價單」和要約書有什麼不同</h3>
+            <p class="guide-para">「出價單」不是內政部定型化契約裡的正式文件名稱。有人用它來記錄買方意向或詢價，法律效果要看上面有沒有具體標的、總價、付款條件與期限，以及有沒有送達、你有沒有承諾，不能只看標題叫什麼。</p>
+            <p class="guide-para">和官方制度可直接對照的，是「內政部版要約書」與「斡旋金」這兩種。收到任何出價文件時，先確認：是不是內政部版要約書、有沒有附加金錢、承諾或撤回怎麼約定、仲介有沒有在時限內轉交。有疑問請在簽承諾前洽地政士或律師。</p>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">本節資料來源（查證日期：2026/12/01）：公平交易委員會〈對於不動產經紀業之規範說明〉（要約書與斡旋金定義，收取斡旋金前之書面告知義務）；內政部〈要約書定型化契約應記載及不得記載事項〉（審閱、承諾與撤回、不得於契約成立前收取斡旋金等費用）；內政部〈不動產委託銷售定型化契約應記載及不得記載事項〉（要約書應於 24 小時內轉交委託人）；民法第 153、154、160、248、249 條（意思表示一致、要約拘束、變更承諾視為新要約、定金）。</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+
+      <!-- 新增主題五：簽約到交屋 -->
+      <section class="theme-section" id="closing" aria-labelledby="sec-closing-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-closing-title">簽約到交屋</h2>
+        </header>
+
+        <div class="cards-grid">
+          <article class="dark-card guide-card" aria-labelledby="closing-escrow-title">
+            <h3 class="card-heading" id="closing-escrow-title">履約保證與價金信託（建議，不是法令強制每一筆都要辦）</h3>
+            <p class="guide-para">成屋買賣定型化契約有規定各期付款怎麼記載，但沒有規定每一筆交易都必須辦理「履約保證」或「價金信託」。這是為了降低「錢已付、過戶出問題」或「已過戶、尾款不到」的風險，而常見的交易安全做法。既有圖卡也已寫：建議走履約保證或價金信託，並先問清楚保障範圍再收款。</p>
+            <p class="guide-para">實務上辦理時，通常會先約定把買方應付的價金（或部分期款）存入銀行信託或建築經理公司等履保專戶，再依契約在簽約、備證、完稅、交屋等節點撥付，而不是大額現金私下交付。簽約前請雙方問清楚：保障範圍包不包含各期價款、專戶是誰的名義、什麼條件才撥付、費用由誰負擔。費用沒有全國統一官定金額，本頁不寫數字。</p>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="closing-timeline-title">
+            <h3 class="card-heading" id="closing-timeline-title">從簽約到點交的時程（依內政部成屋買賣契約架構）</h3>
+            <p class="guide-note">各期日期以契約為準，沒有官方的『一定幾週完成』。</p>
+            <ol class="step-list">
+              <li><span>簽約：成屋買賣定型化契約的審閱期至少五日。簽約時支付簽約款（可包含已收定金），賣方應開立收款證明。買賣標的與房屋現況，除水電、門窗等固定設備外，應在建物現況確認書互為確認。</span></li>
+              <li><span>備證：你應備齊所有權移轉登記所需文件（常見包括權狀正本、身分證明、印鑑與印鑑證明等，實際以地政士清單為準），買方同時支付備證款。若買方要貸款，契約也會在這一段處理授權與對保時程。</span></li>
+              <li><span>完稅：土地增值稅、契稅稅單核下後，依契約在通知日起的約定期限內支付完稅款，並依約繳清稅款。有償移轉的土地增值稅，納稅義務人原則是原所有權人（賣方）；買賣契稅由買方申報。若有原抵押權，應依契約在完稅或申請移轉登記前清償並辦理塗銷，或依約由買方貸款銀行代為清償。</span></li>
+              <li><span>過戶與交屋：辦妥所有權移轉登記後，依契約支付交屋款並現場點交。你應在約定交屋日前搬遷完畢；交屋時核對鑰匙、設備、水電瓦斯與管理費等收據，以及契約約定要點交的項目。未搬離的物件，範本約定可視同廢棄物，清理費用由賣方負擔。</span></li>
+              <li><span>過戶後的所得稅：適用房地合一新制者，應於房屋土地完成所有權移轉登記日之次日起 30 日內申報。細節見本頁「<a href="#tax" class="inline-text-link">相關稅費</a>」「<a href="#benefit" class="inline-text-link">政府優惠</a>」。</span></li>
+            </ol>
+            <div class="tool-links-block">
+              <p class="guide-note">參考工具：<a href="https://alex15ander.github.io/taichung-house/sell-net/?from=sell" target="_blank" rel="noopener noreferrer" class="inline-text-link">賣掉實拿多少</a>（方便先估稅費與貸款後的現金，試算不是申報結果）</p>
+            </div>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="closing-docs-title">
+            <h3 class="card-heading" id="closing-docs-title">賣方通常要準備的文件與事項</h3>
+            <p class="guide-note">實務整理，實際以地政士通知為準</p>
+            <ul class="checklist-list">
+              <li>
+                <span class="checklist-box" aria-hidden="true"></span>
+                <span>土地及建物所有權狀正本</span>
+              </li>
+              <li>
+                <span class="checklist-box" aria-hidden="true"></span>
+                <span>身分證明文件、印鑑章、印鑑證明</span>
+              </li>
+              <li>
+                <span class="checklist-box" aria-hidden="true"></span>
+                <span>稅單及繳納相關文件（土地增值稅等）</span>
+              </li>
+              <li>
+                <span class="checklist-box" aria-hidden="true"></span>
+                <span>原抵押權的清償、塗銷或授權代償文件</span>
+              </li>
+              <li>
+                <span class="checklist-box" aria-hidden="true"></span>
+                <span>與買方確認過的建物現況確認書、契約與附件</span>
+              </li>
+              <li>
+                <span class="checklist-box" aria-hidden="true"></span>
+                <span>約定要點交的鑰匙、遙控器、停車證、管理規約或使用手冊等</span>
+              </li>
+              <li>
+                <span class="checklist-box" aria-hidden="true"></span>
+                <span>水電、瓦斯、管理費之結清或分攤約定</span>
+              </li>
+              <li>
+                <span class="checklist-box" aria-hidden="true"></span>
+                <span>交屋前搬遷，並保留點交紀錄</span>
+              </li>
+            </ul>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">本節資料來源（查證日期：2026/12/01）：內政部〈成屋買賣定型化契約應記載及不得記載事項〉、〈成屋買賣契約書範本〉（115/4/1 生效：審閱期至少五日，簽約／備證／完稅／交屋付款，抵押權處理，交屋與搬遷）；土地稅法（有償移轉納稅義務人為原所有權人）；契稅條例第 4 條；我的 E 政府〈自住房地稅務總整理〉（房地合一應於移轉登記日之次日起 30 日內申報）。履約保證／價金信託為交易安全建議，非該定型化契約的強制必辦項目。</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
 
       <!-- 主題一、賣房流程 -->
       <section class="theme-section" id="process" aria-labelledby="sec-process-title">
@@ -1020,12 +1475,56 @@
         </ol>
       </div>
 
+      <div>
+        <h2 class="footer-block-title">本次擴充資料來源（查證日期：2026/12/01）</h2>
+        <ol class="footer-ordered-list">
+          <li>平均地權條例第 47 條（買賣案件申請移轉登記時共同申報登錄成交資訊）。<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060009" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060009</a></li>
+          <li>不動產成交案件實際資訊申報登錄及預售屋銷售資訊備查辦法。<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060118" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060118</a></li>
+          <li>內政部不動產交易實價查詢服務網（揭露原則、更新頻率）。<a href="https://lvr.land.moi.gov.tw/" target="_blank" rel="noopener noreferrer">https://lvr.land.moi.gov.tw/</a></li>
+          <li>不動產經紀業管理條例第 22、23、24 條（不動產說明書之簽章、解說、交付及視為契約一部分）。<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060066" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0060066</a></li>
+          <li>內政部〈不動產說明書應記載及不得記載事項〉（115/4/1 生效）。內政部新聞稿：<a href="https://www.moi.gov.tw/News_Content.aspx?n=145&amp;s=336119" target="_blank" rel="noopener noreferrer">https://www.moi.gov.tw/News_Content.aspx?n=145&amp;s=336119</a></li>
+          <li>內政部〈不動產委託銷售定型化契約應記載及不得記載事項〉、委託銷售契約書範本（審閱期不得少於 3 日；近三個月成交行情；要約書 24 小時內轉交；應報告銷售狀況）。</li>
+          <li>內政部〈要約書定型化契約應記載及不得記載事項〉（契約成立前不得向消費者收取斡旋金、訂金或其他費用；承諾與撤回）。</li>
+          <li>公平交易委員會〈對於不動產經紀業之規範說明〉（要約書與斡旋金定義及書面告知義務，修正 104/12/29）。<a href="https://law.ftc.gov.tw/law/LawContent.aspx?id=FL011931" target="_blank" rel="noopener noreferrer">https://law.ftc.gov.tw/law/LawContent.aspx?id=FL011931</a></li>
+          <li>公平交易委員會〈要約書或斡旋金書面告知之文字範例〉。</li>
+          <li>內政部〈成屋買賣定型化契約應記載及不得記載事項〉、〈成屋買賣契約書範本〉（115/4/1 生效；審閱期至少五日；建物現況確認書；簽約、備證、完稅、交屋）。可至內政部不動產資訊平台下載：<a href="https://pip.moi.gov.tw" target="_blank" rel="noopener noreferrer">https://pip.moi.gov.tw</a></li>
+          <li>土地稅法；契稅條例第 4 條；我的 E 政府〈自住房地稅務總整理〉。</li>
+          <li>民法第 153、154、160、248、249 條及瑕疵擔保相關規定。</li>
+        </ol>
+      </div>
+
       <div class="site-sign-off">翔買鶴厝</div>
     </footer>
 
   </div>
 
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var from = params.get("from");
+        var fromMap = {
+          sell: { text: "‹ 回賣房", href: "../#sell", title: "回電子名片賣房分頁" },
+          buy: { text: "‹ 回買房", href: "../#buy", title: "回電子名片買房分頁" },
+          rent: { text: "‹ 回收租", href: "../#rent", title: "回電子名片收租分頁" },
+          tenant: { text: "‹ 回租屋", href: "../#tenant", title: "回電子名片租屋分頁" },
+          invest: { text: "‹ 回投資客", href: "../#invest", title: "回電子名片投資客分頁" }
+        };
+        var target = fromMap[from] || fromMap.sell;
+        var pill = document.getElementById("navBackPill");
+        var brandNav = document.getElementById("brandNavHome");
+        if (pill) {
+          pill.textContent = target.text;
+          pill.setAttribute("href", target.href);
+        }
+        if (brandNav) {
+          brandNav.setAttribute("href", target.href);
+          brandNav.setAttribute("title", target.title);
+        }
+      } catch (e) {}
+    })();
+  </script>
   <script src="../assets/theme.js"></script>
-<script data-goatcounter="https://alex15ander-ecard.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <script data-goatcounter="https://alex15ander-ecard.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
