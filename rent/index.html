@@ -23,12 +23,12 @@
     })();
   </script>
   <link rel="stylesheet" href="../assets/theme.css">
-  <meta name="description" content="給想在台中出租的屋主與準房東：房東需知、一般出租、公益出租人、社會住宅包租代管、所得稅算法。五個主題共 25 張知識圖卡。">
+  <meta name="description" content="給想在台中出租的屋主與準房東：房東需知、一般出租、篩房客與檢核清單、公益出租人、社會住宅包租代管、所得稅算法。本頁是知識整理，不是評分工具。">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="收租知識｜翔買鶴厝">
-  <meta property="og:description" content="給想在台中出租的屋主與準房東：房東需知、一般出租、公益出租人、社會住宅包租代管、所得稅算法。">
+  <meta property="og:description" content="給想在台中出租的屋主與準房東：房東需知、一般出租、篩房客與檢核清單、公益出租人、社會住宅包租代管、所得稅算法。本頁是知識整理，不是評分工具。">
   <meta property="og:url" content="https://alex15ander.github.io/ecard/rent/">
 
   <!-- Favicon -->
@@ -43,11 +43,11 @@
     }
     html {
       scroll-behavior: smooth;
-      background-color: var(--color-bg);
+      background-color: var(--color-bg, #F5F5F7);
     }
     body {
-      background-color: var(--color-bg);
-      color: var(--color-ink);
+      background-color: var(--color-bg, #F5F5F7);
+      color: var(--color-ink, #0F2042);
       font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "SF Pro Display", "PingFang TC", "Noto Sans TC", "Helvetica Neue", sans-serif;
       line-height: 1.5;
       font-size: 17px;
@@ -58,7 +58,7 @@
       align-items: center;
     }
     :focus-visible {
-      outline: 2px solid var(--color-focus);
+      outline: 2px solid var(--color-focus, #0F2042);
       outline-offset: 2px;
     }
     .page-container {
@@ -86,13 +86,14 @@
       align-items: center;
       justify-content: space-between;
       min-height: 44px;
+      gap: 12px;
     }
     .brand-nav-link {
       display: inline-flex;
       align-items: center;
       gap: 8px;
       text-decoration: none;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       font-weight: 600;
       font-size: 17px;
       min-height: 44px;
@@ -102,7 +103,7 @@
       height: 32px;
       border-radius: 8px;
       object-fit: contain;
-      background: var(--color-surface);
+      background: #FFFFFF;
       display: block;
     }
     .nav-back-pill {
@@ -111,15 +112,50 @@
       gap: 4px;
       font-size: 15px;
       font-weight: 500;
-      color: var(--color-ink);
-      background-color: var(--color-chip);
+      color: var(--color-ink, #0F2042);
+      background-color: var(--color-chip, #E8E8ED);
       padding: 8px 14px;
       border-radius: 980px;
       text-decoration: none;
       min-height: 36px;
     }
     .nav-back-pill:hover {
-      background-color: var(--color-chip-hover);
+      background-color: var(--color-chip-hover, #DEDEE3);
+    }
+    .brand-nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-shrink: 0;
+    }
+    .theme-toggle {
+      width: 40px;
+      height: 40px;
+      border: 0;
+      border-radius: 50%;
+      background: transparent;
+      color: var(--color-ink, #0F2042);
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 18px;
+      line-height: 1;
+      flex-shrink: 0;
+    }
+    .theme-toggle:hover {
+      background-color: var(--color-chip, #E8E8ED);
+    }
+    .theme-icon {
+      display: none;
+      pointer-events: none;
+    }
+    html[data-theme="light"] .theme-icon-moon,
+    html:not([data-theme]) .theme-icon-moon {
+      display: block;
+    }
+    html[data-theme="dark"] .theme-icon-sun {
+      display: block;
     }
     .header-hero {
       text-align: left;
@@ -129,25 +165,25 @@
       font-size: 34px;
       font-weight: 700;
       letter-spacing: -0.03em;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       line-height: 1.15;
       margin-bottom: 8px;
     }
     .page-subtitle {
       font-size: 17px;
-      color: var(--color-secondary);
+      color: var(--color-secondary, #6E6E73);
       line-height: 1.4;
     }
     .index-card {
-      background-color: var(--color-on-accent);
+      background-color: var(--color-surface, #FFFFFF);
       border-radius: 18px;
       padding: 8px 0 10px;
-      box-shadow: var(--shadow-card);
+      box-shadow: var(--shadow-card, 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06));
     }
     .index-title {
       font-size: 13px;
       font-weight: 600;
-      color: var(--color-secondary);
+      color: var(--color-secondary, #6E6E73);
       letter-spacing: 0;
       text-transform: none;
       margin: 0;
@@ -158,7 +194,7 @@
       list-style: none;
     }
     .index-list li + li .index-link {
-      border-top: 1px solid var(--color-separator);
+      border-top: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
     }
     .index-link {
       display: flex;
@@ -171,30 +207,30 @@
       border: none;
       border-radius: 0;
       text-decoration: none;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       font-size: 17px;
       font-weight: 400;
     }
     .index-link:hover {
-      color: var(--color-accent-hover);
+      color: var(--color-accent-hover, #1E3A6E);
     }
     .index-arrow {
-      color: var(--color-chevron);
+      color: var(--color-chevron, #C7C7CC);
       font-size: 20px;
       font-weight: 400;
       line-height: 1;
     }
     .instructions-box {
-      background-color: var(--color-on-accent);
+      background-color: var(--color-surface, #FFFFFF);
       border: none;
       border-radius: 18px;
       padding: 20px 22px;
-      box-shadow: var(--shadow-card);
+      box-shadow: var(--shadow-card, 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06));
     }
     .instructions-title {
       font-size: 15px;
       font-weight: 600;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       margin-bottom: 10px;
     }
     .instructions-list {
@@ -203,7 +239,7 @@
       display: flex;
       flex-direction: column;
       gap: 8px;
-      color: var(--color-secondary);
+      color: var(--color-secondary, #6E6E73);
       font-size: 15px;
       line-height: 1.55;
     }
@@ -219,7 +255,7 @@
     .section-title {
       font-size: 24px;
       font-weight: 700;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       line-height: 1.25;
       letter-spacing: -0.02em;
     }
@@ -234,11 +270,11 @@
       gap: 8px;
     }
     .dark-card {
-      background-color: var(--color-on-accent);
+      background-color: var(--color-surface, #FFFFFF);
       border: none;
       border-radius: 18px;
       padding: 24px 22px 20px;
-      box-shadow: var(--shadow-card);
+      box-shadow: var(--shadow-card, 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06));
       display: flex;
       flex-direction: column;
       position: relative;
@@ -254,8 +290,8 @@
     }
     .card-num-badge {
       display: inline-block;
-      background-color: var(--color-bg);
-      color: var(--color-secondary);
+      background-color: var(--color-bg, #F5F5F7);
+      color: var(--color-secondary, #6E6E73);
       font-size: 12px;
       font-weight: 600;
       letter-spacing: 0.01em;
@@ -265,16 +301,17 @@
     .card-brand-tag {
       font-size: 13px;
       font-weight: 600;
-      color: var(--color-secondary);
+      color: var(--color-secondary, #6E6E73);
       letter-spacing: 0;
     }
     .card-heading {
       font-size: 22px;
       font-weight: 700;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       line-height: 1.3;
       letter-spacing: -0.02em;
       margin-bottom: 14px;
+      scroll-margin-top: 24px;
     }
     .card-body-lines {
       display: flex;
@@ -285,24 +322,128 @@
     .card-line {
       font-size: 17px;
       line-height: 1.55;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
     }
     .card-footnote-box {
-      border-top: 1px solid var(--color-separator);
+      border-top: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
       padding-top: 12px;
     }
     .card-footnote-text {
       font-size: 13px;
       line-height: 1.5;
-      color: var(--color-secondary);
+      color: var(--color-secondary, #6E6E73);
       word-break: break-word;
+    }
+    /* Guide cards for expanded narrative sections */
+    .guide-card {
+      gap: 14px;
+    }
+    .guide-card .card-heading {
+      font-size: 20px;
+      margin-bottom: 0;
+    }
+    .guide-para {
+      font-size: 16px;
+      line-height: 1.65;
+      color: var(--color-ink, #0F2042);
+      word-break: break-word;
+    }
+    .inline-text-link {
+      color: var(--color-accent, #0F2042);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+      word-break: break-word;
+    }
+    .inline-text-link:hover {
+      color: var(--color-accent-hover, #1E3A6E);
+    }
+    /* Interactive non-scoring checklist */
+    .checklist-card {
+      gap: 20px;
+    }
+    .checklist-group {
+      border: 0;
+      padding: 0;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+    .checklist-group + .checklist-group {
+      border-top: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
+      padding-top: 18px;
+    }
+    .checklist-group-title {
+      font-size: 17px;
+      font-weight: 700;
+      color: var(--color-ink, #0F2042);
+      line-height: 1.35;
+      margin-bottom: 4px;
+    }
+    .checklist-items {
+      list-style: none;
+      display: flex;
+      flex-direction: column;
+    }
+    .checklist-items li + li {
+      border-top: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
+    }
+    .checklist-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 11px 0;
+      min-height: 44px;
+      cursor: pointer;
+    }
+    .checklist-input {
+      width: 20px;
+      height: 20px;
+      margin-top: 3px;
+      flex-shrink: 0;
+      accent-color: var(--color-accent, #0F2042);
+      cursor: pointer;
+    }
+    .checklist-text {
+      font-size: 16px;
+      line-height: 1.55;
+      color: var(--color-ink, #0F2042);
+      word-break: break-word;
+      transition: color 0.15s ease;
+    }
+    .checklist-input:checked + .checklist-text {
+      color: var(--color-secondary, #6E6E73);
+    }
+    .checklist-actions {
+      border-top: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
+      padding-top: 16px;
+      display: flex;
+      justify-content: flex-end;
+    }
+    .checklist-clear-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 40px;
+      padding: 8px 16px;
+      background-color: var(--color-chip, #E8E8ED);
+      border: none;
+      border-radius: 980px;
+      color: var(--color-ink, #0F2042);
+      font-family: inherit;
+      font-size: 14px;
+      font-weight: 500;
+      cursor: pointer;
+    }
+    .checklist-clear-btn:hover {
+      background-color: var(--color-chip-hover, #DEDEE3);
     }
     .card-supplement {
       border: none;
       border-radius: 18px;
-      background-color: var(--color-on-accent);
+      background-color: var(--color-surface, #FFFFFF);
       overflow: hidden;
-      box-shadow: var(--shadow-card);
+      box-shadow: var(--shadow-card, 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06));
     }
     .supplement-summary {
       display: flex;
@@ -312,22 +453,22 @@
       padding: 12px 18px;
       font-size: 15px;
       font-weight: 500;
-      color: var(--color-secondary);
+      color: var(--color-secondary, #6E6E73);
       cursor: pointer;
       user-select: none;
-      background-color: var(--color-on-accent);
+      background-color: var(--color-surface, #FFFFFF);
     }
     .supplement-summary:hover {
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
     }
     .supplement-summary:focus-visible {
-      outline: 2px solid var(--color-focus);
+      outline: 2px solid var(--color-focus, #0F2042);
       outline-offset: -2px;
     }
     .supplement-summary::after {
       content: "›";
       font-size: 20px;
-      color: var(--color-chevron);
+      color: var(--color-chevron, #C7C7CC);
       transform: rotate(90deg);
       transition: transform 0.2s ease;
     }
@@ -335,14 +476,14 @@
       transform: rotate(270deg);
     }
     .card-supplement[open] .supplement-summary {
-      border-bottom: 1px solid var(--color-separator);
+      border-bottom: 1px solid var(--color-separator, rgba(60, 60, 67, 0.12));
     }
     .supplement-content {
       padding: 14px 18px 18px;
       font-size: 15px;
       line-height: 1.6;
-      color: var(--color-secondary);
-      background-color: var(--color-on-accent);
+      color: var(--color-secondary, #6E6E73);
+      background-color: var(--color-surface, #FFFFFF);
     }
     .back-to-index-wrap {
       display: flex;
@@ -355,32 +496,32 @@
       justify-content: center;
       min-height: 44px;
       padding: 0 22px;
-      background-color: var(--color-chip);
+      background-color: var(--color-chip, #E8E8ED);
       border: none;
       border-radius: 980px;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       font-size: 15px;
       font-weight: 500;
       text-decoration: none;
       box-shadow: none;
     }
     .back-to-index-btn:hover {
-      background-color: var(--color-chip-hover);
+      background-color: var(--color-chip-hover, #DEDEE3);
     }
     .verification-footer {
-      background-color: var(--color-on-accent);
+      background-color: var(--color-surface, #FFFFFF);
       border: none;
       border-radius: 18px;
       padding: 24px 22px;
       display: flex;
       flex-direction: column;
       gap: 28px;
-      box-shadow: var(--shadow-card);
+      box-shadow: var(--shadow-card, 0 1px 2px rgba(0, 0, 0, 0.04), 0 8px 24px rgba(15, 32, 66, 0.06));
     }
     .footer-block-title {
       font-size: 20px;
       font-weight: 700;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       margin-bottom: 12px;
       line-height: 1.3;
       letter-spacing: -0.02em;
@@ -392,37 +533,39 @@
       gap: 10px;
       font-size: 14px;
       line-height: 1.55;
-      color: var(--color-secondary);
+      color: var(--color-secondary, #6E6E73);
     }
     .footer-ordered-list a {
-      color: var(--color-ink);
+      color: var(--color-accent, #0F2042);
       text-decoration: underline;
       text-underline-offset: 2px;
       word-break: break-all;
     }
     .footer-ordered-list a:hover {
-      color: var(--color-accent-hover);
+      color: var(--color-accent-hover, #1E3A6E);
     }
     .site-sign-off {
       text-align: center;
       padding-top: 4px;
       font-size: 15px;
       font-weight: 600;
-      color: var(--color-ink);
+      color: var(--color-ink, #0F2042);
       letter-spacing: 0;
     }
     @media (max-width: 399px) {
       .page-title { font-size: 30px; }
       .card-heading { font-size: 20px; }
+      .guide-card .card-heading { font-size: 19px; }
       body { font-size: 16px; }
       .card-line { font-size: 16px; }
+      .guide-para, .checklist-text { font-size: 15.5px; }
     }
     /* overflow fix: long official URLs inside 補充 must wrap at 375px */
     .supplement-content a {
+      color: var(--color-accent, #0F2042);
       overflow-wrap: anywhere;
       word-break: break-word;
     }
-
   </style>
 </head>
 <body>
@@ -432,12 +575,12 @@
     <!-- 頁首與導覽 -->
     <header class="site-header">
       <nav class="brand-nav-bar" aria-label="導覽">
-        <a href="../#knowledge" class="brand-nav-link" title="回電子名片小知識分頁">
+        <a href="../#rent" id="brandNavHome" class="brand-nav-link" title="回電子名片收租分頁">
           <img src="../assets/logo.png" alt="" width="32" height="32" class="brand-logo-img" aria-hidden="true">
           <span>翔買鶴厝</span>
         </a>
         <div class="brand-nav-actions">
-          <a href="../#knowledge" class="nav-back-pill">‹ 回小知識</a>
+          <a href="../#rent" id="navBackPill" class="nav-back-pill">‹ 回收租</a>
           <button type="button" class="theme-toggle" id="themeToggle" aria-label="切換深色模式" title="切換深色">
             <span class="theme-icon theme-icon-moon" aria-hidden="true">🌙</span>
             <span class="theme-icon theme-icon-sun" aria-hidden="true">☀️</span>
@@ -446,8 +589,8 @@
       </nav>
 
       <div class="header-hero">
-        <h1 class="page-title">收租</h1>
-        <p class="page-subtitle">給想在台中出租的屋主與準房東</p>
+        <h1 class="page-title">收租知識</h1>
+        <p class="page-subtitle">房東需知、一般出租、篩房客、公益出租人、社會住宅包租代管、所得稅算法</p>
       </div>
     </header>
 
@@ -476,6 +619,18 @@
           <li>
             <a href="#general" class="index-link">
               <span>一般出租</span>
+              <span class="index-arrow" aria-hidden="true">›</span>
+            </a>
+          </li>
+          <li>
+            <a href="#screening" class="index-link">
+              <span>篩房客</span>
+              <span class="index-arrow" aria-hidden="true">›</span>
+            </a>
+          </li>
+          <li>
+            <a href="#checklist" class="index-link">
+              <span>檢核清單</span>
               <span class="index-arrow" aria-hidden="true">›</span>
             </a>
           </li>
@@ -771,6 +926,275 @@
               </div>
             </details>
           </article>
+        </div>
+
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+
+      <!-- 篩房客 -->
+      <section class="theme-section" id="screening" aria-labelledby="sec-screening-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-screening-title">篩房客</h2>
+        </header>
+
+        <div class="cards-grid">
+          <article class="dark-card guide-card">
+            <p class="guide-para">這一段不是要替你打分數，而是把刊登、電話、帶看、核對身分、押金與簽約時，依法該注意的事排成順序。重點是條件先寫清楚、資料少而必要、契約用對的版本。</p>
+            <p class="guide-para">法律允許你確認對方是誰、租期與使用方式是否談得攏；但蒐集個人資料不能超出締結或履行租約所需，也不要用與居住無關的標籤去傷害人。住宅法並沒有寫出「因特定身分拒絕出租就一定受罰」的清單，所以本頁不把「限性別、限職業」寫成合法或違法的保證。</p>
+            <p class="guide-para">套房常碰到分租、人數、水電與共用空間的問題，這些要在廣告和契約裡寫清楚，不要等到簽約當天才補。</p>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="screening-listing-title">
+            <h3 class="card-heading" id="screening-listing-title">刊登時寫清楚條件</h3>
+            <p class="guide-para">廣告內容應與事實相符。面積、屋齡、樓層和法定用途如果與事實不符，承租人因信賴該廣告所受損害，媒體經營者在明知或可得而知時，會和出租人負連帶賠償責任。</p>
+            <p class="guide-para">定型化契約不得記載「廣告僅供參考」；廣告及相關附件視為契約的一部分。</p>
+            <p class="guide-para">請把和居住使用有關的條件寫清楚，例如：租金是否包含管理費或公共水電、計費方式、租期、是獨立套房還是分租、可住幾人、能不能遷入戶籍、轉租要不要事先書面同意、寵物與使用規範。沒寫清楚，後面電話和帶看很容易各說各話。</p>
+            <p class="guide-para">不得在契約記載承租人不得遷入戶籍，也不得記載承租人不得申請租金補貼。廣告條件不要和這些禁止事項打架。</p>
+            <p class="guide-para">住宅法第 53 條宣示居住為基本人權，內涵應參照兩公約。第 54 條保護的是已入住的住宅使用人，例如必要的無障礙修繕，以及因協助身心障礙者需要飼養導盲犬、導聾犬或肢體輔助犬。現行條文沒有列出「因特定身分拒絕出租即處罰」的構成要件，本頁不把「限男、限女」寫成一定合法或一定違法。刊登時請聚焦與居住使用有關的條件。</p>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：租賃住宅市場發展及管理條例第 13、9 條；內政部〈住宅租賃定型化契約應記載及不得記載事項〉應記載事項第 22 點、不得記載事項第 2、4、10 點；住宅法第 53、54 條｜查證日期：2026/12/01</p>
+            </div>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="screening-phone-title">
+            <h3 class="card-heading" id="screening-phone-title">電話初篩問題</h3>
+            <p class="guide-para">電話是用來核對廣告上已寫明的條件，不是用來一次要齊身分證字號或薪資單。</p>
+            <p class="guide-para">可以先問：預計什麼時候入住、會住幾個人、預計租多久、使用方式（是否只供居住）、是否了解管理費、水電與套房使用規範、轉租或加住其他人是否需要事先書面同意。</p>
+            <p class="guide-para">問題請和締結租約有關。病歷、醫療、基因、性生活、健康檢查及犯罪前科，原則上不得蒐集、處理或利用。</p>
+            <p class="guide-para">這一份沒有標準題庫，也不依回答打分。條件談不攏就據實說明，不要用與居住無關的語氣貶低對方。</p>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：個人資料保護法第 5、6 條；租賃住宅市場發展及管理條例第 9、13 條｜查證日期：2026/12/01</p>
+            </div>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="screening-viewing-title">
+            <h3 class="card-heading" id="screening-viewing-title">帶看時觀察</h3>
+            <p class="guide-para">帶看時核對現場是否和廣告一致，並讓雙方看到實際使用範圍、附屬設備與使用方式。之後簽約，這些內容應寫進租賃標的與「住宅租賃標的現況確認書」。</p>
+            <p class="guide-para">出租人應以合於約定居住使用的住宅交付承租人，並在租賃期間保持合於居住使用的狀態。修繕項目、範圍與聯絡方式，應在簽訂租賃契約前向承租人說明。</p>
+            <p class="guide-para">不屬於應設置火警自動警報設備的住宅場所，管理權人應設置並維護住宅用火災警報器。出租套房時，請在帶看時確認警報器是否已裝、功能是否正常。滅火器不是一般住宅出租的全國強制項目，本頁不寫成法定義務。</p>
+            <p class="guide-para">觀察是為了據實說明與之後點交，不是為了替房客打分數。看過的現況，請用照片或書面記下來，避免只靠記憶。</p>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：內政部〈住宅租賃定型化契約應記載及不得記載事項〉應記載事項第 2 點；租賃住宅市場發展及管理條例第 8、12、13 條；消防法第 2、6 條第 5 項；住宅用火災警報器設置辦法｜查證日期：2026/12/01</p>
+            </div>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="screening-id-title">
+            <h3 class="card-heading" id="screening-id-title">身分與收入確認</h3>
+            <p class="guide-para">承租人應於簽訂契約時，出示國民身分證或其他足資證明身分的文件，供出租人核對。契約也應記載雙方的姓名（名稱）、統一編號（身分證明文件編號）、戶籍或營業登記地址、通訊地址與聯絡電話。</p>
+            <p class="guide-para">房東蒐集、處理或利用個人資料，應有特定目的，且不得逾越必要範圍，並應與蒐集目的有正當合理的關聯。向對方蒐集時，應告知你是誰、蒐集目的、資料類別、利用期間、地區、對象與方式，以及對方依法可查詢、更正、刪除或停止利用等權利。</p>
+            <p class="guide-para">非公務機關（包含自行出租的自然人）蒐集或處理個人資料，須符合法律規定、與當事人有契約或類似契約關係並採取適當安全措施，或經當事人同意等情形之一。目的消失或期限屆滿時，應主動或依請求刪除、停止處理或利用；但因執行職務或業務所必須，或經當事人書面同意者，不在此限。</p>
+            <p class="guide-para">病歷、醫療、基因、性生活、健康檢查及犯罪前科，原則上不得蒐集。</p>
+            <p class="guide-para">法律沒有規定房東必須查核收入，也沒有公告「租金佔收入幾成才合格」的標準。若只是為了瞭解租金有沒有可能支付，請只在必要範圍內請對方說明或提供證明，不要順便蒐集無關資料，也不要把收入資料拿去他用。</p>
+            <p class="guide-para">本頁不提供評分或通過線。身分核對是為了確認契約當事人，不是為了蒐集愈多資料愈好。</p>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：內政部〈住宅租賃定型化契約應記載及不得記載事項〉應記載事項第 12、23 點；個人資料保護法第 5、6、8、11、19 條｜查證日期：2026/12/01</p>
+            </div>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="screening-deposit-title">
+            <h3 class="card-heading" id="screening-deposit-title">押金與保證人</h3>
+            <p class="guide-para">適用租賃住宅條例的居住租賃，押金不得逾二個月租金總額。押金是為了擔保租賃住宅的損害賠償及處理遺留物責任，預先支付的金錢。</p>
+            <p class="guide-para">租賃契約消滅，承租人返還住宅並清償契約所生債務時，出租人應返還押金，或抵充債務後把賸餘押金返還。</p>
+            <p class="guide-para">法律沒有規定必須找保證人。若雙方約定保證人，應寫進契約。契約若辦理公證，且公證書載明金錢債務應逕受強制執行，其效力才及於保證人。</p>
+            <p class="guide-para">細節可對照本頁既有圖卡「<a href="#card-1-3-title" class="inline-text-link">押金最多只能收兩個月</a>」（卡 1-3）。本節不重複稅務上的押金設算。</p>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：租賃住宅市場發展及管理條例第 3、7 條；內政部〈住宅租賃定型化契約應記載及不得記載事項〉應記載事項第 5、21 點｜查證日期：2026/12/01</p>
+            </div>
+          </article>
+
+          <article class="dark-card guide-card" aria-labelledby="screening-contract-title">
+            <h3 class="card-heading" id="screening-contract-title">簽約重點條款</h3>
+            <p class="guide-para">出租人與承租人間的租賃契約視為具消費關係，適用消費者保護法。以定型化契約出租時，應記載事項寫明：契約須經承租人攜回審閱，審閱期間至少三日；不得記載拋棄審閱期間。不要寫成「一定要滿三十日」。</p>
+            <p class="guide-para">租賃期間應至少三十日，才有本條例的適用，也才符合應記載事項對租賃期間的寫法。</p>
+            <p class="guide-para">契約應載明租賃標的與範圍、租期、租金與支付方式、押金、相關費用（含管理費由誰負擔）、修繕、終止、返還與點交。雙方各執一份契約正本。</p>
+            <p class="guide-para">不得記載的事項包括：拋棄審閱期間、廣告僅供參考、承租人不得申報租賃費用支出、不得遷入戶籍、應由出租人負擔的稅賦增加部分改由承租人負擔、免除或限制出租人故意不告知的瑕疵擔保責任、承租人須繳回契約書、通知僅以電話為之、違反強制或禁止規定，以及承租人不得申請租金補貼。應記載事項未寫進契約，依法仍可構成契約內容。</p>
+            <p class="guide-para">轉租應經出租人書面同意。租賃關係消滅時，應由雙方共同完成屋況及附屬設備點交。</p>
+            <p class="guide-para">法定終止事由、審閱期與點交的細節，可對照本頁既有圖卡「<a href="#card-1-2-title" class="inline-text-link">租約要給足審閱期</a>」（卡 1-2）、「<a href="#card-1-5-title" class="inline-text-link">終止、消防與稅籍要記</a>」（卡 1-5）。本節只整理簽約當下應核對的重點，不取代完整圖卡。</p>
+            <div class="card-footnote-box">
+              <p class="card-footnote-text">資料來源：租賃住宅市場發展及管理條例第 4、5、7、9、12 條；內政部〈住宅租賃定型化契約應記載及不得記載事項〉應記載事項第 1、2、3、4、5、6、12、15、21、22 點及不得記載事項第 1 至 10 點；消費者保護法第 11 條之 1｜查證日期：2026/12/01</p>
+            </div>
+          </article>
+        </div>
+
+        <div class="back-to-index-wrap">
+          <a href="#index" class="back-to-index-btn">回到索引 ↑</a>
+        </div>
+      </section>
+
+      <!-- 檢核清單 -->
+      <section class="theme-section" id="checklist" aria-labelledby="sec-checklist-title">
+        <header class="section-header">
+          <h2 class="section-title" id="sec-checklist-title">檢核清單</h2>
+        </header>
+
+        <div class="cards-grid">
+          <article class="dark-card guide-card">
+            <p class="guide-para">這份清單只是提醒你，從刊登到簽約有沒有做完這些步驟。它不會打分，不會顯示通過或未通過，也不會把勾選結果存到你的裝置以外，或送到任何地方。重新整理這個頁面後，勾選會回到未勾選。</p>
+          </article>
+
+          <div class="dark-card checklist-card" id="screeningChecklist">
+            <div class="checklist-group" role="group" aria-labelledby="chk-group-listing">
+              <h3 class="checklist-group-title" id="chk-group-listing">刊登</h3>
+              <ul class="checklist-items">
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">廣告的面積、樓層、用途和現況一致</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">租金、管理費與水電怎麼算，已經寫清楚</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">獨立套房或分租、可住人數，已經寫清楚</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">戶籍、轉租、寵物與使用規範，沒有和不得記載事項打架</span>
+                  </label>
+                </li>
+              </ul>
+            </div>
+
+            <div class="checklist-group" role="group" aria-labelledby="chk-group-phone">
+              <h3 class="checklist-group-title" id="chk-group-phone">電話</h3>
+              <ul class="checklist-items">
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">已核對入住時間、人數、租期與使用方式</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">沒有詢問病歷、醫療或犯罪前科等特種個人資料</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">還沒簽約前，沒有一次索取非必要的身分證字號或薪資明細</span>
+                  </label>
+                </li>
+              </ul>
+            </div>
+
+            <div class="checklist-group" role="group" aria-labelledby="chk-group-viewing">
+              <h3 class="checklist-group-title" id="chk-group-viewing">帶看</h3>
+              <ul class="checklist-items">
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">現場與廣告、預計寫進契約的範圍一致</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">已確認住宅用火災警報器有裝，且看起來能用</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">設備與現況已拍照或書面記下，之後可寫進現況確認書</span>
+                  </label>
+                </li>
+              </ul>
+            </div>
+
+            <div class="checklist-group" role="group" aria-labelledby="chk-group-id">
+              <h3 class="checklist-group-title" id="chk-group-id">身分與資料</h3>
+              <ul class="checklist-items">
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">簽約時有核對身分證明文件</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">只蒐集締結或履行租約必要的資料，並已告知蒐集目的</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">沒有蒐集特種個人資料，也沒有用本頁沒有的「通過分數」來決定</span>
+                  </label>
+                </li>
+              </ul>
+            </div>
+
+            <div class="checklist-group" role="group" aria-labelledby="chk-group-deposit">
+              <h3 class="checklist-group-title" id="chk-group-deposit">押金與保證人</h3>
+              <ul class="checklist-items">
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">押金沒有超過二個月租金總額</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">返還或抵充的時點，已在契約寫清楚</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">若有保證人，已寫進契約；若要辦理公證與逕受強制執行，已一併想過</span>
+                  </label>
+                </li>
+              </ul>
+            </div>
+
+            <div class="checklist-group" role="group" aria-labelledby="chk-group-contract">
+              <h3 class="checklist-group-title" id="chk-group-contract">簽約</h3>
+              <ul class="checklist-items">
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">已提供至少三日的契約審閱期，沒有約定拋棄審閱</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">租期、租金、費用、修繕、終止與點交都有寫進契約</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">雙方各執一份正本</span>
+                  </label>
+                </li>
+                <li>
+                  <label class="checklist-item">
+                    <input type="checkbox" class="checklist-input" autocomplete="off">
+                    <span class="checklist-text">沒有寫入不得記載的條款（例如禁止遷戶籍或禁止申請租金補貼）</span>
+                  </label>
+                </li>
+              </ul>
+            </div>
+
+            <div class="checklist-actions">
+              <button type="button" id="clearChecklistBtn" class="checklist-clear-btn">清除勾選</button>
+            </div>
+          </div>
         </div>
 
         <div class="back-to-index-wrap">
@@ -1237,12 +1661,68 @@
         </ol>
       </div>
 
+      <div>
+        <h2 class="footer-block-title">本次擴充資料來源（查證日期：2026/12/01）</h2>
+        <ol class="footer-ordered-list">
+          <li>租賃住宅市場發展及管理條例（修正日期 112/2/8）<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0060125" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0060125</a></li>
+          <li>內政部〈住宅租賃定型化契約應記載及不得記載事項〉（114/4/18 台內地字第 1140113583 號公告修正應記載事項第 18 點，自即日生效）內政部定型化契約專頁 <a href="https://www.moi.gov.tw/cl.aspx?n=16168" target="_blank" rel="noopener noreferrer">https://www.moi.gov.tw/cl.aspx?n=16168</a></li>
+          <li>個人資料保護法（修正日期 114/11/11；部分修正條文施行日期由行政院定之，本頁只引用既已施行的第 5、6、8、11、19 條）<a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=I0050021" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=I0050021</a></li>
+          <li>住宅法（修正日期 115/3/4）第 53、54 條 <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0070195" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?PCode=D0070195</a></li>
+          <li>消費者保護法 第 11 條之 1 <a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0170001&amp;flno=11-1" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=J0170001&amp;flno=11-1</a></li>
+          <li>消防法 第 2、6 條 <a href="https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120001&amp;flno=6" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawSingle.aspx?pcode=D0120001&amp;flno=6</a></li>
+          <li>住宅用火災警報器設置辦法 <a href="https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120046" target="_blank" rel="noopener noreferrer">https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=D0120046</a></li>
+        </ol>
+      </div>
+
       <div class="site-sign-off">翔買鶴厝</div>
     </footer>
 
   </div>
 
+  <script>
+    (function () {
+      try {
+        var params = new URLSearchParams(window.location.search);
+        var from = params.get("from");
+        var fromMap = {
+          rent: { text: "‹ 回收租", href: "../#rent", title: "回電子名片收租分頁" },
+          invest: { text: "‹ 回投資客", href: "../#invest", title: "回電子名片投資客分頁" },
+          tenant: { text: "‹ 回租客", href: "../#tenant", title: "回電子名片租客分頁" },
+          buy: { text: "‹ 回買房", href: "../#buy", title: "回電子名片買房分頁" },
+          sell: { text: "‹ 回賣房", href: "../#sell", title: "回電子名片賣房分頁" }
+        };
+        var target = (from && Object.prototype.hasOwnProperty.call(fromMap, from)) ? fromMap[from] : fromMap.rent;
+        var pill = document.getElementById("navBackPill");
+        var brandNav = document.getElementById("brandNavHome");
+        if (pill) {
+          pill.textContent = target.text;
+          pill.setAttribute("href", target.href);
+        }
+        if (brandNav) {
+          brandNav.setAttribute("href", target.href);
+          brandNav.setAttribute("title", target.title);
+        }
+      } catch (e) {}
+
+      function resetChecklist() {
+        var inputs = document.querySelectorAll("#screeningChecklist .checklist-input");
+        for (var i = 0; i < inputs.length; i++) {
+          inputs[i].checked = false;
+        }
+      }
+
+      resetChecklist();
+      window.addEventListener("pageshow", function () {
+        resetChecklist();
+      });
+
+      var clearBtn = document.getElementById("clearChecklistBtn");
+      if (clearBtn) {
+        clearBtn.addEventListener("click", resetChecklist);
+      }
+    })();
+  </script>
   <script src="../assets/theme.js"></script>
-<script data-goatcounter="https://alex15ander-ecard.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+  <script data-goatcounter="https://alex15ander-ecard.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
