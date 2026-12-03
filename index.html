@@ -4,17 +4,19 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>翔買鶴厝｜曾義翔・台中買房收租顧問</title>
-  <meta name="description" content="幫台中第一次買房、換屋，以及想用套房收租的人，在出價前算清楚投報和風險。">
+  <meta name="description" content="曾義翔｜台中買房、換屋與收租。出價前先比成交、算月付與現金流；買房與屋主諮詢可直接加 LINE。">
+  <link rel="canonical" href="https://alex15ander.github.io/ecard/">
+  <meta property="og:locale" content="zh_TW">
   <meta property="og:type" content="website">
   <meta property="og:title" content="翔買鶴厝｜曾義翔・台中買房收租顧問">
-  <meta property="og:description" content="幫台中第一次買房、換屋，以及想用套房收租的人，在出價前算清楚投報和風險。">
+  <meta property="og:description" content="曾義翔｜台中買房、換屋與收租。出價前先比成交、算月付與現金流；買房與屋主諮詢可直接加 LINE。">
   <meta property="og:url" content="https://alex15ander.github.io/ecard/">
   <meta property="og:image" content="https://alex15ander.github.io/ecard/assets/og-1200x630.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="翔買鶴厝｜曾義翔・台中買房收租顧問">
-  <meta name="twitter:description" content="幫台中第一次買房、換屋，以及想用套房收租的人，在出價前算清楚投報和風險。">
+  <meta name="twitter:description" content="曾義翔｜台中買房、換屋與收租。出價前先比成交、算月付與現金流；買房與屋主諮詢可直接加 LINE。">
   <meta name="twitter:image" content="https://alex15ander.github.io/ecard/assets/og-1200x630.jpg">
   <meta name="theme-color" content="#F5F5F7">
   <script>
@@ -276,27 +278,51 @@
       text-wrap: pretty;
     }
 
-    .hero-intro {
-      width: 100%;
-      background-color: var(--color-surface);
-      border-radius: var(--radius-group);
-      padding: 12px 14px;
-      margin-bottom: 14px;
-      font-size: 13.5px;
-      line-height: 1.58;
-      color: var(--color-ink);
-      text-align: left;
+    .profile .one-liner {
+      margin-bottom: 6px;
+      font-size: clamp(1.18rem, 5.4vw, 1.55rem);
+      font-weight: 750;
+    }
+    .hero-support {
+      margin: 0 auto 16px;
+      max-width: 26em;
+      color: var(--color-secondary);
+      font-size: 0.9375rem;
+      line-height: 1.6;
       text-wrap: pretty;
+    }
+    .quick-actions { width: 100%; }
+    .quick-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 8px;
+    }
+    .quick-link {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 46px;
+      text-align: center;
+      padding: 7px 8px;
+      border: 1px solid var(--color-separator);
+      border-radius: var(--radius-btn);
+      background: var(--color-surface);
+      color: var(--color-accent);
+      font-size: 0.9375rem;
+      font-weight: 650;
+      text-decoration: none;
+    }
+    .quick-link:hover { background: var(--color-accent-soft); }
+    .contact-actions { margin-bottom: 14px; }
+    .contact-actions .service-hours { font-size: 0.875rem; max-width: none; }
+    #contact { scroll-margin-top: var(--contact-offset, 118px); }
+    #contact:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+    @media (max-width: 350px) {
+      .quick-grid { grid-template-columns: 1fr; }
     }
 
-    .hero-hook {
-      font-size: 14px;
-      font-weight: 600;
-      color: var(--color-ink);
-      line-height: 1.4;
-      margin-bottom: 8px;
-      text-wrap: pretty;
-    }
+
 
     .primary-cta {
       display: inline-flex;
@@ -797,10 +823,6 @@
       }
       .person-name { font-size: 32px; }
       .one-liner { font-size: 16px; }
-      .hero-intro {
-        padding: 16px 18px;
-        font-size: 14.5px;
-      }
       .about-card {
         padding: 22px 24px;
       }
@@ -825,14 +847,18 @@
       </div>
       <h1 class="person-name" id="personName">曾義翔</h1>
       <p class="brand-line" id="brandLine">翔買鶴厝｜台中買房收租顧問</p>
-      <p class="one-liner" id="oneLiner">幫台中第一次買房、換屋，以及想用套房收租的人，在出價前算清楚投報和風險</p>
-      <p class="hero-intro">股票變動大，想買間套房收租做資產配置，卻不知道會不會賺？我是曾義翔，自己也在台中買房收租。第一次買北區中國醫附近的套房時，只用年租金除以總價，算出投報 5.5%，扣掉房貸、空租和維護後只剩 4.5%。後來重新談價買進，現在每月有 1 萬多元正現金流。所以在你下斡旋前，我會先幫你算清楚三件事：真實投報率、每月現金流、這區好不好租。</p>
-      <p class="hero-hook">想知道你看中的這間收租划不划算？</p>
-      <a class="primary-cta" href="https://line.me/R/ti/p/@825gowqf" target="_blank" rel="noopener noreferrer" title="加入 LINE@ 問投報" data-goatcounter-click="點擊-首屏LINE@問投報">
+      <p class="one-liner" id="oneLiner">買房先比價，收租先算帳</p>
+      <p class="hero-support">在台中買房、換屋或收租？先用實價登錄比行情，再算月付、空租和現金流。</p>
+      <div class="quick-actions">
+      <a class="primary-cta" data-contact-line href="https://line.me/R/ti/p/@825gowqf" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-首屏LINE@問投報">
         <svg class="primary-cta-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.365 9.863c.349.03.623.313.623.66v2.955c0 .347-.274.63-.623.66l-.087.006H16.89v1.272h2.388c.349.03.623.313.623.66v.147c0 .348-.274.63-.623.66l-.088.006h-3.235c-.382 0-.692-.31-.692-.692V10.555c0-.382.31-.692.692-.692h3.41zm-6.289 0c.382 0 .692.31.692.692v5.698c0 .382-.31.692-.692.692-.382 0-.692-.31-.692-.692v-5.698c0-.382.31-.692.692-.692zm-2.88 0c.349.03.623.313.623.66v5.526c0 .348-.274.63-.623.66l-.088.006c-.22 0-.414-.1-.539-.257l-2.616-3.693v3.112c0 .348-.274.63-.623.66l-.088.006c-.349-.03-.623-.313-.623-.66V10.555c0-.348.274-.63.623-.66l.088-.006c.22 0 .414.1.539.257l2.616 3.693v-3.112c0-.348.274-.63.623-.66l.088-.006zm-6.423 0c.382 0 .692.31.692.692v5.698c0 .382-.31.692-.692.692h-.088c-.349-.03-.623-.313-.623-.66V10.555c0-.382.31-.692.692-.692h.019zM12 2C6.477 2 2 6.012 2 10.963c0 2.923 1.56 5.518 3.963 7.085.155.101.25.275.25.465 0 .04-.004.08-.014.12l-.469 1.724c-.07.257.172.483.415.388l2.36-.925c.148-.058.313-.051.455.02C9.972 20.25 10.97 20.4 12 20.4c5.523 0 10-4.012 10-8.963C22 6.487 17.523 2 12 2z"/></svg>
-        <span>用 LINE 問投報</span>
+        <span>用 LINE 問買房／收租</span>
       </a>
-      <p class="service-hours">週一至週五 10:00–18:00；服務時間以外可留言，最慢於下一個服務時間回覆</p>
+        <div class="quick-grid">
+          <a class="quick-link" data-owner-line href="https://line.me/ti/p/omdeW4oKS0" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-首屏屋主LINE">屋主賣房諮詢</a>
+          <a class="quick-link" href="tseng-yi-hsiang.vcf" download data-goatcounter-click="點擊-首屏儲存名片">儲存電子名片</a>
+        </div>
+      </div>
       <div class="disclosure disclosure-hero" aria-label="不動產經紀業與營業員資訊">
         <p class="disclosure-franchise">永慶房屋 14期崇德敦和加盟店</p>
         <p>聚宸不動產有限公司</p>
@@ -1109,22 +1135,18 @@
       </section>
 
       <section class="pane" id="pane-contact" role="tabpanel" aria-labelledby="tab-contact">
-        <h2 class="pane-title">聯絡我</h2>
-        <p class="contact-guide">有問題先用 LINE@ 問「投報」。也可以用 Email 或社群找我。已經有房子要賣，請到<button type="button" class="inline-tab-link" data-jump-tab="sell">「賣房」分頁</button>的屋主專區。</p>
-        <div class="group" id="list-contact">
-          <a class="cell is-link" href="https://line.me/R/ti/p/@825gowqf" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-LINE@">
-            <div class="cell-body">
-              <div class="cell-title">LINE@</div>
-              <div class="cell-desc">問「投報」</div>
-            </div>
-            <span class="chevron" aria-hidden="true"></span>
-          </a>
-          <div class="cell cell-hours">
-            <div class="cell-body">
-              <div class="cell-title">服務時間</div>
-              <div class="cell-desc">週一至週五 10:00–18:00；服務時間以外可留言，最慢於下一個服務時間回覆</div>
-            </div>
+        <h2 class="pane-title" id="contact" tabindex="-1">聯絡曾義翔</h2>
+        <p class="contact-guide">買房或收租：可先貼物件連結，告訴我你想估行情、算月付，還是看收租現金流。屋主想賣房，請走屋主專用 LINE。</p>
+        <div class="contact-actions">
+          <a class="primary-cta" data-contact-line href="https://line.me/R/ti/p/@825gowqf" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-LINE@">用 LINE 問買房／收租</a>
+          <div class="quick-grid">
+            <a class="quick-link" data-owner-line href="https://line.me/ti/p/omdeW4oKS0" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-聯絡頁屋主LINE">屋主賣房諮詢</a>
+            <a class="quick-link" href="tseng-yi-hsiang.vcf" download data-goatcounter-click="點擊-聯絡頁儲存名片">儲存電子名片</a>
           </div>
+          <p class="service-hours">週一至週五 10:00–18:00；服務時間以外可留言，最慢於下一個服務時間回覆。</p>
+        </div>
+        <h3 class="section-label">Email 和社群</h3>
+        <div class="group" id="list-contact">
           <a class="cell is-link" href="mailto:alex15ander.tseng@gmail.com" data-goatcounter-click="點擊-Email">
             <div class="cell-body">
               <div class="cell-title">Email</div>
@@ -1157,16 +1179,14 @@
     <section class="about-section" id="about" aria-labelledby="aboutHeading">
       <h2 class="section-label" id="aboutHeading">關於我</h2>
       <div class="about-card">
-        <p>股票變動大，想資產配置買間套房收租，卻不知道這間到底會不會賺？</p>
-        <p>我是曾義翔，自己也在台中買房收租。<br>當初我第一次買在北區中國醫附近的華廈電梯套房時，一開始只拿年租金除以總價去算，投報有5.5%，加進房貸、空租和維護費用之後變成4.5%，還好後來有經驗的同事一步一步算給我聽，調整出價後，現在每月實際正現金流有1萬多元。</p>
-        <p>也因為自己踩過這些數字的坑，我寧願在你下斡旋前，先把醜話跟風險攤開來講清楚。</p>
-        <p>現在每個想第一次買房收租的台中人來找我，我都會先幫他算清楚三件事：</p>
+        <p>我也在台中買房收租。第一次看北區中國醫附近的套房時，我只拿年租金除以總價，以為這樣就算完了。後來把空租、維護和房貸一起列進試算，才發現原本的出價並不划算。</p>
+        <p>所以在你下斡旋前，我會和你一起看三件事：</p>
         <ol class="about-list">
-          <li>扣掉持有成本後的真實投報率</li>
-          <li>扣掉房貸本利後的每月現金流</li>
-          <li>這區租客多不多、到底好不好租</li>
+          <li>扣除空租、維護等營運成本後的淨租金投報率</li>
+          <li>扣除房貸本息後，每月還剩多少現金流</li>
+          <li>附近的租金行情，以及空租時能不能負擔</li>
         </ol>
-        <p class="about-closing">買一間算得過來的房，一定要算清楚再出價，買了才睡得著。</p>
+        <p class="about-closing">先算清楚，再決定值不值得出價。</p>
       </div>
     </section>
 
@@ -1187,11 +1207,11 @@
       profile: {
         name: "曾義翔",
         brand: "翔買鶴厝｜台中買房收租顧問",
-        tagline: "幫台中第一次買房、換屋，以及想用套房收租的人，在出價前算清楚投報和風險",
+        tagline: "買房先比價，收租先算帳",
         photo: "",
         blurbs: {
           shop: "不動產相關書籍準備中，上架後會放在這裡。",
-          contact: "用 LINE 問投報，或用你習慣的方式找我。"
+          contact: "買房、收租與屋主賣房，有各自的聯絡入口。"
         }
       },
       links: [
@@ -1235,8 +1255,8 @@
       var CACHE_VERSION = 14;
       var CACHE_KEY = "ecard-sheet-cache-v" + CACHE_VERSION + ":" + SHEET_ID;
 
-      var APPROVED_TAGLINE = "幫台中第一次買房、換屋，以及想用套房收租的人，在出價前算清楚投報和風險";
-      var SERVICE_HOURS_TEXT = "週一至週五 10:00–18:00；服務時間以外可留言，最慢於下一個服務時間回覆";
+      var APPROVED_TAGLINE = "買房先比價，收租先算帳";
+      var LEGACY_TAGLINE = "幫台中第一次買房、換屋，以及想用套房收租的人，在出價前算清楚投報和風險";
       var OWNER_LINE_URL = "https://line.me/ti/p/omdeW4oKS0";
       var OWNER_LINE_FALLBACK = {
         tab: "聯絡我",
@@ -1266,10 +1286,10 @@
         sell: "想了解賣掉能拿多少、開價或賣房流程，看這裡。",
         rent: "已經在當房東，查租金、稅費或收租注意事項。",
         tenant: "在找房子或已經在租，先核對租金與租屋注意事項。",
-        contact: "用 LINE 問投報，或用你習慣的方式找我。",
+        contact: "買房、收租與屋主賣房，有各自的聯絡入口。",
         shop: "不動產相關書籍準備中，上架後會放在這裡。"
       };
-      var DEPRECATED_CONTACT_BLURB = "有買房、賣房或收租的問題，選一個你習慣的方式找我。";
+      var LEGACY_CONTACT_BLURBS = ["有買房、賣房或收租的問題，選一個你習慣的方式找我。", "用 LINE 問投報，或用你習慣的方式找我。"];
       var PLACEHOLDERS = {
         shop: { title: "不動產相關書籍，即將上架", desc: "之後會在這裡放買賣房、收租相關的出版內容，上架後再通知你。" },
         knowledge: { title: "文章準備中", desc: "之後會在這裡放買房、賣房、收租相關的知識內容。" },
@@ -1452,7 +1472,7 @@
           text = textOf((currentBlurbs || {}).shop || TAB_BLURBS.shop);
         } else if (currentTabId === "contact") {
           var rawContact = textOf((currentBlurbs || {}).contact || "");
-          text = (!rawContact || rawContact === DEPRECATED_CONTACT_BLURB)
+          text = (!rawContact || LEGACY_CONTACT_BLURBS.indexOf(rawContact) !== -1)
             ? TAB_BLURBS.contact
             : rawContact;
         } else {
@@ -1563,7 +1583,7 @@
         var name = textOf(profile.name) || "曾義翔";
         var brand = textOf(profile.brand) || "翔買鶴厝｜台中買房收租顧問";
         var rawTagline = textOf(profile.tagline);
-        var tagline = (!rawTagline || rawTagline.indexOf("第一次投資") !== -1) ? APPROVED_TAGLINE : rawTagline;
+        var tagline = (!rawTagline || rawTagline.replace(/[。！]$/, "") === LEGACY_TAGLINE || rawTagline.indexOf("第一次投資") !== -1) ? APPROVED_TAGLINE : rawTagline;
 
         setText(document.getElementById("personName"), name);
         setText(document.getElementById("brandLine"), brand);
@@ -1640,27 +1660,6 @@
           el.appendChild(chev);
         }
         host.appendChild(el);
-      }
-
-      function appendServiceHoursCell(host) {
-        var row = document.createElement("div");
-        row.className = "cell cell-hours";
-        var box = document.createElement("div");
-        box.className = "icon-box";
-        box.appendChild(clockIcon());
-        row.appendChild(box);
-        var body = document.createElement("div");
-        body.className = "cell-body";
-        var title = document.createElement("div");
-        title.className = "cell-title";
-        title.textContent = "服務時間";
-        var desc = document.createElement("div");
-        desc.className = "cell-desc";
-        desc.textContent = SERVICE_HOURS_TEXT;
-        body.appendChild(title);
-        body.appendChild(desc);
-        row.appendChild(body);
-        host.appendChild(row);
       }
 
       function fillHost(hostId, items, kind) {
@@ -1779,27 +1778,31 @@
         host.appendChild(note);
       }
 
-      function renderContactList(items) {
+      function validLine(url) {
+        try {
+          var link = new URL(url);
+          return link.protocol === "https:" && link.hostname === "line.me";
+        } catch (e) { return false; }
+      }
+
+      function renderContactList(items, owner) {
+        var firstLine = items.find(function (item) { return validLine(item.url); });
+        document.querySelectorAll("[data-contact-line]").forEach(function (a) {
+          a.href = firstLine ? firstLine.url : "https://line.me/R/ti/p/@825gowqf";
+        });
+        document.querySelectorAll("[data-owner-line]").forEach(function (a) {
+          a.href = owner && validLine(owner.url) ? owner.url : OWNER_LINE_URL;
+        });
+        var others = items.filter(function (item) { return item !== firstLine; });
+        if (!others.length) {
+          others = normalizeData(window.ECARD_FALLBACK).links.filter(function (item) {
+            return item.tab === "聯絡我" && !validLine(item.url);
+          });
+        }
         var host = document.getElementById("list-contact");
         if (!host) return;
         host.textContent = "";
-        if (!items.length) {
-          host.className = "";
-          host.appendChild(emptyState("contact"));
-          return;
-        }
-        host.className = "group";
-        var hoursInserted = false;
-        items.forEach(function (item) {
-          appendCell(host, item, "contact");
-          if (!hoursInserted && String(item.url || "").toLowerCase().indexOf("line.me") !== -1) {
-            appendServiceHoursCell(host);
-            hoursInserted = true;
-          }
-        });
-        if (!hoursInserted) {
-          appendServiceHoursCell(host);
-        }
+        others.forEach(function (item) { appendCell(host, item, "contact"); });
       }
 
       function renderLists(links) {
@@ -1873,7 +1876,7 @@
         renderSellOwner(ownerLineItem);
 
         fillHost("list-shop", shop, "shop");
-        renderContactList(contact);
+        renderContactList(contact, ownerLineItem);
 
         if (window.goatcounter && typeof window.goatcounter.bind_events === "function") {
           window.goatcounter.bind_events();
@@ -2015,9 +2018,21 @@
         }
       }
 
+      function revealContact(focus) {
+        var heading = document.getElementById("contact");
+        var nav = document.querySelector(".tabs-wrap");
+        if (nav && getComputedStyle(nav).position === "sticky") {
+          heading.style.setProperty("--contact-offset", (nav.offsetHeight + 14) + "px");
+        }
+        if (focus) heading.focus({ preventScroll: true });
+        heading.scrollIntoView({ block: "start" });
+      }
+
       document.querySelectorAll(".tabs-wrap [data-tab]").forEach(function (btn) {
         btn.addEventListener("click", function () {
-          switchTab(btn.getAttribute("data-tab"), true);
+          var tab = btn.getAttribute("data-tab");
+          switchTab(tab, true);
+          if (tab === "contact") revealContact(true);
         });
       });
 
@@ -2040,6 +2055,7 @@
           var raw = window.location.hash.replace(/^#/, "");
           try { raw = decodeURIComponent(raw); } catch (e) {}
           switchTab(id, raw !== id);
+          if (id === "contact") revealContact(false);
         }
       });
       var initial = resolveTab(window.location.hash);
@@ -2056,6 +2072,11 @@
 
       var applied = readCache() || window.ECARD_FALLBACK;
       applyData(applied, applied === window.ECARD_FALLBACK ? "fallback" : "cache");
+      if (initial === "contact") {
+        requestAnimationFrame(function () {
+          if (currentTabId === "contact") revealContact(false);
+        });
+      }
 
       loadSheet().then(function (data) {
         if (!dataEquals(data, applied)) {
