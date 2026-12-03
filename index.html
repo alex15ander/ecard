@@ -316,7 +316,8 @@
     .quick-link:hover { background: var(--color-accent-soft); }
     .contact-actions { margin-bottom: 14px; }
     .contact-actions .service-hours { font-size: 0.875rem; max-width: none; }
-    #contact, #rental-example { scroll-margin-top: var(--contact-offset, 118px); }
+    #contact { scroll-margin-top: var(--contact-offset, 118px); }
+    #rental-example { scroll-margin-top: calc(var(--contact-offset, 118px) + 40px); }
     #contact:focus-visible, #rental-example:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
     .rental-example {
       margin: 22px 0 26px;
