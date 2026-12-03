@@ -372,7 +372,16 @@
     .case-details ul { margin: 0 0 10px; padding-left: 1.35em; font-size: 0.9375rem; line-height: 1.55; }
     .case-details li + li { margin-top: 6px; }
     .case-note { margin: 8px 0 14px; font-size: 0.875rem; color: var(--color-secondary); }
-    .rent-case-link { margin: 0 0 14px; }
+    .rent-case-link { margin: 12px 0 20px; }
+    .featured-title {
+      color: var(--color-accent);
+      font-size: 1rem;
+      font-weight: 700;
+      scroll-margin-top: var(--contact-offset, 130px);
+    }
+    .secondary-tools { margin-top: 22px; }
+    .secondary-tools[hidden] { display: none; }
+    .secondary-tools + .section-label { margin-top: 22px; }
     @media (max-width: 350px) {
       .quick-grid { grid-template-columns: 1fr; }
     }
@@ -980,7 +989,7 @@
     <main class="main">
       <section class="pane is-active" id="pane-buy" role="tabpanel" aria-labelledby="tab-buy">
         <h2 class="pane-title">買房</h2>
-        <h3 class="section-label">主打工具</h3>
+        <h3 class="section-label featured-title" id="featured-buy">主打工具</h3>
         <div class="group" id="list-buy-featured">
           <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/price-check/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-開價合不合理">
             <div class="cell-body">
@@ -989,36 +998,15 @@
             </div>
             <span class="chevron" aria-hidden="true"></span>
           </a>
-          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/rental-calculator" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-套房租金投報率">
+          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/affordability/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-我買得起多少">
             <div class="cell-body">
-              <div class="cell-title">套房租金投報率</div>
-              <div class="cell-desc">一鍵試算</div>
+              <div class="cell-title">我買得起多少</div>
+              <div class="cell-desc">頭期款與月付試算</div>
             </div>
             <span class="chevron" aria-hidden="true"></span>
           </a>
         </div>
 
-        <section class="rental-example" aria-labelledby="rental-example">
-          <span class="case-label">試算示意 · 非真實成交</span>
-          <h3 id="rental-example" tabindex="-1">月租有 14,500 元，最後每月剩多少？</h3>
-          <p class="case-assumptions">假設成交 360 萬元、買入費用 10 萬元，一年空租 1 個月、營運支出 27,500 元。房貸 252 萬元，假設利率 2.5%、30 年本息平均攤還。</p>
-          <dl class="case-metrics">
-            <div><dt>毛租金投報率</dt><dd>4.83%</dd></div>
-            <div><dt>淨租金投報率</dt><dd>3.57%</dd></div>
-            <div><dt>扣掉房貸後，平均每月</dt><dd>約 +1,043 元</dd></div>
-          </dl>
-          <p class="case-sensitivity"><strong>多空租 1 個月呢？</strong> 若其他條件不變，平均每月會變成<strong>約負 165 元</strong>。租金沒降，只是少租一個月，就從正轉負。</p>
-          <details class="case-details">
-            <summary>看數字怎麼算</summary>
-            <ul>
-              <li>毛投報用滿租年租金 174,000 元 ÷ 成交價 360 萬元。</li>
-              <li>淨投報用實收租金 159,500 元 − 營運支出 27,500 元，剩 132,000 元，再 ÷ 含買入費用的總成本 370 萬元。</li>
-              <li>現金流用 132,000 元 ÷ 12 個月，再扣約 9,957 元的房貸本息。空租 2 個月時，年淨租金降至 117,500 元。</li>
-            </ul>
-          </details>
-          <p class="case-note">金額均為新臺幣。假設營運支出含例行維護、管理及持有稅費；未計租金所得稅、大修或出售成本。數字並非當地行情、貸款報價或收益承諾。</p>
-          <a class="quick-link" data-contact-line href="https://line.me/R/ti/p/@825gowqf" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-收租試算案例LINE">貼物件連結，用 LINE 問試算</a>
-        </section>
         <h3 class="section-label">小知識</h3>
         <div class="knowledge-block" id="list-buy-knowledge">
           <div class="group">
@@ -1042,71 +1030,87 @@
           </div>
         </div>
 
-        <h3 class="section-label">更多工具</h3>
-        <div class="group" id="list-buy-tools">
-          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/?d=南屯區" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-全台中實價登錄">
-            <div class="cell-body">
-              <div class="cell-title">全台中實價登錄</div>
-              <div class="cell-desc">趨勢查詢</div>
-            </div>
-            <span class="chevron" aria-hidden="true"></span>
-          </a>
-          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/affordability/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-我買得起多少">
-            <div class="cell-body">
-              <div class="cell-title">我買得起多少</div>
-              <div class="cell-desc">頭期款與月付試算</div>
-            </div>
-            <span class="chevron" aria-hidden="true"></span>
-          </a>
-          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/districts/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-台中行政區速查">
-            <div class="cell-body">
-              <div class="cell-title">台中行政區速查</div>
-              <div class="cell-desc">八區人口、行情與建設</div>
-            </div>
-            <span class="chevron" aria-hidden="true"></span>
-          </a>
-          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/population/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-全台／台中人口">
-            <div class="cell-body">
-              <div class="cell-title">全台／台中人口</div>
-              <div class="cell-desc">統計查詢</div>
-            </div>
-            <span class="chevron" aria-hidden="true"></span>
-          </a>
-          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/rent-check/?from=invest" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-租金合不合理">
-            <div class="cell-body">
-              <div class="cell-title">租金合不合理</div>
-              <div class="cell-desc">看月租落在近期登錄的哪裡</div>
-            </div>
-            <span class="chevron" aria-hidden="true"></span>
-          </a>
-          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/tax-calculator" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-房東稅費試算">
-            <div class="cell-body">
-              <div class="cell-title">房東稅費試算</div>
-              <div class="cell-desc">簡易版 &amp; 詳細版</div>
-            </div>
-            <span class="chevron" aria-hidden="true"></span>
-          </a>
-          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/finance-model" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-毛投報 &amp; 現金投報">
-            <div class="cell-body">
-              <div class="cell-title">毛投報 &amp; 現金投報</div>
-              <div class="cell-desc">相對關係圖表</div>
-            </div>
-            <span class="chevron" aria-hidden="true"></span>
-          </a>
-        </div>
+        <section class="rental-example" aria-labelledby="rental-example">
+          <span class="case-label">試算示意 · 非真實成交</span>
+          <h3 id="rental-example" tabindex="-1">月租有 14,500 元，最後每月剩多少？</h3>
+          <p class="case-assumptions">假設成交 360 萬元、買入費用 10 萬元，一年空租 1 個月、營運支出 27,500 元。房貸 252 萬元，假設利率 2.5%、30 年本息平均攤還。</p>
+          <dl class="case-metrics">
+            <div><dt>毛租金投報率</dt><dd>4.83%</dd></div>
+            <div><dt>淨租金投報率</dt><dd>3.57%</dd></div>
+            <div><dt>扣掉房貸後，平均每月</dt><dd>約 +1,043 元</dd></div>
+          </dl>
+          <p class="case-sensitivity"><strong>多空租 1 個月呢？</strong> 若其他條件不變，平均每月會變成<strong>約負 165 元</strong>。租金沒降，只是少租一個月，就從正轉負。</p>
+          <details class="case-details">
+            <summary>看數字怎麼算</summary>
+            <ul>
+              <li>毛投報用滿租年租金 174,000 元 ÷ 成交價 360 萬元。</li>
+              <li>淨投報用實收租金 159,500 元 − 營運支出 27,500 元，剩 132,000 元，再 ÷ 含買入費用的總成本 370 萬元。</li>
+              <li>現金流用 132,000 元 ÷ 12 個月，再扣約 9,957 元的房貸本息。空租 2 個月時，年淨租金降至 117,500 元。</li>
+            </ul>
+          </details>
+          <p class="case-note">金額均為新臺幣。假設營運支出含例行維護、管理及持有稅費；未計租金所得稅、大修或出售成本。數字並非當地行情、貸款報價或收益承諾。</p>
+          <a class="quick-link" data-contact-line href="https://line.me/R/ti/p/@825gowqf" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-收租試算案例LINE">貼物件連結，用 LINE 問試算</a>
+        </section>
+        <section class="secondary-tools" id="more-buy">
+          <h3 class="section-label">其他工具</h3>
+          <div class="group" id="list-buy-tools">
+            <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/rental-calculator" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-套房租金投報率">
+              <div class="cell-body">
+                <div class="cell-title">套房租金投報率</div>
+                <div class="cell-desc">一鍵試算</div>
+              </div>
+              <span class="chevron" aria-hidden="true"></span>
+            </a>
+            <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/?d=南屯區" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-全台中實價登錄">
+              <div class="cell-body">
+                <div class="cell-title">全台中實價登錄</div>
+                <div class="cell-desc">趨勢查詢</div>
+              </div>
+              <span class="chevron" aria-hidden="true"></span>
+            </a>
+            <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/districts/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-台中行政區速查">
+              <div class="cell-body">
+                <div class="cell-title">台中行政區速查</div>
+                <div class="cell-desc">八區人口、行情與建設</div>
+              </div>
+              <span class="chevron" aria-hidden="true"></span>
+            </a>
+            <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/population/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-全台／台中人口">
+              <div class="cell-body">
+                <div class="cell-title">全台／台中人口</div>
+                <div class="cell-desc">統計查詢</div>
+              </div>
+              <span class="chevron" aria-hidden="true"></span>
+            </a>
+            <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/rent-check/?from=invest" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-租金合不合理">
+              <div class="cell-body">
+                <div class="cell-title">租金合不合理</div>
+                <div class="cell-desc">看月租落在近期登錄的哪裡</div>
+              </div>
+              <span class="chevron" aria-hidden="true"></span>
+            </a>
+            <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/tax-calculator" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-房東稅費試算">
+              <div class="cell-body">
+                <div class="cell-title">房東稅費試算</div>
+                <div class="cell-desc">簡易版 &amp; 詳細版</div>
+              </div>
+              <span class="chevron" aria-hidden="true"></span>
+            </a>
+            <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/finance-model" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-毛投報 &amp; 現金投報">
+              <div class="cell-body">
+                <div class="cell-title">毛投報 &amp; 現金投報</div>
+                <div class="cell-desc">相對關係圖表</div>
+              </div>
+              <span class="chevron" aria-hidden="true"></span>
+            </a>
+          </div>
+        </section>
       </section>
 
       <section class="pane" id="pane-sell" role="tabpanel" aria-labelledby="tab-sell">
         <h2 class="pane-title">賣房</h2>
-        <h3 class="section-label">小工具</h3>
-        <div class="group" id="list-sell-tools">
-          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/?d=南屯區" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-全台中實價登錄">
-            <div class="cell-body">
-              <div class="cell-title">全台中實價登錄</div>
-              <div class="cell-desc">趨勢查詢</div>
-            </div>
-            <span class="chevron" aria-hidden="true"></span>
-          </a>
+        <h3 class="section-label featured-title" id="featured-sell">主打工具</h3>
+        <div class="group" id="list-sell-featured">
           <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/price-check/?from=sell" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-開價合不合理">
             <div class="cell-body">
               <div class="cell-title">開價合不合理</div>
@@ -1118,13 +1122,6 @@
             <div class="cell-body">
               <div class="cell-title">賣掉實拿多少</div>
               <div class="cell-desc">先算賣掉後大概能拿走多少現金</div>
-            </div>
-            <span class="chevron" aria-hidden="true"></span>
-          </a>
-          <a class="cell is-link" href="https://alex15ander.github.io/sale-sheet/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-售資產生器">
-            <div class="cell-body">
-              <div class="cell-title">售資產生器</div>
-              <div class="cell-desc">貼上物件連結</div>
             </div>
             <span class="chevron" aria-hidden="true"></span>
           </a>
@@ -1140,6 +1137,25 @@
             <span class="cell-meta">閱讀 ›</span>
           </a>
         </div>
+        <section class="secondary-tools" id="more-sell">
+          <h3 class="section-label">其他工具</h3>
+          <div class="group" id="list-sell-tools">
+            <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/?d=南屯區" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-全台中實價登錄">
+              <div class="cell-body">
+                <div class="cell-title">全台中實價登錄</div>
+                <div class="cell-desc">趨勢查詢</div>
+              </div>
+              <span class="chevron" aria-hidden="true"></span>
+            </a>
+            <a class="cell is-link" href="https://alex15ander.github.io/sale-sheet/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-售資產生器">
+              <div class="cell-body">
+                <div class="cell-title">售資產生器</div>
+                <div class="cell-desc">貼上物件連結</div>
+              </div>
+              <span class="chevron" aria-hidden="true"></span>
+            </a>
+          </div>
+        </section>
         <h3 class="section-label">屋主專區</h3>
         <div id="list-sell-owner">
           <div class="group">
@@ -1160,20 +1176,12 @@
 
       <section class="pane" id="pane-rent" role="tabpanel" aria-labelledby="tab-rent">
         <h2 class="pane-title">收租</h2>
-        <a class="quick-link rent-case-link" href="#rental-example">看一間房的收租試算</a>
-        <h3 class="section-label">小工具</h3>
-        <div class="group" id="list-rent-tools">
-          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/population/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-全台／台中人口">
+        <h3 class="section-label featured-title" id="featured-rent">主打工具</h3>
+        <div class="group" id="list-rent-featured">
+          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/rental-calculator" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-套房租金投報率">
             <div class="cell-body">
-              <div class="cell-title">全台／台中人口</div>
-              <div class="cell-desc">統計查詢</div>
-            </div>
-            <span class="chevron" aria-hidden="true"></span>
-          </a>
-          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/rent-lookup/?from=rent" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-台中租金查詢">
-            <div class="cell-body">
-              <div class="cell-title">台中租金查詢</div>
-              <div class="cell-desc">八區與路段近一年租金</div>
+              <div class="cell-title">套房租金投報率</div>
+              <div class="cell-desc">一鍵試算</div>
             </div>
             <span class="chevron" aria-hidden="true"></span>
           </a>
@@ -1184,21 +1192,8 @@
             </div>
             <span class="chevron" aria-hidden="true"></span>
           </a>
-          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/rental-calculator" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-套房租金投報率">
-            <div class="cell-body">
-              <div class="cell-title">套房租金投報率</div>
-              <div class="cell-desc">一鍵試算</div>
-            </div>
-            <span class="chevron" aria-hidden="true"></span>
-          </a>
-          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/tax-calculator" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-房東稅費試算">
-            <div class="cell-body">
-              <div class="cell-title">房東稅費試算</div>
-              <div class="cell-desc">簡易版 &amp; 詳細版</div>
-            </div>
-            <span class="chevron" aria-hidden="true"></span>
-          </a>
         </div>
+        <a class="quick-link rent-case-link" href="#rental-example">看一間房的收租試算</a>
         <h3 class="section-label">小知識</h3>
         <div class="group" id="list-rent-knowledge">
           <a class="cell is-link" href="https://alex15ander.github.io/ecard/rent/" data-goatcounter-click="點擊-收租">
@@ -1210,23 +1205,49 @@
             <span class="cell-meta">閱讀 ›</span>
           </a>
         </div>
+        <section class="secondary-tools" id="more-rent">
+          <h3 class="section-label">其他工具</h3>
+          <div class="group" id="list-rent-tools">
+            <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/population/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-全台／台中人口">
+              <div class="cell-body">
+                <div class="cell-title">全台／台中人口</div>
+                <div class="cell-desc">統計查詢</div>
+              </div>
+              <span class="chevron" aria-hidden="true"></span>
+            </a>
+            <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/rent-lookup/?from=rent" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-台中租金查詢">
+              <div class="cell-body">
+                <div class="cell-title">台中租金查詢</div>
+                <div class="cell-desc">八區與路段近一年租金</div>
+              </div>
+              <span class="chevron" aria-hidden="true"></span>
+            </a>
+            <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/tax-calculator" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-房東稅費試算">
+              <div class="cell-body">
+                <div class="cell-title">房東稅費試算</div>
+                <div class="cell-desc">簡易版 &amp; 詳細版</div>
+              </div>
+              <span class="chevron" aria-hidden="true"></span>
+            </a>
+          </div>
+        </section>
       </section>
 
       <section class="pane" id="pane-tenant" role="tabpanel" aria-labelledby="tab-tenant">
         <h2 class="pane-title">租客</h2>
-        <h3 class="section-label">小工具</h3>
-        <div class="group" id="list-tenant-tools">
-          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/rent-lookup/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-台中租金查詢">
-            <div class="cell-body">
-              <div class="cell-title">台中租金查詢</div>
-              <div class="cell-desc">八區與路段近一年租金</div>
-            </div>
-            <span class="chevron" aria-hidden="true"></span>
-          </a>
+        <h3 class="section-label featured-title" id="featured-tenant">主打工具</h3>
+        <div class="group" id="list-tenant-featured">
           <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/rent-check/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-租金合不合理">
             <div class="cell-body">
               <div class="cell-title">租金合不合理</div>
               <div class="cell-desc">看月租落在近期登錄的哪裡</div>
+            </div>
+            <span class="chevron" aria-hidden="true"></span>
+          </a>
+          <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/rent-lookup/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-台中租金查詢">
+            <div class="cell-body">
+              <div class="cell-title">台中租金查詢</div>
+              <div class="cell-desc">八區與路段近一年租金</div>
             </div>
             <span class="chevron" aria-hidden="true"></span>
           </a>
@@ -1238,6 +1259,11 @@
             <span class="cell-meta">閱讀 ›</span>
           </a>
         </div>
+        <section class="secondary-tools" id="more-tenant" hidden>
+          <h3 class="section-label">其他工具</h3>
+          <div class="group" id="list-tenant-tools">
+          </div>
+        </section>
       </section>
 
       <section class="pane" id="pane-shop" role="tabpanel" aria-label="小商店">
@@ -1438,14 +1464,29 @@
         return u.indexOf("omdew4oks0") !== -1 || n.indexOf("屋主專區") !== -1;
       }
 
-      function isPriceCheckTool(item) {
-        var u = String(item.url || "").toLowerCase();
-        return item.name === "開價合不合理" || u.indexOf("/price-check") !== -1;
+      var FEATURED_TOOL_RULES = {"buy":[["開價合不合理","price-check"],["我買得起多少","affordability"]],"sell":[["開價合不合理","price-check"],["賣掉實拿多少","sell-net"]],"rent":[["套房租金投報率","rental-calculator"],["租金合不合理","rent-check"]],"tenant":[["租金合不合理","rent-check"],["台中租金查詢","rent-lookup"]]};
+      function partitionTools(id, items) {
+        var rest = items.slice();
+        var featured = [];
+        FEATURED_TOOL_RULES[id].forEach(function (rule) {
+          var index = rest.findIndex(function(item) {
+            return item.url && (item.name === rule[0] || item.url.toLowerCase().indexOf("/" + rule[1]) !== -1);
+          });
+          if (index !== -1) featured.push(rest.splice(index, 1)[0]);
+        });
+        while (featured.length < 2) {
+          var next = rest.findIndex(function(item) { return !!item.url; });
+          if (next === -1) break;
+          featured.push(rest.splice(next, 1)[0]);
+        }
+        return { featured: featured, rest: rest };
       }
 
-      function isRentalCalcTool(item) {
-        var u = String(item.url || "").toLowerCase();
-        return item.name === "套房租金投報率" || u.indexOf("/rental-calculator") !== -1;
+      function renderTools(id, items) {
+        var groups = partitionTools(id, items);
+        fillHost("list-" + id + "-featured", groups.featured, "tools");
+        fillHost("list-" + id + "-tools", groups.rest, "tools");
+        document.getElementById("more-" + id).hidden = !groups.rest.length;
       }
 
       function parseCsv(text) {
@@ -1950,29 +1991,10 @@
         });
         mergedBuyTools.sort(function (a, b) { return a.sort - b.sort; });
 
-        // Extract exactly 2 featured tools in order: 開價合不合理, 套房租金投報率
-        var featuredPriceCheck = null;
-        var featuredRentalCalc = null;
-        var moreBuyTools = [];
-        mergedBuyTools.forEach(function (item) {
-          if (!featuredPriceCheck && isPriceCheckTool(item)) {
-            featuredPriceCheck = item;
-          } else if (!featuredRentalCalc && isRentalCalcTool(item)) {
-            featuredRentalCalc = item;
-          } else {
-            moreBuyTools.push(item);
-          }
-        });
-        var featuredTools = [];
-        if (featuredPriceCheck) featuredTools.push(featuredPriceCheck);
-        if (featuredRentalCalc) featuredTools.push(featuredRentalCalc);
-
-        fillHost("list-buy-featured", featuredTools, "tools");
+        renderTools("buy", mergedBuyTools);
         renderBuyKnowledge(byAudience.buy.knowledge, byAudience.investor.knowledge);
-        fillHost("list-buy-tools", moreBuyTools, "tools");
-
         ["sell", "rent", "tenant"].forEach(function (id) {
-          fillHost("list-" + id + "-tools", byAudience[id].tools, "tools");
+          renderTools(id, byAudience[id].tools);
           fillHost("list-" + id + "-knowledge", byAudience[id].knowledge, "knowledge");
         });
         renderSellOwner(ownerLineItem);
@@ -2137,7 +2159,15 @@
         btn.addEventListener("click", function () {
           var tab = btn.getAttribute("data-tab");
           switchTab(tab, true);
-          if (tab === "contact") revealHeading("contact", true);
+          if (tab === "contact") {
+            revealHeading("contact", true);
+          } else {
+            var title = document.getElementById("featured-" + tab);
+            var nav = btn.closest(".tabs-wrap");
+            if (title && nav && title.getBoundingClientRect().top < nav.getBoundingClientRect().bottom) {
+              revealHeading(title.id, false);
+            }
+          }
         });
       });
 
