@@ -777,9 +777,31 @@
       line-height: 1.5;
     }
 
-    /* Independent About Me section */
+    /* Homepage bio, progressively disclosed below the contact buttons */
     .about-section {
-      padding: 24px var(--space-page) 8px;
+      width: 100%;
+      margin-top: 6px;
+      text-align: left;
+      scroll-margin-top: 14px;
+    }
+
+    .about-section[hidden] { display: none; }
+
+    .about-section > summary {
+      min-height: 44px;
+      padding: 11px 8px;
+      border-radius: var(--radius-btn);
+      color: var(--color-accent);
+      font-size: 0.9375rem;
+      font-weight: 650;
+      line-height: 1.5;
+      cursor: pointer;
+    }
+
+    .about-section > summary:hover { background: var(--color-accent-soft); }
+    .about-section > summary:focus-visible {
+      outline: 2px solid var(--color-focus);
+      outline-offset: 2px;
     }
 
     .about-card {
@@ -914,6 +936,19 @@
           <a class="quick-link" href="tseng-yi-hsiang.vcf" download data-goatcounter-click="點擊-首屏儲存名片">儲存電子名片</a>
         </div>
       </div>
+      <details id="about" class="about-section">
+        <summary>關於翔哥｜我為什麼先幫你算帳</summary>
+        <div class="about-card">
+          <p>我也在台中買房收租。第一次看北區中國醫附近的套房時，我只拿年租金除以總價，以為這樣就算完了。後來把空租、維護和房貸一起列進試算，才發現原本的出價並不划算。</p>
+          <p>所以在你下斡旋前，我會和你一起看三件事：</p>
+          <ol class="about-list">
+            <li>扣除空租、維護等營運成本後的淨租金投報率</li>
+            <li>扣除房貸本息後，每月還剩多少現金流</li>
+            <li>附近的租金行情，以及空租時能不能負擔</li>
+          </ol>
+          <p class="about-closing">先算清楚，再決定值不值得出價。</p>
+        </div>
+      </details>
     </header>
 
     <nav class="tabs-wrap" aria-label="主要分頁">
@@ -1246,20 +1281,6 @@
         </div>
       </section>
     </main>
-
-    <section class="about-section" id="about" aria-labelledby="aboutHeading">
-      <h2 class="section-label" id="aboutHeading">關於我</h2>
-      <div class="about-card">
-        <p>我也在台中買房收租。第一次看北區中國醫附近的套房時，我只拿年租金除以總價，以為這樣就算完了。後來把空租、維護和房貸一起列進試算，才發現原本的出價並不划算。</p>
-        <p>所以在你下斡旋前，我會和你一起看三件事：</p>
-        <ol class="about-list">
-          <li>扣除空租、維護等營運成本後的淨租金投報率</li>
-          <li>扣除房貸本息後，每月還剩多少現金流</li>
-          <li>附近的租金行情，以及空租時能不能負擔</li>
-        </ol>
-        <p class="about-closing">先算清楚，再決定值不值得出價。</p>
-      </div>
-    </section>
 
     <footer class="foot">
       <img class="foot-logo" src="assets/logo.png" width="60" height="60" alt="翔買鶴厝 Logo">
@@ -2082,6 +2103,9 @@
         document.querySelectorAll(".pane").forEach(function (pane) {
           pane.classList.toggle("is-active", pane.id === "pane-" + id);
         });
+        var bio = document.getElementById("about");
+        bio.hidden = id !== "buy";
+        if (bio.hidden) bio.open = false;
         updateTabDesc(id);
         if (updateHash) {
           try { history.replaceState(null, "", "#" + id); }
@@ -2120,7 +2144,18 @@
         });
       });
 
+      function revealBio() {
+        var bio = document.getElementById("about");
+        switchTab("buy", false);
+        bio.open = true;
+        bio.scrollIntoView({ block: "start" });
+      }
+
       window.addEventListener("hashchange", function () {
+        if (window.location.hash === "#about") {
+          revealBio();
+          return;
+        }
         if (window.location.hash === "#rental-example") {
           switchTab("buy", false);
           revealHeading("rental-example", true);
@@ -2135,9 +2170,10 @@
         }
       });
       var initialExample = window.location.hash === "#rental-example";
-      var initial = initialExample ? "buy" : resolveTab(window.location.hash);
+      var initialBio = window.location.hash === "#about";
+      var initial = (initialExample || initialBio) ? "buy" : resolveTab(window.location.hash);
       switchTab(initial || DEFAULT_TAB, false);
-      if (window.location.hash && !initialExample) {
+      if (window.location.hash && !initialExample && !initialBio) {
         var canon = initial || DEFAULT_TAB;
         var raw = window.location.hash.replace(/^#/, "");
         try { raw = decodeURIComponent(raw); } catch (e) {}
@@ -2149,6 +2185,11 @@
 
       var applied = readCache() || window.ECARD_FALLBACK;
       applyData(applied, applied === window.ECARD_FALLBACK ? "fallback" : "cache");
+      if (initialBio) {
+        requestAnimationFrame(function () {
+          if (window.location.hash === "#about") revealBio();
+        });
+      }
       if (initialExample) {
         requestAnimationFrame(function () {
           if (window.location.hash === "#rental-example") revealHeading("rental-example", false);
