@@ -316,8 +316,62 @@
     .quick-link:hover { background: var(--color-accent-soft); }
     .contact-actions { margin-bottom: 14px; }
     .contact-actions .service-hours { font-size: 0.875rem; max-width: none; }
-    #contact { scroll-margin-top: var(--contact-offset, 118px); }
-    #contact:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+    #contact, #rental-example { scroll-margin-top: var(--contact-offset, 118px); }
+    #contact:focus-visible, #rental-example:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+    .rental-example {
+      margin: 22px 0 26px;
+      padding: clamp(14px, 4vw, 20px);
+      border: 1px solid var(--color-separator);
+      border-radius: var(--radius-group);
+      background: var(--color-surface);
+      color: var(--color-ink);
+      text-align: left;
+    }
+    .rental-example .case-label {
+      display: inline-block;
+      margin-bottom: 9px;
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--color-accent-soft);
+      color: var(--color-accent);
+      font-size: 0.875rem;
+      font-weight: 650;
+    }
+    .rental-example h3 { margin: 0 0 8px; font-size: 1.22rem; line-height: 1.4; }
+    .rental-example p, .rental-example dd, .rental-example dt { line-height: 1.55; }
+    .case-assumptions { font-size: 0.9375rem; color: var(--color-secondary); }
+    .case-metrics {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      margin: 14px 0;
+    }
+    .case-metrics > div {
+      padding: 9px 10px;
+      border: 1px solid var(--color-separator);
+      border-radius: 8px;
+    }
+    .case-metrics > div:last-child {
+      grid-column: 1 / -1;
+      background: var(--color-accent-soft);
+      border-color: transparent;
+    }
+    .case-metrics dt { font-size: 0.875rem; }
+    .case-metrics dd { margin: 0; font-size: 1.22rem; font-weight: 750; font-variant-numeric: tabular-nums; }
+    .case-sensitivity { margin: 0 0 10px; font-size: 0.9375rem; }
+    .case-details { border-top: 1px solid var(--color-separator); margin: 10px 0; }
+    .case-details summary {
+      min-height: 44px;
+      padding: 10px 0;
+      cursor: pointer;
+      color: var(--color-accent);
+      font-weight: 650;
+      font-size: 0.9375rem;
+    }
+    .case-details ul { margin: 0 0 10px; padding-left: 1.35em; font-size: 0.9375rem; line-height: 1.55; }
+    .case-details li + li { margin-top: 6px; }
+    .case-note { margin: 8px 0 14px; font-size: 0.875rem; color: var(--color-secondary); }
+    .rent-case-link { margin: 0 0 14px; }
     @media (max-width: 350px) {
       .quick-grid { grid-template-columns: 1fr; }
     }
@@ -904,6 +958,27 @@
           </a>
         </div>
 
+        <section class="rental-example" aria-labelledby="rental-example">
+          <span class="case-label">試算示意 · 非真實成交</span>
+          <h3 id="rental-example" tabindex="-1">月租有 14,500 元，最後每月剩多少？</h3>
+          <p class="case-assumptions">假設成交 360 萬元、買入費用 10 萬元，一年空租 1 個月、營運支出 27,500 元。房貸 252 萬元，假設利率 2.5%、30 年本息平均攤還。</p>
+          <dl class="case-metrics">
+            <div><dt>毛租金投報率</dt><dd>4.83%</dd></div>
+            <div><dt>淨租金投報率</dt><dd>3.57%</dd></div>
+            <div><dt>扣掉房貸後，平均每月</dt><dd>約 +1,043 元</dd></div>
+          </dl>
+          <p class="case-sensitivity"><strong>多空租 1 個月呢？</strong> 若其他條件不變，平均每月會變成<strong>約負 165 元</strong>。租金沒降，只是少租一個月，就從正轉負。</p>
+          <details class="case-details">
+            <summary>看數字怎麼算</summary>
+            <ul>
+              <li>毛投報用滿租年租金 174,000 元 ÷ 成交價 360 萬元。</li>
+              <li>淨投報用實收租金 159,500 元 − 營運支出 27,500 元，剩 132,000 元，再 ÷ 含買入費用的總成本 370 萬元。</li>
+              <li>現金流用 132,000 元 ÷ 12 個月，再扣約 9,957 元的房貸本息。空租 2 個月時，年淨租金降至 117,500 元。</li>
+            </ul>
+          </details>
+          <p class="case-note">金額均為新臺幣。假設營運支出含例行維護、管理及持有稅費；未計租金所得稅、大修或出售成本。數字並非當地行情、貸款報價或收益承諾。</p>
+          <a class="quick-link" data-contact-line href="https://line.me/R/ti/p/@825gowqf" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-收租試算案例LINE">貼物件連結，用 LINE 問試算</a>
+        </section>
         <h3 class="section-label">小知識</h3>
         <div class="knowledge-block" id="list-buy-knowledge">
           <div class="group">
@@ -1045,6 +1120,7 @@
 
       <section class="pane" id="pane-rent" role="tabpanel" aria-labelledby="tab-rent">
         <h2 class="pane-title">收租</h2>
+        <a class="quick-link rent-case-link" href="#rental-example">看一間房的收租試算</a>
         <h3 class="section-label">小工具</h3>
         <div class="group" id="list-rent-tools">
           <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/population/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-全台／台中人口">
@@ -2018,8 +2094,8 @@
         }
       }
 
-      function revealContact(focus) {
-        var heading = document.getElementById("contact");
+      function revealHeading(id, focus) {
+        var heading = document.getElementById(id);
         var nav = document.querySelector(".tabs-wrap");
         if (nav && getComputedStyle(nav).position === "sticky") {
           heading.style.setProperty("--contact-offset", (nav.offsetHeight + 14) + "px");
@@ -2032,7 +2108,7 @@
         btn.addEventListener("click", function () {
           var tab = btn.getAttribute("data-tab");
           switchTab(tab, true);
-          if (tab === "contact") revealContact(true);
+          if (tab === "contact") revealHeading("contact", true);
         });
       });
 
@@ -2050,17 +2126,23 @@
       });
 
       window.addEventListener("hashchange", function () {
+        if (window.location.hash === "#rental-example") {
+          switchTab("buy", false);
+          revealHeading("rental-example", true);
+          return;
+        }
         var id = resolveTab(window.location.hash);
         if (id) {
           var raw = window.location.hash.replace(/^#/, "");
           try { raw = decodeURIComponent(raw); } catch (e) {}
           switchTab(id, raw !== id);
-          if (id === "contact") revealContact(false);
+          if (id === "contact") revealHeading("contact", false);
         }
       });
-      var initial = resolveTab(window.location.hash);
+      var initialExample = window.location.hash === "#rental-example";
+      var initial = initialExample ? "buy" : resolveTab(window.location.hash);
       switchTab(initial || DEFAULT_TAB, false);
-      if (window.location.hash) {
+      if (window.location.hash && !initialExample) {
         var canon = initial || DEFAULT_TAB;
         var raw = window.location.hash.replace(/^#/, "");
         try { raw = decodeURIComponent(raw); } catch (e) {}
@@ -2072,9 +2154,14 @@
 
       var applied = readCache() || window.ECARD_FALLBACK;
       applyData(applied, applied === window.ECARD_FALLBACK ? "fallback" : "cache");
+      if (initialExample) {
+        requestAnimationFrame(function () {
+          if (window.location.hash === "#rental-example") revealHeading("rental-example", false);
+        });
+      }
       if (initial === "contact") {
         requestAnimationFrame(function () {
-          if (currentTabId === "contact") revealContact(false);
+          if (currentTabId === "contact") revealHeading("contact", false);
         });
       }
 
