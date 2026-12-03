@@ -504,25 +504,35 @@
 
     .tab-secondary {
       appearance: none;
-      border: 0;
-      background: transparent;
-      color: var(--color-secondary);
+      width: 100%;
+      min-height: 44px;
+      padding: 9px 16px;
+      border: 1px solid var(--color-separator);
+      border-radius: var(--radius-btn);
+      background-color: var(--color-accent-soft);
+      color: var(--color-accent);
       font-family: var(--font-body);
-      font-size: 13px;
-      font-weight: 500;
-      min-height: 32px;
-      padding: 4px 16px;
-      border-radius: 980px;
+      font-size: 1rem;
+      font-weight: 700;
+      line-height: 1.4;
       cursor: pointer;
       text-align: center;
-      white-space: nowrap;
       transition: background-color 0.15s ease, color 0.15s ease;
     }
 
+    .tab-secondary:hover {
+      border-color: var(--color-accent);
+    }
+
     .tab-secondary.is-active {
-      background-color: var(--color-track);
-      color: var(--color-ink);
-      font-weight: 600;
+      background-color: var(--color-accent);
+      color: var(--color-on-accent);
+      border-color: transparent;
+    }
+
+    .tab-secondary:focus-visible {
+      outline: 2px solid var(--color-focus);
+      outline-offset: 2px;
     }
 
     .tab-desc-wrap {
@@ -959,7 +969,7 @@
         <li><button type="button" class="tab" data-tab="tenant" id="tab-tenant" role="tab" aria-selected="false" aria-controls="pane-tenant">租客</button></li>
       </ul>
       <div class="tabs-secondary" role="tablist" aria-label="其他分頁">
-        <button type="button" class="tab-secondary" data-tab="contact" id="tab-contact" role="tab" aria-selected="false" aria-controls="pane-contact">聯絡我</button>
+        <button type="button" class="tab-secondary" data-tab="contact" id="tab-contact" role="tab" aria-selected="false" aria-controls="pane-contact">聯絡翔哥</button>
       </div>
     </nav>
 
