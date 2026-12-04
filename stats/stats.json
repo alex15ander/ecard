@@ -1,30 +1,10 @@
 {
-  "updated_at": "2026-11-30T14:33:36+08:00",
+  "updated_at": "2026-12-05T04:23:51+08:00",
   "views": {
-    "days_7": 3,
-    "days_30": 3
+    "days_7": 37,
+    "days_30": 37
   },
   "daily": [
-    {
-      "date": "2026-11-01",
-      "views": 0
-    },
-    {
-      "date": "2026-11-02",
-      "views": 0
-    },
-    {
-      "date": "2026-11-03",
-      "views": 0
-    },
-    {
-      "date": "2026-11-04",
-      "views": 0
-    },
-    {
-      "date": "2026-11-05",
-      "views": 0
-    },
     {
       "date": "2026-11-06",
       "views": 0
@@ -123,21 +103,171 @@
     },
     {
       "date": "2026-11-30",
-      "views": 3
+      "views": 12
+    },
+    {
+      "date": "2026-12-01",
+      "views": 29
+    },
+    {
+      "date": "2026-12-02",
+      "views": 0
+    },
+    {
+      "date": "2026-12-03",
+      "views": 19
+    },
+    {
+      "date": "2026-12-04",
+      "views": 1
+    },
+    {
+      "date": "2026-12-05",
+      "views": 0
     }
   ],
   "top_pages": [
     {
       "path": "/ecard",
-      "title": "翔買鶴厝｜曾義翔・個人電子名片",
-      "views": 3
+      "title": "翔買鶴厝｜曾義翔・台中買房收租顧問",
+      "views": 19
+    },
+    {
+      "path": "/sale-sheet",
+      "title": "售資產生器",
+      "views": 2
+    },
+    {
+      "path": "/ecard/investor",
+      "title": "投資客收租指南｜翔買鶴厝",
+      "views": 2
+    },
+    {
+      "path": "/ecard/buy",
+      "title": "買房知識｜翔買鶴厝",
+      "views": 2
+    },
+    {
+      "path": "/taichung-house/?d=%E5%8D%97%E5%B1%AF%E5%8D%80",
+      "title": "翔買鶴厝｜台中買房收租顧問 - 全台中實價登錄趨勢查詢",
+      "views": 2
+    },
+    {
+      "path": "/ecard/timeline",
+      "title": "房市大事記｜翔買鶴厝",
+      "views": 2
+    },
+    {
+      "path": "/taichung-house/price-check",
+      "title": "開價合不合理｜翔買鶴厝",
+      "views": 1
+    },
+    {
+      "path": "/ecard/tenant",
+      "title": "租客知識｜翔買鶴厝",
+      "views": 1
+    },
+    {
+      "path": "/taichung-house/rent-check",
+      "title": "租金合不合理｜翔買鶴厝",
+      "views": 1
+    },
+    {
+      "path": "/taichung-house/rent-lookup/?from=rent",
+      "title": "台中租金查詢｜翔買鶴厝",
+      "views": 1
+    },
+    {
+      "path": "/ecard/sell",
+      "title": "賣房知識｜翔買鶴厝",
+      "views": 1
+    },
+    {
+      "path": "/ecard/rent",
+      "title": "收租知識｜翔買鶴厝",
+      "views": 1
+    },
+    {
+      "path": "/taichung-house/price-check/?from=sell",
+      "title": "開價合不合理｜翔買鶴厝",
+      "views": 1
+    },
+    {
+      "path": "/taichung-house/districts",
+      "title": "台中行政區速查｜翔買鶴厝",
+      "views": 1
     }
   ],
-  "top_clicks": [],
+  "top_clicks": [
+    {
+      "name": "點擊-售資產生器",
+      "views": 2
+    },
+    {
+      "name": "點擊-開價合不合理",
+      "views": 2
+    },
+    {
+      "name": "點擊-投資客收租指南",
+      "views": 2
+    },
+    {
+      "name": "點擊-全台中實價登錄",
+      "views": 2
+    },
+    {
+      "name": "點擊-房市大事記",
+      "views": 2
+    },
+    {
+      "name": "點擊-首屏屋主LINE",
+      "views": 1
+    },
+    {
+      "name": "點擊-收租試算案例LINE",
+      "views": 1
+    },
+    {
+      "name": "點擊-首屏儲存名片",
+      "views": 1
+    },
+    {
+      "name": "點擊-買房知識",
+      "views": 1
+    },
+    {
+      "name": "點擊-首屏LINE@問投報",
+      "views": 1
+    },
+    {
+      "name": "點擊-租客",
+      "views": 1
+    },
+    {
+      "name": "點擊-租金合不合理",
+      "views": 1
+    },
+    {
+      "name": "點擊-台中租金查詢",
+      "views": 1
+    },
+    {
+      "name": "點擊-賣房",
+      "views": 1
+    },
+    {
+      "name": "點擊-收租",
+      "views": 1
+    }
+  ],
   "top_sources": [
     {
       "name": "",
-      "views": 2
+      "views": 43
+    },
+    {
+      "name": "www.facebook.com",
+      "views": 5
     }
   ]
 }
