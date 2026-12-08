@@ -1,14 +1,10 @@
 {
-  "updated_at": "2026-12-07T03:55:51+08:00",
+  "updated_at": "2026-12-08T09:24:59+08:00",
   "views": {
-    "days_7": 25,
-    "days_30": 37
+    "days_7": 21,
+    "days_30": 46
   },
   "daily": [
-    {
-      "date": "2026-11-08",
-      "views": 0
-    },
     {
       "date": "2026-11-09",
       "views": 0
@@ -123,6 +119,10 @@
     },
     {
       "date": "2026-12-07",
+      "views": 12
+    },
+    {
+      "date": "2026-12-08",
       "views": 0
     }
   ],
@@ -130,7 +130,12 @@
     {
       "path": "/ecard",
       "title": "翔買鶴厝｜曾義翔・台中買房收租顧問",
-      "views": 19
+      "views": 25
+    },
+    {
+      "path": "/taichung-house/price-check",
+      "title": "開價合不合理｜翔買鶴厝",
+      "views": 2
     },
     {
       "path": "/sale-sheet",
@@ -158,8 +163,13 @@
       "views": 2
     },
     {
-      "path": "/taichung-house/price-check",
-      "title": "開價合不合理｜翔買鶴厝",
+      "path": "/taichung-house/population",
+      "title": "台灣人口統計｜台中 29 區＋全台縣市總覽 - 翔買鶴厝",
+      "views": 1
+    },
+    {
+      "path": "/taichung-house/tax-calculator",
+      "title": "出租身分稅費試算：一般房東 vs 公益出租人 vs 社宅包租代管｜翔買鶴厝",
       "views": 1
     },
     {
@@ -191,20 +201,15 @@
       "path": "/taichung-house/price-check/?from=sell",
       "title": "開價合不合理｜翔買鶴厝",
       "views": 1
-    },
-    {
-      "path": "/taichung-house/districts",
-      "title": "台中行政區速查｜翔買鶴厝",
-      "views": 1
     }
   ],
   "top_clicks": [
     {
-      "name": "點擊-售資產生器",
-      "views": 2
+      "name": "點擊-開價合不合理",
+      "views": 3
     },
     {
-      "name": "點擊-開價合不合理",
+      "name": "點擊-售資產生器",
       "views": 2
     },
     {
@@ -218,6 +223,14 @@
     {
       "name": "點擊-房市大事記",
       "views": 2
+    },
+    {
+      "name": "點擊-全台／台中人口",
+      "views": 1
+    },
+    {
+      "name": "點擊-房東稅費試算",
+      "views": 1
     },
     {
       "name": "點擊-首屏屋主LINE",
@@ -250,24 +263,16 @@
     {
       "name": "點擊-台中租金查詢",
       "views": 1
-    },
-    {
-      "name": "點擊-賣房",
-      "views": 1
-    },
-    {
-      "name": "點擊-收租",
-      "views": 1
     }
   ],
   "top_sources": [
     {
       "name": "",
-      "views": 43
+      "views": 54
     },
     {
       "name": "www.facebook.com",
-      "views": 5
+      "views": 6
     }
   ]
 }
