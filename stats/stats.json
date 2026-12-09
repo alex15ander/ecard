@@ -1,14 +1,10 @@
 {
-  "updated_at": "2026-12-08T09:24:59+08:00",
+  "updated_at": "2026-12-09T11:19:00+08:00",
   "views": {
-    "days_7": 21,
-    "days_30": 46
+    "days_7": 23,
+    "days_30": 48
   },
   "daily": [
-    {
-      "date": "2026-11-09",
-      "views": 0
-    },
     {
       "date": "2026-11-10",
       "views": 0
@@ -123,14 +119,18 @@
     },
     {
       "date": "2026-12-08",
-      "views": 0
+      "views": 1
+    },
+    {
+      "date": "2026-12-09",
+      "views": 1
     }
   ],
   "top_pages": [
     {
       "path": "/ecard",
       "title": "翔買鶴厝｜曾義翔・台中買房收租顧問",
-      "views": 25
+      "views": 27
     },
     {
       "path": "/taichung-house/price-check",
@@ -268,7 +268,7 @@
   "top_sources": [
     {
       "name": "",
-      "views": 54
+      "views": 55
     },
     {
       "name": "www.facebook.com",
