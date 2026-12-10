@@ -1,14 +1,10 @@
 {
-  "updated_at": "2026-12-09T11:19:00+08:00",
+  "updated_at": "2026-12-10T21:17:35+08:00",
   "views": {
-    "days_7": 23,
-    "days_30": 48
+    "days_7": 14,
+    "days_30": 50
   },
   "daily": [
-    {
-      "date": "2026-11-10",
-      "views": 0
-    },
     {
       "date": "2026-11-11",
       "views": 0
@@ -123,14 +119,18 @@
     },
     {
       "date": "2026-12-09",
-      "views": 1
+      "views": 3
+    },
+    {
+      "date": "2026-12-10",
+      "views": 0
     }
   ],
   "top_pages": [
     {
       "path": "/ecard",
       "title": "翔買鶴厝｜曾義翔・台中買房收租顧問",
-      "views": 27
+      "views": 28
     },
     {
       "path": "/taichung-house/price-check",
@@ -161,6 +161,11 @@
       "path": "/ecard/timeline",
       "title": "房市大事記｜翔買鶴厝",
       "views": 2
+    },
+    {
+      "path": "/taichung-house/rental-calculator",
+      "title": "套房租金投報率試算｜翔買鶴厝",
+      "views": 1
     },
     {
       "path": "/taichung-house/population",
@@ -195,11 +200,6 @@
     {
       "path": "/ecard/rent",
       "title": "收租知識｜翔買鶴厝",
-      "views": 1
-    },
-    {
-      "path": "/taichung-house/price-check/?from=sell",
-      "title": "開價合不合理｜翔買鶴厝",
       "views": 1
     }
   ],
@@ -268,7 +268,7 @@
   "top_sources": [
     {
       "name": "",
-      "views": 55
+      "views": 57
     },
     {
       "name": "www.facebook.com",
