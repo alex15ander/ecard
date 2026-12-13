@@ -29,7 +29,7 @@ def normalize(p):
     if any(not isinstance(n,str) for n in data.get("notes",[])):
         raise ValueError("Notes must be strings")
     for i,r in enumerate(data["records"],1):
-        if not isinstance(r,dict) or set(r)-FIELDS or r.get("district") not in DISTRICTS:
+        if not isinstance(r,dict) or set(r)-FIELDS or "district" not in r or r["district"] not in DISTRICTS | {None}:
             raise ValueError(f"Unrecognized fields or district on record {i}")
         if r.get("rooms") is not None and (type(r["rooms"]) is not int or not 0 <= r["rooms"] <= 100):
             raise ValueError(f"Invalid room number on record {i}")
@@ -45,8 +45,8 @@ def normalize(p):
 
 def counts(data):
     return collections.Counter({
-        d:sum(r.get("count",1) for r in data["records"] if r["district"]==d)
-        for d in {r["district"] for r in data["records"]}
+        d:sum(r.get("count",1) for r in data["records"] if (r["district"] or "未揭露")==d)
+        for d in {r["district"] or "未揭露" for r in data["records"]}
     })
 
 def main():
