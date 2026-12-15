@@ -1,18 +1,10 @@
 {
-  "updated_at": "2026-12-13T19:55:44+08:00",
+  "updated_at": "2026-12-15T08:44:27+08:00",
   "views": {
-    "days_7": 20,
-    "days_30": 59
+    "days_7": 19,
+    "days_30": 67
   },
   "daily": [
-    {
-      "date": "2026-11-14",
-      "views": 0
-    },
-    {
-      "date": "2026-11-15",
-      "views": 0
-    },
     {
       "date": "2026-11-16",
       "views": 0
@@ -123,6 +115,14 @@
     },
     {
       "date": "2026-12-13",
+      "views": 2
+    },
+    {
+      "date": "2026-12-14",
+      "views": 15
+    },
+    {
+      "date": "2026-12-15",
       "views": 0
     }
   ],
@@ -130,16 +130,26 @@
     {
       "path": "/ecard",
       "title": "翔買鶴厝｜曾義翔・台中買房收租顧問",
-      "views": 34
+      "views": 39
     },
     {
       "path": "/taichung-house/?d=%E5%8D%97%E5%B1%AF%E5%8D%80",
       "title": "翔買鶴厝｜台中買房收租顧問 - 全台中實價登錄趨勢查詢",
+      "views": 4
+    },
+    {
+      "path": "/taichung-house/districts",
+      "title": "台中行政區速查｜翔買鶴厝",
       "views": 3
     },
     {
       "path": "/taichung-house/rental-calculator",
       "title": "套房租金投報率試算｜翔買鶴厝",
+      "views": 2
+    },
+    {
+      "path": "/taichung-house/population",
+      "title": "台灣人口統計｜台中 29 區＋全台縣市總覽 - 翔買鶴厝",
       "views": 2
     },
     {
@@ -150,11 +160,6 @@
     {
       "path": "/sale-sheet",
       "title": "售資產生器",
-      "views": 2
-    },
-    {
-      "path": "/taichung-house/districts",
-      "title": "台中行政區速查｜翔買鶴厝",
       "views": 2
     },
     {
@@ -171,11 +176,6 @@
       "path": "/ecard/timeline",
       "title": "房市大事記｜翔買鶴厝",
       "views": 2
-    },
-    {
-      "path": "/taichung-house/population",
-      "title": "台灣人口統計｜台中 29 區＋全台縣市總覽 - 翔買鶴厝",
-      "views": 1
     },
     {
       "path": "/taichung-house/tax-calculator",
@@ -205,19 +205,39 @@
   ],
   "top_clicks": [
     {
+      "name": "點擊-全台中實價登錄",
+      "views": 4
+    },
+    {
+      "name": "點擊-台中預售屋解約查詢",
+      "views": 3
+    },
+    {
       "name": "點擊-開價合不合理",
       "views": 3
     },
     {
-      "name": "點擊-全台中實價登錄",
+      "name": "點擊-台中行政區速查",
       "views": 3
     },
     {
-      "name": "點擊-售資產生器",
+      "name": "點擊-台中實價登錄地圖",
       "views": 2
     },
     {
-      "name": "點擊-台中行政區速查",
+      "name": "點擊-全台／台中人口",
+      "views": 2
+    },
+    {
+      "name": "點擊-切換深色",
+      "views": 2
+    },
+    {
+      "name": "點擊-切換淺色",
+      "views": 2
+    },
+    {
+      "name": "點擊-售資產生器",
       "views": 2
     },
     {
@@ -227,14 +247,6 @@
     {
       "name": "點擊-房市大事記",
       "views": 2
-    },
-    {
-      "name": "點擊-台中實價登錄地圖",
-      "views": 1
-    },
-    {
-      "name": "點擊-全台／台中人口",
-      "views": 1
     },
     {
       "name": "點擊-房東稅費試算",
@@ -251,28 +263,20 @@
     {
       "name": "點擊-首屏儲存名片",
       "views": 1
-    },
-    {
-      "name": "點擊-買房知識",
-      "views": 1
-    },
-    {
-      "name": "點擊-首屏LINE@問投報",
-      "views": 1
-    },
-    {
-      "name": "點擊-租客",
-      "views": 1
     }
   ],
   "top_sources": [
     {
       "name": "",
-      "views": 67
+      "views": 79
     },
     {
       "name": "www.facebook.com",
       "views": 7
+    },
+    {
+      "name": "l.instagram.com",
+      "views": 1
     }
   ]
 }
