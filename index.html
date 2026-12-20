@@ -386,8 +386,6 @@
       .quick-grid { grid-template-columns: 1fr; }
     }
 
-
-
     .primary-cta {
       display: inline-flex;
       align-items: center;
@@ -928,6 +926,22 @@
       .tab, .tab-secondary, .primary-cta { transition: none; }
       html.js .pane.is-active { animation: none; }
     }
+    .profile {display:grid;grid-template-columns:72px 1fr;column-gap:14px;text-align:left;padding-right:52px}
+    .profile .avatar {grid-row:1/4;width:72px;height:72px;margin:0}
+    .profile .person-name {font-size:24px}
+    .profile .brand-line,.profile .one-liner {margin:0;font-size:13px}
+    .intro {grid-column:1/-1;margin:20px -32px 0 0;font-weight:650}
+    .tab-desc-wrap {display:none}
+    .ask {background:linear-gradient(135deg,#102e39,#154d46);color:white;padding:21px;border-radius:20px;scroll-margin-top:130px}
+    .ask + .featured-title {margin-top:24px}
+    .ask h3 {font-size:clamp(20px,5.6vw,25px);line-height:1.38;text-wrap:balance}
+    .ask p {font-size:15px;line-height:1.7;margin:10px 0 16px;color:#e1efea}
+    .starter {padding:12px 14px 0;background:#ffffff12;border:1px solid #ffffff35;border-radius:12px;font-size:15px;line-height:1.55;user-select:text}
+    .copy-start {display:block;font:inherit;font-weight:600;color:#a6f3cd;background:none;border:none;min-height:44px;cursor:pointer}
+    .talk {display:block;background:#a7f1cb;color:#09372d;font-weight:700;text-align:center;padding:14px 5px;border-radius:12px;margin-top:14px;text-decoration:none}
+    .ask small {display:block;text-align:center;color:#d0e4df;font-size:12px;margin-top:10px}
+    .ask :focus-visible {outline-color:white}
+    .app > .about-section {margin:16px auto;width:90%}
   </style>
 </head>
 <body>
@@ -944,29 +958,8 @@
       <h1 class="person-name" id="personName">曾義翔</h1>
       <p class="brand-line" id="brandLine">翔買鶴厝｜台中買房收租顧問</p>
       <p class="one-liner" id="oneLiner">買房先比價，收租先算帳</p>
-      <p class="hero-support">在台中買房、換屋或收租？先用實價登錄比行情，再算月付、空租和現金流。</p>
-      <div class="quick-actions">
-      <a class="primary-cta" data-contact-line href="https://line.me/R/ti/p/@825gowqf" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-首屏LINE@問投報">
-        <svg class="primary-cta-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.365 9.863c.349.03.623.313.623.66v2.955c0 .347-.274.63-.623.66l-.087.006H16.89v1.272h2.388c.349.03.623.313.623.66v.147c0 .348-.274.63-.623.66l-.088.006h-3.235c-.382 0-.692-.31-.692-.692V10.555c0-.382.31-.692.692-.692h3.41zm-6.289 0c.382 0 .692.31.692.692v5.698c0 .382-.31.692-.692.692-.382 0-.692-.31-.692-.692v-5.698c0-.382.31-.692.692-.692zm-2.88 0c.349.03.623.313.623.66v5.526c0 .348-.274.63-.623.66l-.088.006c-.22 0-.414-.1-.539-.257l-2.616-3.693v3.112c0 .348-.274.63-.623.66l-.088.006c-.349-.03-.623-.313-.623-.66V10.555c0-.348.274-.63.623-.66l.088-.006c.22 0 .414.1.539.257l2.616 3.693v-3.112c0-.348.274-.63.623-.66l.088-.006zm-6.423 0c.382 0 .692.31.692.692v5.698c0 .382-.31.692-.692.692h-.088c-.349-.03-.623-.313-.623-.66V10.555c0-.382.31-.692.692-.692h.019zM12 2C6.477 2 2 6.012 2 10.963c0 2.923 1.56 5.518 3.963 7.085.155.101.25.275.25.465 0 .04-.004.08-.014.12l-.469 1.724c-.07.257.172.483.415.388l2.36-.925c.148-.058.313-.051.455.02C9.972 20.25 10.97 20.4 12 20.4c5.523 0 10-4.012 10-8.963C22 6.487 17.523 2 12 2z"/></svg>
-        <span>用 LINE 問買房／收租</span>
-      </a>
-        <div class="quick-grid">
-          <a class="quick-link" data-owner-line href="https://line.me/ti/p/omdeW4oKS0" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-首屏屋主LINE">屋主賣房諮詢</a>
-          <a class="quick-link" href="tseng-yi-hsiang.vcf" download data-goatcounter-click="點擊-首屏儲存名片">儲存電子名片</a>
-        </div>
-      </div>
-      <details id="about" class="about-section">
-        <summary>關於翔哥｜我為什麼先幫你算帳</summary>
-        <div class="about-card">
-          <p>我也在台中買房收租。第一次看北區中國醫附近的套房時，我只拿年租金除以總價，以為這樣就算完了。後來把空租、維護和房貸一起列進試算，才發現原本的出價並不划算。</p>
-          <p>所以在你下斡旋前，我會和你一起看三件事：</p>
-          <ol class="about-list">
-            <li>扣除空租、維護等營運成本後的淨租金投報率</li>
-            <li>扣除房貸本息後，每月還剩多少現金流</li>
-            <li>附近的租金行情，以及空租時能不能負擔</li>
-          </ol>
-          <p class="about-closing">先算清楚，再決定值不值得出價。</p>
-        </div>
+      <p class="intro">你現在最想弄清楚哪件事？</p>
+
       </details>
     </header>
 
@@ -975,10 +968,10 @@
         <li><button type="button" class="tab is-active" data-tab="buy" id="tab-buy" role="tab" aria-selected="true" aria-controls="pane-buy">買房</button></li>
         <li><button type="button" class="tab" data-tab="sell" id="tab-sell" role="tab" aria-selected="false" aria-controls="pane-sell">賣房</button></li>
         <li><button type="button" class="tab" data-tab="rent" id="tab-rent" role="tab" aria-selected="false" aria-controls="pane-rent">收租</button></li>
-        <li><button type="button" class="tab" data-tab="tenant" id="tab-tenant" role="tab" aria-selected="false" aria-controls="pane-tenant">租客</button></li>
+        <li><button type="button" class="tab" data-tab="tenant" id="tab-tenant" role="tab" aria-selected="false" aria-controls="pane-tenant">租屋</button></li>
       </ul>
       <div class="tabs-secondary" role="tablist" aria-label="其他分頁">
-        <button type="button" class="tab-secondary" data-tab="contact" id="tab-contact" role="tab" aria-selected="false" aria-controls="pane-contact">聯絡翔哥</button>
+        <button type="button" class="tab-secondary" data-tab="contact" id="tab-contact" role="tab" aria-selected="false" aria-controls="pane-contact">其他聯絡方式・儲存名片</button>
       </div>
     </nav>
 
@@ -989,7 +982,17 @@
     <main class="main">
       <section class="pane is-active" id="pane-buy" role="tabpanel" aria-labelledby="tab-buy">
         <h2 class="pane-title">買房</h2>
-        <h3 class="section-label featured-title" id="featured-buy">主打工具</h3>
+        <article class="ask" id="ask-buy">
+          <h3>這間房開這個價，值得去看嗎？</h3>
+          <p>貼上物件連結，我陪你比附近類似房子的成交價。還沒選到房，也可以先從每月能負擔的金額聊起。</p>
+          <div class="starter">
+            <span>翔哥好，我想在台中買房，可以幫我看看這間的開價和月付嗎？</span>
+            <button type="button" class="copy-start" data-goatcounter-click="複製開場-buy">複製這句話</button>
+          </div>
+          <a class="talk" data-contact-line href="https://line.me/R/ti/p/@825gowqf" target="_blank" rel="noopener noreferrer" data-goatcounter-click="諮詢LINE-buy">用 LINE 問開價與月付 ↗</a>
+          <small>週一至週五 10:00–18:00 回覆，其他時間可留言</small>
+        </article>
+        <h3 class="section-label featured-title" id="featured-buy">自己查成交價、試算預算</h3>
         <div class="group" id="list-buy-featured">
           <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/price-check/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-開價合不合理">
             <div class="cell-body">
@@ -1037,7 +1040,7 @@
           </a>
         </div>
 
-        <h3 class="section-label">小知識</h3>
+        <h3 class="section-label">延伸閱讀</h3>
         <div class="knowledge-block" id="list-buy-knowledge">
           <div class="group">
             <a class="cell is-link" href="https://alex15ander.github.io/ecard/buy/" data-goatcounter-click="點擊-買房知識">
@@ -1060,27 +1063,6 @@
           </div>
         </div>
 
-        <section class="rental-example" aria-labelledby="rental-example">
-          <span class="case-label">試算示意 · 非真實成交</span>
-          <h3 id="rental-example" tabindex="-1">月租有 14,500 元，最後每月剩多少？</h3>
-          <p class="case-assumptions">假設成交 360 萬元、買入費用 10 萬元，一年空租 1 個月、營運支出 27,500 元。房貸 252 萬元，假設利率 2.5%、30 年本息平均攤還。</p>
-          <dl class="case-metrics">
-            <div><dt>毛租金投報率</dt><dd>4.83%</dd></div>
-            <div><dt>淨租金投報率</dt><dd>3.57%</dd></div>
-            <div><dt>扣掉房貸後，平均每月</dt><dd>約 +1,043 元</dd></div>
-          </dl>
-          <p class="case-sensitivity"><strong>多空租 1 個月呢？</strong> 若其他條件不變，平均每月會變成<strong>約負 165 元</strong>。租金沒降，只是少租一個月，就從正轉負。</p>
-          <details class="case-details">
-            <summary>看數字怎麼算</summary>
-            <ul>
-              <li>毛投報用滿租年租金 174,000 元 ÷ 成交價 360 萬元。</li>
-              <li>淨投報用實收租金 159,500 元 − 營運支出 27,500 元，剩 132,000 元，再 ÷ 含買入費用的總成本 370 萬元。</li>
-              <li>現金流用 132,000 元 ÷ 12 個月，再扣約 9,957 元的房貸本息。空租 2 個月時，年淨租金降至 117,500 元。</li>
-            </ul>
-          </details>
-          <p class="case-note">金額均為新臺幣。假設營運支出含例行維護、管理及持有稅費；未計租金所得稅、大修或出售成本。數字並非當地行情、貸款報價或收益承諾。</p>
-          <a class="quick-link" data-contact-line href="https://line.me/R/ti/p/@825gowqf" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-收租試算案例LINE">貼物件連結，用 LINE 問試算</a>
-        </section>
         <section class="secondary-tools" id="more-buy">
           <h3 class="section-label">其他工具</h3>
           <div class="group" id="list-buy-tools">
@@ -1139,7 +1121,17 @@
 
       <section class="pane" id="pane-sell" role="tabpanel" aria-labelledby="tab-sell">
         <h2 class="pane-title">賣房</h2>
-        <h3 class="section-label featured-title" id="featured-sell">主打工具</h3>
+        <article class="ask" id="ask-sell">
+          <h3>房子賣掉後，手上能剩多少？</h3>
+          <p>告訴我行政區、屋齡和大約坪數，先對照附近成交行情。想換屋，也可以一起估算扣掉剩餘房貸和費用後能動用的資金。</p>
+          <div class="starter">
+            <span>翔哥好，我想賣房，可以先幫我估行情和賣掉後能拿回多少嗎？</span>
+            <button type="button" class="copy-start" data-goatcounter-click="複製開場-sell">複製這句話</button>
+          </div>
+          <a class="talk" data-owner-line href="https://line.me/ti/p/omdeW4oKS0" target="_blank" rel="noopener noreferrer" data-goatcounter-click="諮詢LINE-sell">用屋主 LINE 問賣價 ↗</a>
+          <small>週一至週五 10:00–18:00 回覆，其他時間可留言</small>
+        </article>
+        <h3 class="section-label featured-title" id="featured-sell">自己估售價與實拿金額</h3>
         <div class="group" id="list-sell-featured">
           <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/price-check/?from=sell" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-開價合不合理">
             <div class="cell-body">
@@ -1156,7 +1148,7 @@
             <span class="chevron" aria-hidden="true"></span>
           </a>
         </div>
-        <h3 class="section-label">小知識</h3>
+        <h3 class="section-label">延伸閱讀</h3>
         <div class="group" id="list-sell-knowledge">
           <a class="cell is-link" href="https://alex15ander.github.io/ecard/sell/" data-goatcounter-click="點擊-賣房">
             <div class="cell-body"><div class="cell-title">賣房</div></div>
@@ -1206,7 +1198,17 @@
 
       <section class="pane" id="pane-rent" role="tabpanel" aria-labelledby="tab-rent">
         <h2 class="pane-title">收租</h2>
-        <h3 class="section-label featured-title" id="featured-rent">主打工具</h3>
+        <article class="ask" id="ask-rent">
+          <h3>每月收到租金，還要貼錢嗎？</h3>
+          <p>給我總價和預估月租，我陪你把房貸、維護費和空租月份算進去，看看每月能留下多少。</p>
+          <div class="starter">
+            <span>翔哥好，我想買房收租，可以幫我算一下多空租一個月會差多少嗎？</span>
+            <button type="button" class="copy-start" data-goatcounter-click="複製開場-rent">複製這句話</button>
+          </div>
+          <a class="talk" data-contact-line href="https://line.me/R/ti/p/@825gowqf" target="_blank" rel="noopener noreferrer" data-goatcounter-click="諮詢LINE-rent">用 LINE 問收租現金流 ↗</a>
+          <small>週一至週五 10:00–18:00 回覆，其他時間可留言</small>
+        </article>
+        <h3 class="section-label featured-title" id="featured-rent">自己試算租金與投報率</h3>
         <div class="group" id="list-rent-featured">
           <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/rental-calculator" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-套房租金投報率">
             <div class="cell-body">
@@ -1223,8 +1225,28 @@
             <span class="chevron" aria-hidden="true"></span>
           </a>
         </div>
-        <a class="quick-link rent-case-link" href="#rental-example">看一間房的收租試算</a>
-        <h3 class="section-label">小知識</h3>
+        <section class="rental-example" aria-labelledby="rental-example">
+          <span class="case-label">試算示意 · 非真實成交</span>
+          <h3 id="rental-example" tabindex="-1">月租有 14,500 元，最後每月剩多少？</h3>
+          <p class="case-assumptions">假設成交 360 萬元、買入費用 10 萬元，一年空租 1 個月、營運支出 27,500 元。房貸 252 萬元，假設利率 2.5%、30 年本息平均攤還。</p>
+          <dl class="case-metrics">
+            <div><dt>毛租金投報率</dt><dd>4.83%</dd></div>
+            <div><dt>淨租金投報率</dt><dd>3.57%</dd></div>
+            <div><dt>扣掉房貸後，平均每月</dt><dd>約 +1,043 元</dd></div>
+          </dl>
+          <p class="case-sensitivity"><strong>多空租 1 個月呢？</strong> 若其他條件不變，平均每月會變成<strong>約負 165 元</strong>。租金沒降，只是少租一個月，就從正轉負。</p>
+          <details class="case-details">
+            <summary>看數字怎麼算</summary>
+            <ul>
+              <li>毛投報用滿租年租金 174,000 元 ÷ 成交價 360 萬元。</li>
+              <li>淨投報用實收租金 159,500 元 − 營運支出 27,500 元，剩 132,000 元，再 ÷ 含買入費用的總成本 370 萬元。</li>
+              <li>現金流用 132,000 元 ÷ 12 個月，再扣約 9,957 元的房貸本息。空租 2 個月時，年淨租金降至 117,500 元。</li>
+            </ul>
+          </details>
+          <p class="case-note">金額均為新臺幣。假設營運支出含例行維護、管理及持有稅費；未計租金所得稅、大修或出售成本。數字並非當地行情、貸款報價或收益承諾。</p>
+          <a class="quick-link" data-contact-line href="https://line.me/R/ti/p/@825gowqf" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-收租試算案例LINE">貼物件連結，用 LINE 問試算</a>
+        </section>
+        <h3 class="section-label">延伸閱讀</h3>
         <div class="group" id="list-rent-knowledge">
           <a class="cell is-link" href="https://alex15ander.github.io/ecard/rent/" data-goatcounter-click="點擊-收租">
             <div class="cell-body"><div class="cell-title">收租</div></div>
@@ -1265,7 +1287,17 @@
 
       <section class="pane" id="pane-tenant" role="tabpanel" aria-labelledby="tab-tenant">
         <h2 class="pane-title">租客</h2>
-        <h3 class="section-label featured-title" id="featured-tenant">主打工具</h3>
+        <article class="ask" id="ask-tenant">
+          <h3>這個月租，在附近算貴嗎？</h3>
+          <p>傳租屋連結，或告訴我路段、房型和月租。一起比附近租金，再確認管理費、車位有沒有算進去。</p>
+          <div class="starter">
+            <span>翔哥好，我在台中找租屋，可以幫我看看這間的月租合不合理嗎？</span>
+            <button type="button" class="copy-start" data-goatcounter-click="複製開場-tenant">複製這句話</button>
+          </div>
+          <a class="talk" data-contact-line href="https://line.me/R/ti/p/@825gowqf" target="_blank" rel="noopener noreferrer" data-goatcounter-click="諮詢LINE-tenant">用 LINE 問租金行情 ↗</a>
+          <small>週一至週五 10:00–18:00 回覆，其他時間可留言</small>
+        </article>
+        <h3 class="section-label featured-title" id="featured-tenant">自己查附近租金</h3>
         <div class="group" id="list-tenant-featured">
           <a class="cell is-link" href="https://alex15ander.github.io/taichung-house/rent-check/" target="_blank" rel="noopener noreferrer" data-goatcounter-click="點擊-租金合不合理">
             <div class="cell-body">
@@ -1282,7 +1314,7 @@
             <span class="chevron" aria-hidden="true"></span>
           </a>
         </div>
-        <h3 class="section-label">小知識</h3>
+        <h3 class="section-label">延伸閱讀</h3>
         <div class="group" id="list-tenant-knowledge">
           <a class="cell is-link" href="https://alex15ander.github.io/ecard/tenant/" data-goatcounter-click="點擊-租客">
             <div class="cell-body"><div class="cell-title">租客</div></div>
@@ -1348,6 +1380,18 @@
       </section>
     </main>
 
+      <details id="about" class="about-section">
+        <summary>關於翔哥｜我為什麼先幫你算帳</summary>
+        <div class="about-card">
+          <p>我也在台中買房收租。第一次看北區中國醫附近的套房時，我只拿年租金除以總價，以為這樣就算完了。後來把空租、維護和房貸一起列進試算，才發現原本的出價並不划算。</p>
+          <p>所以在你下斡旋前，我會和你一起看三件事：</p>
+          <ol class="about-list">
+            <li>扣除空租、維護等營運成本後的淨租金投報率</li>
+            <li>扣除房貸本息後，每月還剩多少現金流</li>
+            <li>附近的租金行情，以及空租時能不能負擔</li>
+          </ol>
+          <p class="about-closing">先算清楚，再決定值不值得出價。</p>
+        </div>
     <footer class="foot">
       <img class="foot-logo" src="assets/logo.png" width="60" height="60" alt="翔買鶴厝 Logo">
       <div class="foot-brand" id="pageFooter">翔買鶴厝 曾義翔</div>
@@ -2153,6 +2197,23 @@
         return { profile: parseProfileCsv(pair[0]), links: parseLinksCsv(pair[1]) };
       }
 
+      document.querySelectorAll(".copy-start").forEach(function (button) {
+        button.addEventListener("click", async function () {
+          var message = button.previousElementSibling;
+          try {
+            await navigator.clipboard.writeText(message.textContent);
+            button.textContent = "已複製，請到 LINE 貼上";
+          } catch (err) {
+            var range = document.createRange();
+            range.selectNodeContents(message);
+            var selection = window.getSelection();
+            selection.removeAllRanges();
+            selection.addRange(range);
+            button.textContent = "請手動複製上方文字";
+          }
+        });
+      });
+
       function switchTab(id, updateHash) {
         if (ALL_TABS.indexOf(id) === -1) id = DEFAULT_TAB;
         document.querySelectorAll("[data-tab]").forEach(function (btn) {
@@ -2192,7 +2253,7 @@
           if (tab === "contact") {
             revealHeading("contact", true);
           } else {
-            var title = document.getElementById("featured-" + tab);
+            var title = document.getElementById("ask-" + tab);
             var nav = btn.closest(".tabs-wrap");
             if (title && nav && title.getBoundingClientRect().top < nav.getBoundingClientRect().bottom) {
               revealHeading(title.id, false);
@@ -2227,7 +2288,7 @@
           return;
         }
         if (window.location.hash === "#rental-example") {
-          switchTab("buy", false);
+          switchTab("rent", false);
           revealHeading("rental-example", true);
           return;
         }
@@ -2241,7 +2302,7 @@
       });
       var initialExample = window.location.hash === "#rental-example";
       var initialBio = window.location.hash === "#about";
-      var initial = (initialExample || initialBio) ? "buy" : resolveTab(window.location.hash);
+      var initial = initialExample ? "rent" : initialBio ? "buy" : resolveTab(window.location.hash);
       switchTab(initial || DEFAULT_TAB, false);
       if (window.location.hash && !initialExample && !initialBio) {
         var canon = initial || DEFAULT_TAB;
