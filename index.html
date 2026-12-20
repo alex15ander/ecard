@@ -208,6 +208,8 @@
     }
 
     .avatar {
+      border: 0; padding: 0; cursor: pointer;
+      touch-action: manipulation; user-select: none;
       width: 96px;
       height: 96px;
       margin-bottom: 10px;
@@ -962,10 +964,10 @@
         <span class="theme-icon theme-icon-moon" aria-hidden="true">🌙</span>
         <span class="theme-icon theme-icon-sun" aria-hidden="true">☀️</span>
       </button>
-      <div class="avatar">
+      <button type="button" class="avatar" aria-label="曾義翔頭像，連按五次開啟知識地圖">
         <img src="assets/avatar.jpg" width="96" height="96" alt="曾義翔" id="avatarImg">
-        <div class="avatar-fallback" id="avatarFallback">翔買鶴厝</div>
-      </div>
+        <span class="avatar-fallback" id="avatarFallback">翔買鶴厝</span>
+      </button>
       <h1 class="person-name" id="personName">曾義翔</h1>
       <p class="brand-line" id="brandLine">翔買鶴厝｜台中買房收租顧問</p>
       <p class="one-liner" id="oneLiner">買房先比價，收租先算帳</p>
@@ -2439,6 +2441,24 @@
           document.documentElement.dataset.source = "fallback";
         }
       });
+
+      (function setupKnowledgeMap() {
+        var avatar = document.querySelector(".profile .avatar");
+        var taps = [];
+        document.addEventListener("click", function (event) {
+          if (!avatar.contains(event.target)) {
+            taps = [];
+            return;
+          }
+          var now = Date.now();
+          taps = taps.filter(function (time) { return now - time < 3000; });
+          taps.push(now);
+          if (taps.length === 5) {
+            taps = [];
+            window.location.assign("knowledge-map.html");
+          }
+        }, true);
+      })();
 
       (function setupSecretStats() {
         var logo = document.querySelector(".foot-logo");
