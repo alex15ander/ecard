@@ -1,14 +1,10 @@
 {
-  "updated_at": "2026-12-20T19:42:44+08:00",
+  "updated_at": "2026-12-21T05:09:33+08:00",
   "views": {
-    "days_7": 9,
-    "days_30": 69
+    "days_7": 7,
+    "days_30": 74
   },
   "daily": [
-    {
-      "date": "2026-11-21",
-      "views": 0
-    },
     {
       "date": "2026-11-22",
       "views": 0
@@ -123,6 +119,10 @@
     },
     {
       "date": "2026-12-20",
+      "views": 7
+    },
+    {
+      "date": "2026-12-21",
       "views": 0
     }
   ],
@@ -130,7 +130,7 @@
     {
       "path": "/ecard",
       "title": "翔買鶴厝｜曾義翔・台中買房收租顧問",
-      "views": 41
+      "views": 44
     },
     {
       "path": "/taichung-house/?d=%E5%8D%97%E5%B1%AF%E5%8D%80",
@@ -138,23 +138,23 @@
       "views": 4
     },
     {
+      "path": "/taichung-house/rental-calculator",
+      "title": "套房租金投報率試算｜翔買鶴厝",
+      "views": 3
+    },
+    {
+      "path": "/taichung-house/price-check",
+      "title": "開價合不合理｜翔買鶴厝",
+      "views": 3
+    },
+    {
       "path": "/taichung-house/districts",
       "title": "台中行政區速查｜翔買鶴厝",
       "views": 3
     },
     {
-      "path": "/taichung-house/rental-calculator",
-      "title": "套房租金投報率試算｜翔買鶴厝",
-      "views": 2
-    },
-    {
       "path": "/taichung-house/population",
       "title": "台灣人口統計｜台中 29 區＋全台縣市總覽 - 翔買鶴厝",
-      "views": 2
-    },
-    {
-      "path": "/taichung-house/price-check",
-      "title": "開價合不合理｜翔買鶴厝",
       "views": 2
     },
     {
@@ -205,15 +205,15 @@
   ],
   "top_clicks": [
     {
+      "name": "點擊-開價合不合理",
+      "views": 4
+    },
+    {
       "name": "點擊-全台中實價登錄",
       "views": 4
     },
     {
       "name": "點擊-台中預售屋解約查詢",
-      "views": 3
-    },
-    {
-      "name": "點擊-開價合不合理",
       "views": 3
     },
     {
@@ -249,6 +249,10 @@
       "views": 2
     },
     {
+      "name": "點擊-全台人口觀測站",
+      "views": 1
+    },
+    {
       "name": "點擊-房東稅費試算",
       "views": 1
     },
@@ -259,16 +263,12 @@
     {
       "name": "點擊-收租試算案例LINE",
       "views": 1
-    },
-    {
-      "name": "點擊-首屏儲存名片",
-      "views": 1
     }
   ],
   "top_sources": [
     {
       "name": "",
-      "views": 81
+      "views": 88
     },
     {
       "name": "www.facebook.com",
