@@ -1,14 +1,10 @@
 {
-  "updated_at": "2026-12-21T22:25:04+08:00",
+  "updated_at": "2026-12-22T21:35:04+08:00",
   "views": {
-    "days_7": 7,
-    "days_30": 74
+    "days_7": 14,
+    "days_30": 81
   },
   "daily": [
-    {
-      "date": "2026-11-22",
-      "views": 0
-    },
     {
       "date": "2026-11-23",
       "views": 0
@@ -123,6 +119,10 @@
     },
     {
       "date": "2026-12-21",
+      "views": 9
+    },
+    {
+      "date": "2026-12-22",
       "views": 0
     }
   ],
@@ -130,7 +130,12 @@
     {
       "path": "/ecard",
       "title": "翔買鶴厝｜曾義翔・台中買房收租顧問",
-      "views": 44
+      "views": 48
+    },
+    {
+      "path": "/taichung-house/rental-calculator",
+      "title": "套房租金投報率試算｜翔買鶴厝",
+      "views": 5
     },
     {
       "path": "/taichung-house/?d=%E5%8D%97%E5%B1%AF%E5%8D%80",
@@ -138,8 +143,8 @@
       "views": 4
     },
     {
-      "path": "/taichung-house/rental-calculator",
-      "title": "套房租金投報率試算｜翔買鶴厝",
+      "path": "/taichung-house/population",
+      "title": "台灣人口統計｜台中 29 區＋全台縣市總覽 - 翔買鶴厝",
       "views": 3
     },
     {
@@ -151,11 +156,6 @@
       "path": "/taichung-house/districts",
       "title": "台中行政區速查｜翔買鶴厝",
       "views": 3
-    },
-    {
-      "path": "/taichung-house/population",
-      "title": "台灣人口統計｜台中 29 區＋全台縣市總覽 - 翔買鶴厝",
-      "views": 2
     },
     {
       "path": "/sale-sheet",
@@ -217,15 +217,19 @@
       "views": 3
     },
     {
+      "name": "點擊-全台／台中人口",
+      "views": 3
+    },
+    {
       "name": "點擊-台中行政區速查",
       "views": 3
     },
     {
-      "name": "點擊-台中實價登錄地圖",
+      "name": "點擊-全台人口觀測站",
       "views": 2
     },
     {
-      "name": "點擊-全台／台中人口",
+      "name": "點擊-台中實價登錄地圖",
       "views": 2
     },
     {
@@ -249,10 +253,6 @@
       "views": 2
     },
     {
-      "name": "點擊-全台人口觀測站",
-      "views": 1
-    },
-    {
       "name": "點擊-房東稅費試算",
       "views": 1
     },
@@ -268,7 +268,7 @@
   "top_sources": [
     {
       "name": "",
-      "views": 88
+      "views": 97
     },
     {
       "name": "www.facebook.com",
