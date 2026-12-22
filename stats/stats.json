@@ -1,14 +1,10 @@
 {
-  "updated_at": "2026-12-22T21:35:04+08:00",
+  "updated_at": "2026-12-23T06:47:03+08:00",
   "views": {
-    "days_7": 14,
-    "days_30": 81
+    "days_7": 15,
+    "days_30": 82
   },
   "daily": [
-    {
-      "date": "2026-11-23",
-      "views": 0
-    },
     {
       "date": "2026-11-24",
       "views": 0
@@ -123,6 +119,10 @@
     },
     {
       "date": "2026-12-22",
+      "views": 2
+    },
+    {
+      "date": "2026-12-23",
       "views": 0
     }
   ],
@@ -130,7 +130,7 @@
     {
       "path": "/ecard",
       "title": "翔買鶴厝｜曾義翔・台中買房收租顧問",
-      "views": 48
+      "views": 49
     },
     {
       "path": "/taichung-house/rental-calculator",
@@ -253,22 +253,22 @@
       "views": 2
     },
     {
+      "name": "點擊-Facebook",
+      "views": 1
+    },
+    {
       "name": "點擊-房東稅費試算",
       "views": 1
     },
     {
       "name": "點擊-首屏屋主LINE",
       "views": 1
-    },
-    {
-      "name": "點擊-收租試算案例LINE",
-      "views": 1
     }
   ],
   "top_sources": [
     {
       "name": "",
-      "views": 97
+      "views": 99
     },
     {
       "name": "www.facebook.com",
