@@ -1,14 +1,10 @@
 {
-  "updated_at": "2026-12-24T21:21:17+08:00",
+  "updated_at": "2026-12-25T06:32:22+08:00",
   "views": {
     "days_7": 15,
-    "days_30": 82
+    "days_30": 83
   },
   "daily": [
-    {
-      "date": "2026-11-25",
-      "views": 0
-    },
     {
       "date": "2026-11-26",
       "views": 0
@@ -123,6 +119,10 @@
     },
     {
       "date": "2026-12-24",
+      "views": 2
+    },
+    {
+      "date": "2026-12-25",
       "views": 0
     }
   ],
@@ -130,7 +130,7 @@
     {
       "path": "/ecard",
       "title": "翔買鶴厝｜曾義翔・台中買房收租顧問",
-      "views": 49
+      "views": 50
     },
     {
       "path": "/taichung-house/rental-calculator",
@@ -205,16 +205,16 @@
   ],
   "top_clicks": [
     {
+      "name": "點擊-台中預售屋解約查詢",
+      "views": 4
+    },
+    {
       "name": "點擊-開價合不合理",
       "views": 4
     },
     {
       "name": "點擊-全台中實價登錄",
       "views": 4
-    },
-    {
-      "name": "點擊-台中預售屋解約查詢",
-      "views": 3
     },
     {
       "name": "點擊-全台／台中人口",
@@ -268,7 +268,7 @@
   "top_sources": [
     {
       "name": "",
-      "views": 99
+      "views": 101
     },
     {
       "name": "www.facebook.com",
