@@ -8,6 +8,7 @@ from __future__ import annotations
 import json
 import os
 import sys
+import tempfile
 import time
 import urllib.error
 import urllib.parse
@@ -42,14 +43,29 @@ def api_get(path: str, params: dict) -> dict:
         },
         method="GET",
     )
-    try:
-        with urllib.request.urlopen(req, timeout=45) as resp:
-            return json.load(resp)
-    except urllib.error.HTTPError as err:
-        body = err.read().decode("utf-8", "replace")[:500]
-        die(f"GoatCounter API {path} failed: HTTP {err.code}: {body}")
-    except urllib.error.URLError as err:
-        die(f"GoatCounter API {path} failed: {err.reason}")
+    for attempt in range(3):
+        try:
+            with urllib.request.urlopen(req, timeout=45) as resp:
+                payload = json.load(resp)
+            if not isinstance(payload, dict) or "error" in payload:
+                die(f"GoatCounter API {path} returned an invalid response")
+            return payload
+        except urllib.error.HTTPError as err:
+            status = err.code
+            err.close()
+            failure = f"HTTP {status}"
+            if status != 429 and not 500 <= status <= 599:
+                die(f"GoatCounter API {path} failed: {failure}")
+        except (TimeoutError, urllib.error.URLError) as err:
+            failure = str(err)
+        except (ValueError, UnicodeError):
+            die(f"GoatCounter API {path} returned invalid JSON")
+
+        if attempt == 2:
+            die(f"GoatCounter API {path} failed after 3 attempts: {failure}")
+        delay = 2 ** (attempt + 1)
+        print(f"GoatCounter API {path} failed: {failure}. Retrying in {delay}s.", file=sys.stderr)
+        time.sleep(delay)
 
 
 def iso(dt: datetime) -> str:
@@ -57,9 +73,11 @@ def iso(dt: datetime) -> str:
 
 
 def pageviews(payload: dict) -> int:
-    total = int(payload.get("total") or 0)
-    events = int(payload.get("total_events") or 0)
-    return max(0, total - events)
+    total = payload.get("total")
+    events = payload.get("total_events", 0)
+    if type(total) is not int or type(events) is not int or not 0 <= events <= total:
+        die("GoatCounter API /stats/total returned invalid totals")
+    return total - events
 
 
 def daterange(start_date, days: int):
@@ -146,7 +164,15 @@ def main() -> None:
         "top_clicks": clicks[:TOP_N],
         "top_sources": sources[:TOP_N],
     }
-    OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    with tempfile.NamedTemporaryFile(mode="w", encoding="utf-8", dir=OUT.parent, delete=False) as output:
+        temporary_path = Path(output.name)
+        try:
+            json.dump(payload, output, ensure_ascii=False, indent=2)
+            output.write("\n")
+            output.close()
+            temporary_path.replace(OUT)
+        finally:
+            temporary_path.unlink(missing_ok=True)
     print(
         "Wrote stats.json: views_7={days_7} views_30={days_30} pages={pages} clicks={clicks} sources={sources}".format(
             days_7=payload["views"]["days_7"],
