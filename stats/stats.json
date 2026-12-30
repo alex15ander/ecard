@@ -1,14 +1,10 @@
 {
-  "updated_at": "2026-12-30T21:44:50+08:00",
+  "updated_at": "2026-12-31T07:46:26+08:00",
   "views": {
-    "days_7": 5,
-    "days_30": 75
+    "days_7": 4,
+    "days_30": 62
   },
   "daily": [
-    {
-      "date": "2026-12-01",
-      "views": 19
-    },
     {
       "date": "2026-12-02",
       "views": 0
@@ -124,13 +120,17 @@
     {
       "date": "2026-12-30",
       "views": 0
+    },
+    {
+      "date": "2026-12-31",
+      "views": 0
     }
   ],
   "top_pages": [
     {
       "path": "/ecard",
       "title": "翔買鶴厝｜曾義翔・台中買房收租顧問",
-      "views": 50
+      "views": 42
     },
     {
       "path": "/taichung-house/rental-calculator",
@@ -148,38 +148,18 @@
       "views": 3
     },
     {
-      "path": "/taichung-house/?d=%E5%8D%97%E5%B1%AF%E5%8D%80",
-      "title": "翔買鶴厝｜台中買房收租顧問 - 全台中實價登錄趨勢查詢",
-      "views": 3
-    },
-    {
       "path": "/taichung-house/districts",
       "title": "台中行政區速查｜翔買鶴厝",
       "views": 2
     },
     {
+      "path": "/taichung-house/?d=%E5%8D%97%E5%B1%AF%E5%8D%80",
+      "title": "翔買鶴厝｜台中買房收租顧問 - 全台中實價登錄趨勢查詢",
+      "views": 2
+    },
+    {
       "path": "/taichung-house/tax-calculator",
       "title": "出租身分稅費試算：一般房東 vs 公益出租人 vs 社宅包租代管｜翔買鶴厝",
-      "views": 1
-    },
-    {
-      "path": "/ecard/tenant",
-      "title": "租客知識｜翔買鶴厝",
-      "views": 1
-    },
-    {
-      "path": "/taichung-house/rent-check",
-      "title": "租金合不合理｜翔買鶴厝",
-      "views": 1
-    },
-    {
-      "path": "/taichung-house/rent-lookup/?from=rent",
-      "title": "台中租金查詢｜翔買鶴厝",
-      "views": 1
-    },
-    {
-      "path": "/ecard/sell",
-      "title": "賣房知識｜翔買鶴厝",
       "views": 1
     },
     {
@@ -217,10 +197,6 @@
       "views": 3
     },
     {
-      "name": "點擊-全台中實價登錄",
-      "views": 3
-    },
-    {
       "name": "點擊-全台人口觀測站",
       "views": 2
     },
@@ -230,6 +206,10 @@
     },
     {
       "name": "點擊-台中行政區速查",
+      "views": 2
+    },
+    {
+      "name": "點擊-全台中實價登錄",
       "views": 2
     },
     {
@@ -257,22 +237,22 @@
       "views": 1
     },
     {
-      "name": "點擊-首屏LINE@問投報",
+      "name": "點擊-切換深色",
       "views": 1
     },
     {
-      "name": "點擊-租客",
+      "name": "點擊-切換淺色",
       "views": 1
     }
   ],
   "top_sources": [
     {
       "name": "",
-      "views": 91
+      "views": 79
     },
     {
       "name": "www.facebook.com",
-      "views": 7
+      "views": 2
     },
     {
       "name": "l.instagram.com",
