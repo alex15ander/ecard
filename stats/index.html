@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html data-ecard-ux="stats" lang="zh-TW">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
@@ -234,6 +234,7 @@
       .stat-value { font-size: 28px; }
     }
   </style>
+<link rel="stylesheet" href="../assets/subpage-ux.css">
 </head>
 <body>
   <div class="page-container">
@@ -256,6 +257,7 @@
         <p class="page-subtitle">電子名片與相關頁面近 30 天的瀏覽與連結點擊，每 6 小時更新一次。</p>
       </div>
     </header>
+<nav class="ux-subnav" id="uxTop" tabindex="-1" aria-label="目前位置"><span class="ux-trail"><span>電子名片</span><span aria-hidden="true">›</span><span aria-current="page">名片統計</span></span></nav>
 
     <div class="stat-grid">
       <section class="card stat-card">
@@ -295,7 +297,8 @@
 
     <p class="updated" id="updated">最後更新：尚未更新</p>
     <div class="site-sign-off">翔買鶴厝</div>
-    <p class="status" id="status" hidden></p>
+    <button class="ux-btn" id="uxStatsRefresh" type="button" hidden>更新統計</button>
+    <p class="status" id="status" role="status" hidden></p>
   </div>
   <script>
     (function () {
@@ -373,13 +376,20 @@
         return "最後更新：" + get("year") + "/" + get("month") + "/" + get("day") + " " + get("hour") + ":" + get("minute") + "（台北時間）";
       }
 
-      fetch("./stats.json", { cache: "no-store" })
+      var refreshing=false, loaded=false, refreshBtn=$("uxStatsRefresh");
+      refreshBtn.hidden=false;
+      function refreshStats(){
+      if(refreshing)return;
+      refreshing=true;refreshBtn.disabled=true;refreshBtn.textContent="更新中…";
+      $("status").hidden=false;$("status").textContent="正在讀取統計資料…";
+      var ctl=new AbortController(),timeout=setTimeout(function(){ctl.abort();},12000);
+      fetch("./stats.json", { cache: "no-store", signal:ctl.signal })
         .then(function (res) {
           if (!res.ok) throw new Error("HTTP " + res.status);
           return res.json();
         })
         .then(function (data) {
-          data = data || {};
+          if(!data||!data.updated_at||!data.views||!Number.isFinite(data.views.days_7)||!Number.isFinite(data.views.days_30)||!Array.isArray(data.daily)||!Array.isArray(data.top_pages)||!Array.isArray(data.top_clicks)||!Array.isArray(data.top_sources))throw new Error("invalid data");
           var views = data.views || {};
           $("views7").textContent = fmt.format(views.days_7 || 0);
           $("views30").textContent = fmt.format(views.days_30 || 0);
@@ -387,14 +397,17 @@
           renderList("topPages", "emptyPages", data.top_pages, "path");
           renderList("topClicks", "emptyClicks", data.top_clicks, "name");
           renderList("topSources", "emptySources", data.top_sources, "name");
-          $("updated").textContent = formatUpdated(data.updated_at);
+          $("updated").textContent = formatUpdated(data.updated_at);loaded=true;$("status").hidden=false;$("status").textContent="已讀取統計快照（以資料時間為準）。";
         })
         .catch(function () {
           $("status").hidden = false;
-          $("status").textContent = "目前讀不到統計資料。";
-        });
+          $("status").textContent = loaded?"更新失敗，保留上次統計。":"目前讀不到統計資料，請重試。";
+        }).finally(function(){clearTimeout(timeout);refreshing=false;refreshBtn.disabled=false;refreshBtn.textContent="更新統計";});
+      }
+      refreshBtn.addEventListener("click",refreshStats);refreshStats();
     })();
   </script>
   <script src="../assets/theme.js"></script>
+<script src="../assets/subpage-ux.js"></script>
 </body>
 </html>

@@ -1,0 +1,47 @@
+/* Scoped: public eCard subpages; no data or calculation changes. */
+[data-ecard-ux] .ux-subnav{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;margin:8px 0 14px;font-size:14px;color:inherit}
+[data-ecard-ux] .ux-subnav .ux-trail{display:flex;align-items:center;gap:7px;flex-wrap:wrap;min-width:0}
+[data-ecard-ux] .ux-subnav a{color:inherit;font-weight:650;text-decoration:underline;text-underline-offset:.15em;display:inline-flex;align-items:center;min-height:44px;padding:4px 2px}
+[data-ecard-ux] .ux-subnav [aria-current=page]{font-weight:750;overflow-wrap:anywhere}
+[data-ecard-ux] .ux-btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:7px 12px;border:1px solid currentColor;border-radius:10px;background:transparent;color:inherit;cursor:pointer;font:inherit;font-size:13px;font-weight:650;line-height:1.3}
+[data-ecard-ux] .ux-return{display:flex;width:max-content;max-width:100%;margin:14px 0;text-decoration:none}
+[data-ecard-ux] .ux-theme-label{font-size:11px;font-weight:650;line-height:1.3;white-space:nowrap}
+[data-ecard-ux] .theme-toggle.ux-theme-ready{width:auto;min-width:56px;min-height:44px;height:auto;gap:2px;flex-direction:column;padding:4px 6px;border-radius:10px}
+[data-ecard-ux] .nav-back-pill,[data-ecard-ux] .index-link,[data-ecard-ux] .back-to-index-btn,[data-ecard-ux] .brand-nav-link{min-height:44px}
+[data-ecard-ux] .checklist-item{min-height:44px}
+[data-ecard-ux] .checklist-clear-btn,[data-ecard-ux] .ux-undo{min-height:44px}
+[data-ecard-ux] .ux-toast{position:fixed;z-index:99;left:50%;bottom:calc(16px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);max-width:calc(100vw - 32px);width:max-content;border-radius:12px;padding:10px 14px;background:var(--color-ink,var(--ink,#142538));color:var(--color-bg,var(--bg,#fff));box-shadow:0 3px 20px #0003;font-size:14px;line-height:1.5;pointer-events:none}
+[data-ecard-ux] .ux-toast:empty{display:none}
+[data-ecard-ux] .ux-progress{margin:8px 0;font-size:13px;line-height:1.5}
+[data-ecard-ux] [hidden]{display:none!important}
+[data-ecard-ux] :focus-visible{outline:2px solid var(--color-focus,var(--a,var(--accent,#278286)));outline-offset:2px}
+[data-ecard-ux=timeline] .page-container.timeline-page{max-width:720px}
+[data-ecard-ux=timeline] .tl-chip,[data-ecard-ux=timeline] .tl-segment button,[data-ecard-ux=timeline] .tl-year-nav a{min-height:44px}
+/* Single column timeline when constrained, matching original phone layouts. */
+[data-ecard-ux=population] body{max-width:720px;padding-inline:clamp(14px,3vw,20px)}
+[data-ecard-ux=population] .overview,[data-ecard-ux=population] .pyramid{grid-template-columns:minmax(0,1fr);gap:12px}
+[data-ecard-ux=population] .stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+[data-ecard-ux=population] button:not(.age),[data-ecard-ux=population] select,[data-ecard-ux=population] input[type=range]{min-height:44px}
+[data-ecard-ux=population] .age{min-height:44px}
+[data-ecard-ux=population] #slider{margin:12px 0}
+[data-ecard-ux=map] button,[data-ecard-ux=map] select,[data-ecard-ux=cancel] button,[data-ecard-ux=cancel] select,[data-ecard-ux=cancel] input{min-height:44px}
+[data-ecard-ux=map][data-theme=dark]{color-scheme:dark;--ink:#edf6f2;--muted:#bacbc6;--paper:#132526;--line:#4b6463;--navy:#80ddd2}
+[data-ecard-ux=map][data-theme=dark] .panel,[data-ecard-ux=map][data-theme=dark] button,[data-ecard-ux=map][data-theme=dark] select{background:#203738;border-color:#647d7b}
+[data-ecard-ux=map][data-theme=dark] button[aria-pressed=true]{background:#286368;color:#fff}
+[data-ecard-ux=map][data-theme=dark] .row:hover:not([aria-pressed=true]){background:#305050}
+[data-ecard-ux=map][data-theme=dark] .row{border-bottom-color:var(--line)}
+[data-ecard-ux=map][data-theme=dark] .detailoutput b,[data-ecard-ux=map][data-theme=dark] footer a,[data-ecard-ux=map][data-theme=dark] .kicker{color:#9bdbd3}
+[data-ecard-ux=map][data-theme=dark] .north{color:#123f4c}
+/* Keep original map palette and canvas dark for readability of existing data/labels. */
+[data-ecard-ux=graph] main{max-width:720px}
+[data-ecard-ux=graph] .layout{grid-template-columns:minmax(0,1fr);gap:12px}
+[data-ecard-ux=graph] canvas{height:clamp(340px,50vh,510px);min-height:340px}
+[data-ecard-ux=graph] button,[data-ecard-ux=graph] select{min-height:44px}
+[data-ecard-ux=graph][data-theme=light] body{background:#f2f5f8;color:#162d41}
+[data-ecard-ux=graph][data-theme=light] header p,[data-ecard-ux=graph][data-theme=light] small{color:#455e73}
+[data-ecard-ux=graph][data-theme=light] aside{background:#fff;border-color:#c3d4e1}
+[data-ecard-ux=graph][data-theme=light] button,[data-ecard-ux=graph][data-theme=light] select{background:#ecf3f7;color:#163350;border-color:#8096ac}
+[data-ecard-ux=graph][data-theme=light] button[aria-pressed=true]{background:#d4edf0;color:#113b47;border-color:#196770}
+[data-ecard-ux=graph][data-theme=light] a{color:#176e68}
+@media(prefers-reduced-motion:reduce){html[data-ecard-ux],html[data-ecard-ux] *{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:0s!important}}
+@media(max-width:399px){[data-ecard-ux] .theme-toggle.ux-theme-ready{min-width:48px;padding:3px;gap:2px}[data-ecard-ux] .ux-theme-label{font-size:10px}}

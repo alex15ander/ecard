@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="zh-TW">
+<html data-ecard-ux="timeline" lang="zh-TW">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
@@ -547,7 +547,7 @@
     .tl-card { overflow-wrap: anywhere; position: relative; }
     .tl-empty { background: var(--color-surface); border-radius: 18px; padding-inline: 16px; }
     .tl-timeline.is-empty::before { display: none; }
-    @media (max-width: 760px) {
+    @media (min-width: 0px) {
       .tl-timeline::before { left: 11px; transform: none; }
       .tl-year { align-self: flex-start; }
       .tl-item.side-nation, .tl-item.side-taichung { justify-content: flex-start; padding: 0 0 0 28px; }
@@ -561,6 +561,7 @@
       html { scroll-behavior: auto; }
     }
   </style>
+<link rel="stylesheet" href="../assets/subpage-ux.css">
 </head>
 <body>
 
@@ -585,6 +586,7 @@
         <p class="page-subtitle">1999 年 921 至今，全台與台中影響房市的大事，由新到舊。</p>
       </div>
     </header>
+<nav class="ux-subnav" id="uxTop" tabindex="-1" aria-label="目前位置"><span class="ux-trail"><span>電子名片</span><span aria-hidden="true">›</span><span aria-current="page">房市大事記</span></span></nav>
 
     <section class="tl-controls" id="controls" aria-label="篩選">
       <form class="tl-search" id="eventSearchForm" role="search" aria-label="查詢房市事件">
@@ -644,7 +646,7 @@
       <section class="tl-timeline" id="timeline" aria-label="房市大事時間軸">
         <!-- 動態載入時間軸事件 -->
       </section>
-    </main>
+    <a class="ux-btn ux-return" href="#uxTop">↑ 回到頁首</a></main>
 
     <footer class="verification-footer">
       <div>
@@ -990,5 +992,6 @@
   </script>
   <script src="../assets/theme.js"></script>
   <script data-goatcounter="https://alex15ander-ecard.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<script src="../assets/subpage-ux.js"></script>
 </body>
 </html>
