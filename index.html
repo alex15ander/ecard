@@ -955,6 +955,29 @@
     .ask small {display:block;text-align:center;color:#F1E5D5;font-size:12px;margin-top:10px}
     .ask :focus-visible {outline-color:white}
     .app > .about-section {margin:16px auto;width:90%}
+    /* Usability: page location, real refresh status, keyboard/touch feedback. */
+    .profile {padding-right:80px}
+    .intro {margin-right:-60px}
+    .theme-toggle {width:64px;min-height:44px;height:auto;border-radius:10px;flex-direction:column;gap:3px;padding:5px 3px;font-size:17px}
+    .theme-label {font-size:11px;line-height:1.3;font-weight:650;white-space:nowrap}
+    .tab {min-height:44px}
+    .tab.is-active {font-weight:750;box-shadow:inset 0 -3px 0 var(--color-accent), var(--shadow-seg)}
+    .fold > summary {min-height:48px}
+    .cell {min-height:48px}
+    .copy-start {text-align:left;padding:0 5px}
+    .ux-location {display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:0 var(--space-page) 5px;font-size:13px;line-height:1.4;color:var(--color-secondary)}
+    .ux-location strong {color:var(--color-ink);font-weight:700}
+    .ux-source {display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 var(--space-page) 8px;min-width:0}
+    .ux-source span {font-size:12px;color:var(--color-secondary);line-height:1.45;min-width:0;overflow-wrap:anywhere}
+    .ux-button {font:inherit;font-size:13px;min-height:44px;padding:8px 12px;border:1px solid var(--color-separator);border-radius:10px;color:var(--color-accent);background:var(--color-surface);font-weight:650;cursor:pointer;flex-shrink:0}
+    .ux-button:hover {background:var(--color-accent-soft)}
+    .ux-button:disabled {opacity:0.7}
+    .ux-return {display:block;margin:0 auto 15px}
+    .ux-toast {position:fixed;z-index:40;bottom:calc(18px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);max-width:min(480px,calc(100% - 32px));width:max-content;background:var(--color-ink);color:var(--color-bg);padding:12px 17px;border-radius:12px;font-size:15px;line-height:1.5;box-shadow:var(--shadow-cta);opacity:0;pointer-events:none;transition:opacity .16s ease}
+    .ux-toast.is-visible {opacity:1}
+    .ux-toast:empty {padding:0}
+    html:not(.js) .ux-location, html:not(.js) .ux-source, html:not(.js) .ux-return, html:not(.js) .ux-toast, html:not(.js) .theme-toggle {display:none}
+    @media(prefers-reduced-motion:reduce){.ux-toast,.tab,.tab-secondary,.primary-cta {transition:none !important} html.js .pane.is-active {animation:none !important} html {scroll-behavior:auto !important}}
   </style>
 </head>
 <body>
@@ -963,6 +986,7 @@
       <button type="button" class="theme-toggle" id="themeToggle" aria-label="切換深色模式" title="切換深色">
         <span class="theme-icon theme-icon-moon" aria-hidden="true">🌙</span>
         <span class="theme-icon theme-icon-sun" aria-hidden="true">☀️</span>
+        <span class="theme-label" aria-hidden="true">深色模式</span>
       </button>
       <button type="button" class="avatar" aria-label="曾義翔頭像，連按五次開啟知識地圖">
         <img src="assets/avatar.jpg" width="96" height="96" alt="曾義翔" id="avatarImg">
@@ -988,6 +1012,11 @@
       </div>
     </nav>
 
+    <div class="ux-location" aria-label="目前所在位置"><span>電子名片</span><span aria-hidden="true">›</span><strong id="uxLocation">買房</strong></div>
+    <div class="ux-source" aria-label="名片資料狀態">
+      <span id="uxSourceStatus" role="status" aria-live="polite" aria-atomic="true">準備更新工具與聯絡資訊</span>
+      <button class="ux-button" type="button" id="uxRefresh">更新資訊</button>
+    </div>
     <div class="tab-desc-wrap">
       <p class="tab-desc" id="tabDesc">想買房、換屋，或買來收租，先從這裡看。</p>
     </div>
@@ -1438,6 +1467,7 @@
           <p class="about-closing">先算清楚，再決定值不值得出價。</p>
         </div>
       </details>
+    <button type="button" class="ux-return ux-button" id="uxReturn">↑ 回到分頁</button>
     <footer class="foot">
       <img class="foot-logo" src="assets/logo.png" width="60" height="60" alt="翔買鶴厝 Logo">
       <div class="foot-brand" id="pageFooter">翔買鶴厝 曾義翔</div>
@@ -1450,6 +1480,7 @@
     </footer>
   </div>
 
+  <div class="ux-toast" id="uxToast" role="status" aria-live="polite" aria-atomic="true"></div>
   <script>
     window.ECARD_FALLBACK = {
       profile: {
@@ -2277,8 +2308,8 @@
           "/gviz/tq?tqx=out:csv&headers=1&gid=" + gid + "&t=" + Date.now();
       }
 
-      async function fetchCsv(url) {
-        var res = await fetch(url, { cache: "no-store" });
+      async function fetchCsv(url, signal) {
+        var res = await fetch(url, { cache: "no-store", signal: signal });
         if (!res.ok) throw new Error("HTTP " + res.status);
         var text = await res.text();
         if (!text || /^\s*</.test(text)) throw new Error("sheet returned non-CSV");
@@ -2286,8 +2317,30 @@
       }
 
       async function loadSheet() {
-        var pair = await Promise.all([fetchCsv(csvUrl(GID_PROFILE)), fetchCsv(csvUrl(GID_LINKS))]);
-        return { profile: parseProfileCsv(pair[0]), links: parseLinksCsv(pair[1]) };
+        var ctl = new AbortController();
+        var timeout = setTimeout(function () { ctl.abort(); }, 12000);
+        try {
+          var pair = await Promise.all([fetchCsv(csvUrl(GID_PROFILE), ctl.signal), fetchCsv(csvUrl(GID_LINKS), ctl.signal)]);
+          var data = { profile: parseProfileCsv(pair[0]), links: parseLinksCsv(pair[1]) };
+          // Reject empty/header-only or non-usable sheet responses before replacing known data.
+          if (!data.profile.name || !isValidCache({version:CACHE_VERSION,data:data}) ||
+              !data.links.some(function (item) { return !!item.url; })) {
+            throw new Error("incomplete sheet data");
+          }
+          return data;
+        } finally { clearTimeout(timeout); ctl.abort(); }
+      }
+
+      var toastTimer;
+      function showToast(message) {
+        var toast = document.getElementById("uxToast");
+        clearTimeout(toastTimer);
+        toast.textContent = message;
+        toast.classList.add("is-visible");
+        toastTimer = setTimeout(function () {
+          toast.classList.remove("is-visible");
+          toast.textContent = "";
+        }, 3500);
       }
 
       document.querySelectorAll(".copy-start").forEach(function (button) {
@@ -2296,6 +2349,7 @@
           try {
             await navigator.clipboard.writeText(message.textContent);
             button.textContent = "已複製，請到 LINE 貼上";
+            showToast("已複製文字，請到 LINE 貼上。");
           } catch (err) {
             var range = document.createRange();
             range.selectNodeContents(message);
@@ -2303,6 +2357,7 @@
             selection.removeAllRanges();
             selection.addRange(range);
             button.textContent = "請手動複製上方文字";
+            showToast("無法自動複製，已選取文字；請手動複製。");
           }
         });
       });
@@ -2318,6 +2373,11 @@
         });
         document.querySelectorAll(".pane").forEach(function (pane) {
           pane.classList.toggle("is-active", pane.id === "pane-" + id);
+        });
+        var labels = {buy:"買房",sell:"賣房",rent:"收租",tenant:"租屋",tools:"工具",shop:"小商店",contact:"聯絡方式"};
+        document.getElementById("uxLocation").textContent = labels[id];
+        document.querySelectorAll(".tabs [role=tab]").forEach(function (btn) {
+          btn.tabIndex = btn.dataset.tab === id || (id === "contact" || id === "shop") && btn.dataset.tab === DEFAULT_TAB ? 0 : -1;
         });
         var bio = document.getElementById("about");
         bio.hidden = id !== "buy";
@@ -2355,6 +2415,25 @@
         });
       });
 
+      document.querySelector(".tabs").addEventListener("keydown", function (event) {
+        var buttons = Array.from(this.querySelectorAll("[role=tab]"));
+        var index = buttons.indexOf(event.target);
+        if (index < 0) return;
+        if (event.key === "ArrowRight") index = (index + 1) % buttons.length;
+        else if (event.key === "ArrowLeft") index = (index + buttons.length - 1) % buttons.length;
+        else if (event.key === "Home") index = 0;
+        else if (event.key === "End") index = buttons.length - 1;
+        else return;
+        event.preventDefault();
+        buttons[index].click();
+        buttons[index].focus();
+      });
+      document.getElementById("uxReturn").addEventListener("click", function () {
+        var active = document.querySelector(".tabs-wrap [aria-selected=true]") || document.getElementById("tab-buy");
+        active.focus({preventScroll:true});
+        document.querySelector(".tabs-wrap").scrollIntoView({block:"start"});
+      });
+
       document.querySelectorAll("[data-jump-tab]").forEach(function (btn) {
         btn.addEventListener("click", function () {
           var target = btn.getAttribute("data-jump-tab");
@@ -2362,7 +2441,7 @@
             switchTab(target, true);
             var nav = document.querySelector(".tabs-wrap");
             if (nav && typeof nav.scrollIntoView === "function") {
-              nav.scrollIntoView({ behavior: "smooth", block: "start" });
+              nav.scrollIntoView({ behavior: window.matchMedia("(prefers-reduced-motion: reduce)").matches ? "auto" : "smooth", block: "start" });
             }
           }
         });
@@ -2427,20 +2506,44 @@
         });
       }
 
-      loadSheet().then(function (data) {
-        if (!dataEquals(data, applied)) {
-          applyData(data, "sheet");
-          applied = data;
-        } else {
-          document.documentElement.dataset.source = "sheet";
+      var refreshButton = document.getElementById("uxRefresh");
+      var sourceStatus = document.getElementById("uxSourceStatus");
+      var refreshing = false;
+      function sourceLabel() {
+        var source = document.documentElement.dataset.source;
+        if (source === "sheet") return "上次成功更新的資訊";
+        if (source === "cache") return "先前儲存的資訊";
+        return "內建備援資訊";
+      }
+      async function refreshInformation(manual) {
+        if (refreshing) return;
+        refreshing = true;
+        refreshButton.disabled = true;
+        refreshButton.textContent = "更新中…";
+        sourceStatus.textContent = "正在連線更新，仍可使用" + sourceLabel();
+        try {
+          var data = await loadSheet();
+          if (!dataEquals(data, applied)) {
+            applyData(data, "sheet");
+            applied = data;
+          } else {
+            document.documentElement.dataset.source = "sheet";
+          }
+          writeCache(data);
+          sourceStatus.textContent = "名片資訊已更新";
+          if (manual) showToast("名片資訊已更新。");
+        } catch (err) {
+          console.warn("名片資料更新失敗：", err);
+          sourceStatus.textContent = "更新失敗，顯示" + sourceLabel();
+          if (manual) showToast("無法更新，原有資訊仍可使用。");
+        } finally {
+          refreshing = false;
+          refreshButton.disabled = false;
+          refreshButton.textContent = "更新資訊";
         }
-        writeCache(data);
-      }).catch(function (err) {
-        console.warn("使用內建備援資料：", err);
-        if (!document.documentElement.dataset.source) {
-          document.documentElement.dataset.source = "fallback";
-        }
-      });
+      }
+      refreshButton.addEventListener("click", function () { refreshInformation(true); });
+      refreshInformation(false);
 
       (function setupKnowledgeMap() {
         var avatar = document.querySelector(".profile .avatar");
@@ -2497,6 +2600,7 @@
         if (meta) meta.setAttribute("content", theme === "dark" ? "#191D20" : "#F5F5F7");
         btn.setAttribute("aria-label", theme === "dark" ? "切換淺色模式" : "切換深色模式");
         btn.setAttribute("title", theme === "dark" ? "切換淺色" : "切換深色");
+        btn.querySelector(".theme-label").textContent = theme === "dark" ? "淺色模式" : "深色模式";
         if (persist) {
           try { localStorage.setItem(key, theme); } catch (e) {}
         }
