@@ -1,14 +1,10 @@
 {
-  "updated_at": "2027-01-01T07:13:02+08:00",
+  "updated_at": "2027-01-02T07:17:47+08:00",
   "views": {
-    "days_7": 10,
-    "days_30": 68
+    "days_7": 18,
+    "days_30": 66
   },
   "daily": [
-    {
-      "date": "2026-12-03",
-      "views": 19
-    },
     {
       "date": "2026-12-04",
       "views": 1
@@ -123,14 +119,18 @@
     },
     {
       "date": "2027-01-01",
-      "views": 0
+      "views": 7
+    },
+    {
+      "date": "2027-01-02",
+      "views": 6
     }
   ],
   "top_pages": [
     {
       "path": "/ecard",
       "title": "翔買鶴厝｜曾義翔・台中買房收租顧問",
-      "views": 44
+      "views": 39
     },
     {
       "path": "/taichung-house/rental-calculator",
@@ -138,19 +138,19 @@
       "views": 5
     },
     {
-      "path": "/taichung-house/price-check",
-      "title": "開價合不合理｜翔買鶴厝",
-      "views": 4
+      "path": "/taichung-house/?d=%E5%8D%97%E5%B1%AF%E5%8D%80",
+      "title": "翔買鶴厝｜台中買房收租顧問 - 全台中實價登錄趨勢查詢",
+      "views": 5
     },
     {
       "path": "/taichung-house/population",
       "title": "台灣人口統計｜台中 29 區＋全台縣市總覽 - 翔買鶴厝",
-      "views": 3
+      "views": 4
     },
     {
-      "path": "/taichung-house/?d=%E5%8D%97%E5%B1%AF%E5%8D%80",
-      "title": "翔買鶴厝｜台中買房收租顧問 - 全台中實價登錄趨勢查詢",
-      "views": 3
+      "path": "/taichung-house/price-check",
+      "title": "開價合不合理｜翔買鶴厝",
+      "views": 4
     },
     {
       "path": "/taichung-house/districts",
@@ -173,13 +173,13 @@
       "views": 1
     },
     {
-      "path": "/sale-sheet",
-      "title": "售資產生器",
+      "path": "/taichung-house/rent-check",
+      "title": "租金合不合理｜翔買鶴厝",
       "views": 1
     },
     {
-      "path": "/ecard/investor",
-      "title": "投資客收租指南｜翔買鶴厝",
+      "path": "/ecard/sell",
+      "title": "賣房知識｜翔買鶴厝",
       "views": 1
     },
     {
@@ -195,6 +195,10 @@
   ],
   "top_clicks": [
     {
+      "name": "點擊-全台人口觀測站",
+      "views": 4
+    },
+    {
       "name": "點擊-台中預售屋解約查詢",
       "views": 4
     },
@@ -203,20 +207,16 @@
       "views": 4
     },
     {
-      "name": "點擊-全台人口觀測站",
+      "name": "點擊-全台中實價登錄",
+      "views": 4
+    },
+    {
+      "name": "點擊-台中實價登錄地圖",
       "views": 3
     },
     {
       "name": "點擊-全台／台中人口",
       "views": 3
-    },
-    {
-      "name": "點擊-全台中實價登錄",
-      "views": 3
-    },
-    {
-      "name": "點擊-台中實價登錄地圖",
-      "views": 2
     },
     {
       "name": "點擊-台中行政區速查",
@@ -243,22 +243,18 @@
       "views": 1
     },
     {
-      "name": "點擊-首屏屋主LINE",
+      "name": "點擊-切換深色",
       "views": 1
     },
     {
-      "name": "點擊-收租試算案例LINE",
-      "views": 1
-    },
-    {
-      "name": "點擊-首屏儲存名片",
+      "name": "點擊-切換淺色",
       "views": 1
     }
   ],
   "top_sources": [
     {
       "name": "",
-      "views": 91
+      "views": 88
     },
     {
       "name": "www.facebook.com",
