@@ -633,6 +633,8 @@
         <button type="button" id="resetFilters" class="tl-reset">清除篩選</button>
       </div>
 
+      <p id="tlDataStatus" role="status" style="font-size:0.85rem;line-height:1.5;overflow-wrap:anywhere;margin:8px 0;">正在連線；暫顯示內建備援資料。</p>
+
       <div id="years" tabindex="-1">
 
         <div class="tl-control-label">跳到年份</div>
@@ -652,7 +654,7 @@
       <div>
         <h2 class="footer-block-title">關於這份大事記</h2>
         <div class="footer-ordered-list" style="padding-left: 0; list-style: none;">
-          <p>事件清單查證日期：2026/11/30。來源以政府機關公開資料為主；查無官方頁面者採主流媒體報導，並以來源名稱標示。</p>
+          <p>內建備援清單查證日期：2026/11/30。雲端清單依各則資料來源與審核狀態更新；查無官方頁面者採主流媒體報導，並以來源名稱標示。</p>
           <p>數字與日期以各則資料來源為準；本頁僅整理歷史事件，不構成投資建議。</p>
         </div>
       </div>
@@ -662,7 +664,7 @@
   </div>
 
   <script>
-    const EVENTS = [
+    const EVENTS_FALLBACK = [
 {"date": "2026-10-23", "side": "台中", "cat": "天災", "title": "薔琵颱風重創台中", "what": "薔琵颱風使台中10月23、24日連兩天停班停課，市府統計1,603件災情、164人受傷，其中建物毀損104件。", "impact": "建物、招牌與路樹災情集中，一度逾2萬戶停電，市長稱影響「近年罕見」。", "srcName": "自由時報", "srcUrl": "https://news.ltn.com.tw/news/society/breakingnews/5617512"},
 {"date": "2026-09-18", "side": "全台", "cat": "管制", "title": "央行再放寬第2戶至7成", "what": "央行9月17日理監事會決議，自然人第2戶購屋貸款成數上限由6成調升為7成，並刪除購地貸款須切結限期動工的規定，9月18日起實施。", "impact": "第2戶購屋者可貸成數再增1成；公司法人、高價住宅、第3戶以上房貸仍維持最高3成。", "srcName": "中央銀行新聞稿", "srcUrl": "https://www.cbc.gov.tw/tw/cp-357-192864-4319f-1.html"},
 {"date": "2026-08", "side": "台中", "cat": "交通", "title": "台63銜接國3獲核定", "what": "行政院核定台63線銜接國道3號中投交流道改善工程可行性評估，經費49.98億元。", "impact": "大里、太平、霧峰往返市區與國道的交通改善計畫進入下一階段。", "srcName": "Newtalk新聞；自由時報", "srcUrl": "https://newtalk.tw/news/view/2026-08-26/1055856"},
@@ -771,13 +773,18 @@
       return value.normalize('NFKC').toLocaleLowerCase('zh-TW');
     }
 
-    const searchableEvents = EVENTS.map(event => ({
+    let currentEvents = EVENTS_FALLBACK.slice();
+    let searchableEvents = buildSearchIndex(currentEvents);
+
+    function buildSearchIndex(events) {
+      return events.map(event => ({
       event,
       keywords: normalizeSearch([
         event.date, formatDate(event.date), event.side, event.cat,
         event.title, event.what, event.impact, event.srcName
       ].join(' '))
-    }));
+      }));
+    }
 
     function formatDate(dateStr) {
       const parts = dateStr.split('-');
@@ -810,7 +817,7 @@
         )
         .map(({ event }) => event);
 
-      document.getElementById('resultCount').textContent = `顯示 ${filtered.length}／${EVENTS.length} 則事件`;
+      document.getElementById('resultCount').textContent = `顯示 ${filtered.length}／${currentEvents.length} 則事件`;
       document.getElementById('years').hidden = filtered.length === 0;
       container.classList.toggle('is-empty', filtered.length === 0);
       reset.disabled = !search.value && state.cat === '全部' && state.side === '全部';
@@ -965,7 +972,125 @@
       render();
     });
 
+
+    // Google Sheets public-read CSV. Only explicit approval AND display flags
+    // allow publication; incomplete or invalid approved rows fail closed.
+    const SHEET_ID = "1Rz3FfQ2l2C0G9LT-VaM-WVZ2TjgTaiMnR8ehdhOQD-M";
+    const GID_TIMELINE = "202701012";
+    const CACHE_KEY = "ecard-timeline-v2:" + SHEET_ID + ":" + GID_TIMELINE;
+    const HEADER = ["日期","地區","分類","標題","發生什麼","對房市影響","來源名稱","來源網址","顯示","審核狀態","備註"];
+    const SIDES = new Set(["全台","台中"]);
+    const CATS = new Set(["政策","建設","交通","管制","實登","稅收","天災"]);
+    const tidy = v => String(v ?? "").trim();
+    function safeSource(v) {
+      try { const u = new URL(v); return ["http:","https:"].includes(u.protocol) && !u.username && !u.password ? u.href : ""; }
+      catch (_) { return ""; }
+    }
+    function validDate(v) {
+      const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(v);
+      if (!m) return false;
+      const y = Number(m[1]), mo = Number(m[2]), d = m[3] ? Number(m[3]) : 1;
+      return y >= 1900 && mo >= 1 && mo <= 12 && d >= 1 && d <= new Date(Date.UTC(y,mo,0)).getUTCDate();
+    }
+    function validEvent(e) {
+      return e && validDate(e.date) && SIDES.has(e.side) && CATS.has(e.cat) &&
+        [e.title,e.what,e.impact,e.srcName].every(v => typeof v === "string" && v.trim()) &&
+        !!safeSource(e.srcUrl);
+    }
+    function parseCsv(raw) {
+      if (!raw || /^\s*</.test(raw)) throw new Error("not CSV");
+      const rows = []; let row = [], field = "", quoted = false, closed = false;
+      const text = raw.replace(/^\uFEFF/, "");
+      for (let i=0;i<text.length;i++) {
+        const c=text[i];
+        if (quoted) {
+          if (c === '"') {
+            if (text[i+1] === '"') { field += '"'; i++; }
+            else { quoted=false; closed=true; }
+          } else field += c;
+        } else if (c === '"') {
+          if (field || closed) throw new Error("invalid CSV quote");
+          quoted=true;
+        } else if (c === "," || c === "\n" || c === "\r") {
+          row.push(field); field=""; closed=false;
+          if (c !== ",") { if (c === "\r" && text[i+1] === "\n") i++; rows.push(row); row=[]; }
+        } else {
+          if (closed) throw new Error("invalid CSV field");
+          field+=c;
+        }
+      }
+      if (quoted) throw new Error("unterminated CSV quote");
+      if (row.length || field || closed) { row.push(field); rows.push(row); }
+      return rows;
+    }
+    function sortEvents(events) {
+      const key = e => e.date.length === 7 ? e.date + "-32" : e.date;
+      return events.slice().sort((a,b) => key(b).localeCompare(key(a)));
+    }
+    function parseTimelineCsv(raw) {
+      const rows = parseCsv(raw);
+      const header=rows.shift().map(tidy);
+      if (header.length !== HEADER.length || HEADER.some((v,i)=> v !== header[i])) throw new Error("unexpected CSV schema");
+      if (!rows.length) throw new Error("empty source");
+      const out=[], keys=new Set();
+      rows.forEach(r => {
+        if (!r.some(tidy)) return;
+        if (r.length !== HEADER.length) throw new Error("incomplete CSV row");
+        if (tidy(r[8]) !== "是" || tidy(r[9]) !== "已查證") return;
+        const [date,side,cat,title,what,impact,srcName,srcUrl] = r.slice(0,8).map(tidy);
+        const e={date,side,cat,title,what,impact,srcName,srcUrl};
+        if (!validEvent(e)) throw new Error("invalid approved event");
+        const key=[date,side,cat,title].join("\u0000");
+        if (keys.has(key)) throw new Error("duplicate approved event");
+        keys.add(key); out.push(e);
+      });
+      return sortEvents(out);
+    }
+    function readTimelineCache() {
+      try {
+        const c=JSON.parse(localStorage.getItem(CACHE_KEY));
+        if (!c || !Number.isFinite(c.savedAt) || !Array.isArray(c.events) || !c.events.every(validEvent)) return null;
+        return c;
+      } catch (_) { return null; }
+    }
+    function saveTimelineCache(events) {
+      try { localStorage.setItem(CACHE_KEY,JSON.stringify({savedAt:Date.now(),events})); } catch (_) {}
+    }
+    function updateTimelineStatus(source,savedAt,failed=false) {
+      const info=document.getElementById("tlDataStatus");
+      const latest=currentEvents.length ? formatDate(currentEvents[0].date) : "—";
+      const label={sheet:"Google 試算表",cache:"本機快取",fallback:"內建備援資料"}[source];
+      const fetched=savedAt? "｜讀取時間："+new Date(savedAt).toLocaleString("zh-TW",{timeZone:"Asia/Taipei"}):"";
+      info.textContent="資料來源："+label+"｜"+currentEvents.length+" 則｜最新事件："+latest+fetched+(failed?"｜雲端更新未成功，暫顯示舊資料。":source==="sheet"?"":"｜正在確認雲端更新。");
+      document.documentElement.dataset.timelineSource=source;
+    }
+    function setTimelineEvents(events) {
+      if (JSON.stringify(events)!==JSON.stringify(currentEvents)) {
+        currentEvents=events; searchableEvents=buildSearchIndex(events); render();
+      }
+    }
+    async function refreshTimeline() {
+      const controller=new AbortController();
+      const timer=setTimeout(()=>controller.abort(),12000);
+      try {
+        const url="https://docs.google.com/spreadsheets/d/"+SHEET_ID+"/gviz/tq?tqx=out:csv&headers=1&gid="+encodeURIComponent(GID_TIMELINE)+"&t="+Date.now();
+        const res=await fetch(url,{cache:"no-store",credentials:"omit",signal:controller.signal});
+        if (!res.ok) throw new Error("HTTP "+res.status);
+        const events=parseTimelineCsv(await res.text());
+        setTimelineEvents(events); saveTimelineCache(events); updateTimelineStatus("sheet",Date.now());
+      } catch (err) {
+        const cache=readTimelineCache();
+        updateTimelineStatus(cache?"cache":"fallback",cache?.savedAt,true);
+      } finally { clearTimeout(timer); }
+    }
+    const initialCache=readTimelineCache();
+    if (initialCache) {
+      currentEvents=initialCache.events;
+      searchableEvents=buildSearchIndex(currentEvents);
+    }
     render();
+    updateTimelineStatus(initialCache?"cache":"fallback",initialCache?.savedAt);
+    refreshTimeline();
   </script>
   <script>
 
